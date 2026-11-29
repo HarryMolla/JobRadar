@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T04:54:22.047605+00:00",
+  "last_updated": "2026-11-29T14:52:13.038140+00:00",
   "stats": {
-    "total_jobs": 349,
+    "total_jobs": 355,
     "total_notified": 0
   },
   "jobs": {
@@ -16799,9 +16799,442 @@
       "exclusion_reason": "",
       "notified": false,
       "application_status": "new"
+    },
+    "weworkremotely::arista-networks-bios-senior-lead-software-engineer": {
+      "fingerprint": "weworkremotely::arista-networks-bios-senior-lead-software-engineer",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "arista-networks-bios-senior-lead-software-engineer",
+      "url": "https://weworkremotely.com/remote-jobs/arista-networks-bios-senior-lead-software-engineer",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/arista-networks-bios-senior-lead-software-engineer",
+      "apply_url": "",
+      "title": "BIOS Senior/Lead Software Engineer",
+      "company": "Arista Networks",
+      "location": "Canada Only",
+      "work_location": "Canada Only",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7197/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Vancouver, BC, Canada\n</p>\n\n<h3>Company Description</h3><p>Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our relentless pursuit of innovation. We leverage the latest advancements in cloud computing, artificial intelligence, and software-defined networking to provide our clients with a competitive edge in an increasingly interconnected world. Our solutions are designed to not only meet the current demands of the digital landscape but to also anticipate and adapt to future challenges.</p><p>At Arista we value the diversity of thought and perspectives that each employee brings to the table. We&nbsp; believe that fostering an inclusive environment, where individuals from various backgrounds and experiences feel welcome, is essential for driving creativity and innovation.</p><p>Our commitment to excellence has earned us several prestigious awards, such as Best Engineering Team, Best Company for Diversity, Compensation, and Work-Life Balance. At Arista, we take pride in our track record of success and strive to maintain the highest standards of quality and performance in everything we do.</p><h3>Job Description</h3><p><strong>Who You’ll Work With</strong></p><p>Arista’s BIOS team is responsible for developing and maintaining the CPU firmware, BIOS and Boot Loader software used in all Arista products..&nbsp; This work includes bringing up new CPU boards, getting EOS to boot securely, efficiently and reliably.&nbsp; This work also involves designing and implementing new features in EOS to manage and secure the low level system initialization and booting subsystems, as well as keeping pace with the latest developments in the open source and proprietary BIOS development communities.</p><p>Arista BIOS software engineers are also responsible for low level software driving the CPU subsystems on all Arista products. You will evaluate new CPUs and work with CPU vendors and BIOS vendors to integrate their low level firmware into Arista products. You will work closely with hardware engineers to bring up, validate and test new CPUs in our hardware products.</p><p>Arista Software Engineering roles demand a strong and broad software engineering background. While the primary focus area for this role is firmware, BIOS and booting software, your work will cover all aspects of software development spanning the design and development of new features, debugging problems and fine tuning code for reliability and performance. You will own your projects from definition to deployment and customer interactions, and you will be responsible for the quality of everything you deliver.</p><p><strong>What You’ll Do</strong></p><ul><li>Design, develop, integrate and maintain the low-level CPU software in Arista products.</li><li>Develop automated tests using C, C++ and Python to validate your features.</li><li>Work with hardware engineers and vendors to qualify new CPUs and related components for use in Arista products.</li><li>Track ongoing developments in the Linux Kernel and identify features and functionality of interest to Arista for our products and for internal development needs.</li><li>Work with upstream open source BIOS communities to contribute features back to the mainline.</li><li>Review and contribute to functional and design specifications written by other engineers.</li><li>Work with Customer Support Engineers and customers to analyze, mitigate and fix problems in customer networks.</li><li>Work with the System Test Engineers to analyze problems found in their tests and provide fixes for those problems.</li><li>Provide technical leadership across features, projects and tools.</li><li>Mentor new and junior engineers to bring them up to speed in Arista’s software development environment.</li></ul><h3>Qualifications</h3><ul><li>BS Computer Science/Electrical Engineering/Computer Engineering + 8 years experience, or MS Computer Science/Electrical Engineering/Computer Engineering + 6 years experience, or Ph.D. in Computer Science/Electrical Engineering/Computer Engineering + 3 years experience, or equivalent work experience</li><li>Expert knowledge of and extensive experience programming in C required. &nbsp;Knowledge of C++ and Python is desirable.</li><li>Experience designing and developing software in CPU firmware, BIOS and boot loader environments.</li><li>Experience bringing up new CPU boards.</li><li>Significant hands-on experience diagnosing problems, troubleshooting issues, and fixing bugs in low-level CPU firmware, BIOS and boot loader software.</li><li>Familiarity with Linux kernel architecture, design and implementation desirable</li><li>Understanding of IP networking architecture, design and principles desirable</li><li>Applie",
+      "posted_at": "2026-11-29T12:20:48+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Sun, 29 Nov 2026 12:20:48 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-11-29T14:50:09.673910+00:00",
+      "first_seen_at": "2026-11-29T14:50:09.673910+00:00",
+      "last_checked_at": "2026-11-29T14:50:09.699857+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "lead",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 45,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Remote restricted — may not include Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 2.49,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::arista-networks-expert-principal-software-engineer": {
+      "fingerprint": "weworkremotely::arista-networks-expert-principal-software-engineer",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "arista-networks-expert-principal-software-engineer",
+      "url": "https://weworkremotely.com/remote-jobs/arista-networks-expert-principal-software-engineer",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/arista-networks-expert-principal-software-engineer",
+      "apply_url": "",
+      "title": "Expert/Principal Software Engineer",
+      "company": "Arista Networks",
+      "location": "Canada Only",
+      "work_location": "Canada Only",
+      "description": "<p>\n  <strong>Headquarters:</strong> Vancouver, BC, Canada\n</p>\n\n<h3>Company Description</h3><p>Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our relentless pursuit of innovation. We leverage the latest advancements in cloud computing, artificial intelligence, and software-defined networking to provide our clients with a competitive edge in an increasingly interconnected world. Our solutions are designed to not only meet the current demands of the digital landscape but to also anticipate and adapt to future challenges.</p><p>At Arista we value the diversity of thought and perspectives that each employee brings to the table. We&nbsp; believe that fostering an inclusive environment, where individuals from various backgrounds and experiences feel welcome, is essential for driving creativity and innovation.</p><p>Our commitment to excellence has earned us several prestigious awards, such as Best Engineering Team, Best Company for Diversity, Compensation, and Work-Life Balance. At Arista, we take pride in our track record of success and strive to maintain the highest standards of quality and performance in everything we do.</p><h3>Job Description</h3><p><strong>Who You’ll Work With</strong></p><p>Arista Networks is looking for world-class Senior/Lead system software engineers to join our Extensible Operating System (EOS) software development team. As a core member of the EOS team, you will be part of a fast-paced, high caliber team-building features to run the world's largest data center networks. Your software will be a key component of Arista's EOS and related software, Arista's unique, Linux-based network operating system that runs on all of Arista's data center networking products.</p><p>The EOS team is responsible for all aspects of the development and delivery of software meant to run on the various Arista switches. You will work with your fellow engineers and members of the marketing team to gather and understand the functional and technical requirements for upcoming projects. You will help write functional specifications, design specifications, test plans, and the code to bring all of these to life. You will also work with customers to triage and fix problems in their networks. Internally, you will develop automated tests for your software, monitor the execution of those tests, and triage and fix problems found by your tests. At Arista, you will own your projects from definition to deployment, and you will be responsible for the quality of everything you deliver.</p><p><strong>What You’ll Do</strong></p><p>This role demands strong and broad software engineering fundamentals, and ideally a good understanding of linux system software including various IPC mechanisms like sockets, shared memory etc and interfacing with hardware via applications, device drivers and APIs. Working with, understanding and modifying existing open source software will be part of the role. An understanding of networking including L2 and L3 and switching ASICs will be helpful but not essential to your role. Your role will not be limited to a single aspect of EOS at Arista, but cover all aspects of EOS.</p><p><strong>Responsibilities:</strong></p><ul><li>Write functional specifications and design specifications for drivers and API to manage hardware devices in linux and implement.</li><li>Independently implement solutions to small-sized problems in our EOS and related software, using the C, C++, and python programming languages.</li><li>Write test plan specifications and implement automated test programs to execute the cases described in the test plan.</li><li>Debug problems found by our automated test programs and fix the problems.</li><li>Work on a team implementing, testing, and debugging solutions for networking infrastructure include AI networking.</li><li>Worth with Customer Support Engineers to analyze problems in customer installations and provide fixes for those problems when needed in the form of new software releases or software patches.</li><li>Work with the System Test Engineers to analyze problems found in their tests and provide fixes for those problems.</li><li>Mentor new and junior engineers to bring them up to speed in Arista’s software development environment.</li><li>Review and contribute to the specifications and implementations written by other team members.</li><li>Help to create a schedule for the implementation and debugging tasks, update that schedule weekly, and report it to the project lead.</li></ul><h3>Qualifications</h3><ul><li>BS Computer Science/Electrical Engineering/Computer Engineering + 12 years experience, or MS Computer Science/Electrical Engineering/Computer Engineering + 10 years experience, or Ph.D. in Computer Science/Electrical Engineering/Computer Engineering + 7 years experience or equivalent work experience</li><li>Knowledge of C, C++, and python.</li><li>Hands-on experience ",
+      "posted_at": "2026-11-29T12:00:48+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Sun, 29 Nov 2026 12:00:48 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-11-29T14:50:09.674108+00:00",
+      "first_seen_at": "2026-11-29T14:50:09.674108+00:00",
+      "last_checked_at": "2026-11-29T14:50:09.699857+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "lead",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 45,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Remote restricted — may not include Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 2.82,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::arista-networks-senior-lead-software-engineer-packet-forwarding-engines": {
+      "fingerprint": "weworkremotely::arista-networks-senior-lead-software-engineer-packet-forwarding-engines",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "arista-networks-senior-lead-software-engineer-packet-forwarding-engines",
+      "url": "https://weworkremotely.com/remote-jobs/arista-networks-senior-lead-software-engineer-packet-forwarding-engines",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/arista-networks-senior-lead-software-engineer-packet-forwarding-engines",
+      "apply_url": "",
+      "title": "Senior/Lead Software Engineer (Packet Forwarding Engines)",
+      "company": "Arista Networks",
+      "location": "Canada Only",
+      "work_location": "Canada Only",
+      "description": "<p>\n  <strong>Headquarters:</strong> Vancouver, BC, Canada\n</p>\n\n<h3>Company Description</h3><p>Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our relentless pursuit of innovation. We leverage the latest advancements in cloud computing, artificial intelligence, and software-defined networking to provide our clients with a competitive edge in an increasingly interconnected world. Our solutions are designed to not only meet the current demands of the digital landscape but to also anticipate and adapt to future challenges.</p><p>At Arista we value the diversity of thought and perspectives that each employee brings to the table. We&nbsp; believe that fostering an inclusive environment, where individuals from various backgrounds and experiences feel welcome, is essential for driving creativity and innovation.</p><p>Our commitment to excellence has earned us several prestigious awards, such as Best Engineering Team, Best Company for Diversity, Compensation, and Work-Life Balance. At Arista, we take pride in our track record of success and strive to maintain the highest standards of quality and performance in everything we do.</p><h3>Job Description</h3><p><strong>Who You’ll Work With</strong></p><p>Arista Networks is looking for world-class software engineers to join our Packet Forwarding Engines (PFE) and System software development team. As a core member of the PFE software and System software team, you will be part of a fast-paced, high caliber team building packet forwarding engine and system software to manage the world's most complex networking ASICs used to build the industry's largest data center networks. Your software will be a key component of Arista's Extensible Operating System (EOS), Arista's unique, Linux-based network operating system that runs on all of Arista's data center networking products.</p><p>&nbsp;The Packet Forwarding Engines and System software team is responsible for all aspects of the development and delivery of our ASIC-based forwarding engine software. You will work with your fellow engineers to understand functional and technical requirements for upcoming projects. You will write functional specifications, design specifications, test plans, and the code to bring all of these to life. You will also work with customers to triage and fix problems in their networks. Internally, you will develop automated tests for your software, monitor the execution of those tests, and triage and fix problems found by your tests. At Arista, you will own your projects from definition to deployment, and you will be responsible for the quality of everything you deliver.</p><p><strong>What You’ll Do</strong></p><p>This role demands strong software engineering fundamentals, and a good understanding of ASIC-based packet forwarding engines, hardware components (like temperature sensors, fan controllers, etc), board system management software, how the software that manages them is implemented, and the networks in which they are used. Your role will not be limited to any single aspect of managing ASIC-based packet forwarding engines at Arista, but cover all aspects of bringing up new hardware, developing all features requiring hardware forwarding support (including low-level hardware drivers), testing the software and hardware, and supporting our customers using the products you build.</p><p><strong>Responsibilities:</strong></p><ul><li>Write functional specifications and design specifications for small-sized packet forwarding engine features and system software to manage hardware components.</li><li>Independently implement solutions to small-sized problems in our packet forwarding engine software and system software using the C, C++, and python programming languages.</li><li>Understand, utilize, test, and debug packet forwarding engine and hardware components vendor-provided software libraries in your solutions.</li><li>Write test plan specifications for small-sized packet forwarding engine features and system software, and implement automated test programs to execute the cases described in the test plan.</li><li>Debug problems found by our automated test programs and fix the problems.</li><li>Work on a team implementing, testing, and debugging solutions to larger packet forwarding engine software problems and system software issues.</li><li>Work with Customer Support Engineers to analyze problems in customer networks and provide fixes for those problems when needed in the form of new software releases or software patches.</li><li>Work with the hardware team and hardware component vendors to bring up initial versions of new systems using packet forwarding engines and system software.</li><li>Work with the diagnostic software team to design and develop software for the validation of new packet forwarding engine ASICs and hardware components.</li><li>Work with the System Test Engineers to analyze pro",
+      "posted_at": "2026-11-29T11:40:48+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Sun, 29 Nov 2026 11:40:48 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-11-29T14:50:09.674267+00:00",
+      "first_seen_at": "2026-11-29T14:50:09.674267+00:00",
+      "last_checked_at": "2026-11-29T14:50:09.699857+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "lead",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 45,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Remote restricted — may not include Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 3.16,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_unity_sr-software-engineer": {
+      "fingerprint": "himalayas::hm_unity_sr-software-engineer",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_unity_sr-software-engineer",
+      "url": "https://himalayas.app/companies/unity/jobs/sr-software-engineer",
+      "source_job_url": "https://himalayas.app/companies/unity/jobs/sr-software-engineer",
+      "apply_url": "https://himalayas.app/companies/unity/jobs/sr-software-engineer",
+      "title": "Sr. Software Engineer",
+      "company": "Unity",
+      "location": "Canada",
+      "work_location": "Canada",
+      "description": "Categories: Developer, Data Science, Software Engineer, Distributed Systems Engineer, Data Engineer, Platform Engineer\n\nThe opportunity Unity is building a robust, near real-time reporting platform that powers critical analytics and decision-making across our ecosystem.\n\nThe opportunity Unity is building a robust, near real-time reporting platform that powers critical analytics and decision-making across our ecosystem. We are looking for a Senior Software Engineer to help architect and implement the distributed data systems that drive this platform at scale. In this role, you'll design and build high-throughput, low-latency data processing pipelines that power reporting used by internal teams and external customers. You'll operate at the intersection of distributed systems, stream processing, and cloud-native infrastructure — ensuring correctness, reliability, and scalability in a high-volume production environment. This is a high-impact role where engineering rigor, architectural clarity, and production ownership matter. What you'll be doing Own the end-to-end attribution pipeline. You will be a core engineer on the team responsible for getting attribution data right — from the moment a user interacts with an ad to the signal landing accurately in our data warehouse and in the hands of our ML and Reporting teams. This means owning a portfolio of high-throughput, latency-sensitive services and streaming pipelines that operate at the center of Unity 's mobile advertising infrastructure. Build and operate real-time ad event processing. You will design, build, and operate the online services that receive ad interaction events from mobile SDKs and other partners, process terabytes of data at scale — including enrichments, transformations, and privacy operations — and deliver signals to external and internal partners in real time. Lead our architectural modernization. A significant part of your work will be an active migration, replacing a legacy event-handling layer with a modern gRPC-based service. This is greenfield development within a production system, requiring careful design with backfill and failover behavior while preserving data accuracy throughout the cutover. Improve low-latency data services. You will improve the caching layer that serves data on every ad request within strict latency budgets, and own the persistence layer that links auction, fill, placement, and gamer identities together across the ad lifecycle. Build and maintain critical ad serving infrastructure. You will build and own multiple services that support ad serving — including negative targeting and block listing — across the team's service portfolio. Responsibilities include logging, tracing, and authentication; a Kafka-backed caching framework; health check and readiness probe infrastructure; and Docker-based integrations. Drive data health monitoring and quality. You will own real-time monitoring of data health, detecting anomalies, event delivery rates, and data quality signals as they happen. You will also build and maintain the batch data pipeline jobs that produce daily datasets in BigQuery. Collaborate across ML, Reporting, and external partners. You will be the team that ML modeling, Reporting, and external partners rely on for timely and accurate signal reporting. When something goes wrong, you will lead the investigation and recovery. What we're looking for Strong foundation in distributed systems and systems design Hands-on experience building and operating large-scale data processing systems Deep understanding of streaming concepts: exactly-once semantics, watermarking and event-time processing, stateful stream processing, checkpointing and recovery, and backpressure handling Production experience with frameworks such as Apache Flink, Spark, Kafka, or similar technologies Proficiency in Python, Java, or Scala Experience with workflow orchestration tools such as Airflow for stream and batch coordination Strong understanding of cloud-native architectures and distributed infrastructure including Kubernetes, containerization, and cloud platforms You might also have Experience migrating legacy systems to modern architectures in production environments Additional information Zone A: $210,300 - $273,400 USD Zone B: $187,200 - $243,300 USD Zone C: $165,600 - $215,200 USD This range reflects the anticipated base salary for this position. Beyond base salary, this role may be eligible for equity awards and participation in our company incentive plans (such as annual discretionary bonuses or sales commissions). The final offer amount will depend on several factors, including geographic location and the candidate’s relevant experience, professional background, and skill set. This range reflects the anticipated base salary for this position. Beyond base salary, this role may be eligible for equity awards and participation in our company incentive plans (such as annual discretionary bonuses or sales commissions). The final offer amoun",
+      "posted_at": "2026-11-29T12:47:46+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1795956466",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-11-29T14:50:17.202025+00:00",
+      "first_seen_at": "2026-11-29T14:50:17.202025+00:00",
+      "last_checked_at": "2026-11-29T14:50:31.564877+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "senior",
+      "salary_min": 165600,
+      "salary_max": 273400,
+      "salary_currency": "USD",
+      "match_score": 45,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Remote restricted — may not include Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 2.05,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_ci-t_job-32723-mid-level-ux-ui-designer-brazil-vaga-afirmativa-para-mulheres": {
+      "fingerprint": "himalayas::hm_ci-t_job-32723-mid-level-ux-ui-designer-brazil-vaga-afirmativa-para-mulheres",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_ci-t_job-32723-mid-level-ux-ui-designer-brazil-vaga-afirmativa-para-mulheres",
+      "url": "https://himalayas.app/companies/ci-t/jobs/job-32723-mid-level-ux-ui-designer-brazil-vaga-afirmativa-para-mulheres",
+      "source_job_url": "https://himalayas.app/companies/ci-t/jobs/job-32723-mid-level-ux-ui-designer-brazil-vaga-afirmativa-para-mulheres",
+      "apply_url": "https://himalayas.app/companies/ci-t/jobs/job-32723-mid-level-ux-ui-designer-brazil-vaga-afirmativa-para-mulheres",
+      "title": "[Job-32723] Mid Level UX/UI Designer, Brazil | Vaga Afirmativa para Mulheres",
+      "company": "CI&T",
+      "location": "Brazil",
+      "work_location": "Brazil",
+      "description": "Categories: Design, UI UX Designer, Product Designer, UX Designer, Mobile Product Designer, Interaction Designer\n\nNa CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.\n\nNa CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions. Com 30 anos de experiência em transformação tecnológica, aceleramos inovação com expertise em agentic SDLC, application modernization, Data & AI, martech e business strategy. Somos 8.000 CI&Ters em mais de 25 países, colaborando para construir soluções com impacto real. AI já faz parte da forma como trabalhamos, evoluímos e inovamos todos os dias. Importante : se você reside na Região Metropolitana de Campinas, sua presença nos escritórios da cidade será obrigatória, conforme a política de frequencia vigente. Buscamos uma pessoa UX/UI Designer para atuar em jornadas mobile de conectividade veicular e serviços, desde a descoberta do problema até a validação e entrega em parceria com Produto e Tecnologia. É essencial ter experiência em produtos digitais mobile, domínio de Figma, ou ferramenta equivalente, autonomia para conduzir iniciativas de ponta a ponta e capacidade de transformar problemas complexos em experiências claras e confiáveis. Experiência com mobilidade, automotivo ou IoT é um diferencial. O que você vai fazer: Conduzir frentes de design de ponta a ponta, do entendimento do problema à validação e entrega. - Desenhar jornadas, fluxos e interfaces mobile, criando protótipos e especificações para o time. - Validar soluções com métodos leves de usabilidade e incorporar o feedback disponível ao processo de design. - Projetar experiências claras para conectividade veicular, comandos, status, erros e recuperação de problemas. - Trabalhar em parceria com Produto, Tecnologia, Negócio e representantes da Honda. - Acompanhar a qualidade da experiência implementada e contribuir para a evolução do sistema de design. Requisitos essenciais Experiência como UX/UI Designer ou função equivalente em produtos digitais mobile. - Autonomia para conduzir iniciativas de design de ponta a ponta e influenciar decisões de produto. - Domínio de Figma ou ferramenta equivalente de design e prototipação. - Experiência com jornadas, fluxos, prototipação e validação com pessoas usuárias. - Capacidade de justificar decisões com base no contexto do produto, no feedback disponível, nos objetivos de negócio e nas restrições técnicas. - Experiência com acessibilidade, sistemas de design e UX Writing. - Comunicação clara, colaboração multidisciplinar e portfólio que mostre processo e resultados. Diferenciais Experiência com automotivo, mobilidade, IoT, telemetria ou serviços conectados. - Familiaridade com integrações, comandos remotos e estados assíncronos. - Experiência em produtos com múltiplas jornadas, serviços ou assinatura. Nossos benefícios: Plano de saúde e odontológico; Vale alimentação e refeição; Auxílio-creche; Licença parental estendida; Parceria com academias e profissionais de saúde e bem-estar via Wellhub (Gympass)  TotalPass; Participação nos Lucros e Resultados (PLR); Seguro de Vida; Plataforma de aprendizagem contínua (CI&T University); Clube de descontos; Plataforma online gratuita dedicada à promoção da saúde física, mental e bem-estar; Curso gestante e parentalidade responsável; Parceria com plataformas de cursos online; Plataforma para aprendizagem de idiomas; E muitos outros. Mais detalhes sobre os nossos benefícios aqui: Na CI&T, a inclusão começa no primeiro contato. Se você é pessoa com deficiência, é importante apresentar o seu laudo durante o processo seletivo. Consulte quais dados são necessários conter no laudo clicando aqui. Assim, podemos garantir o suporte e as adaptações que você merece. Se ainda não tem o laudo caracterizador, não se preocupe: podemos te apoiar para obtê -lo. Temos um time dedicado de Saúde e Bem-estar, especialistas em inclusão e grupos de afinidade que estarão com você em todas as etapas. Conte com a gente para fazer essa jornada lado a lado. Originally posted on Himalayas",
+      "posted_at": "2026-11-29T12:40:43+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1795956043",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-11-29T14:50:17.208078+00:00",
+      "first_seen_at": "2026-11-29T14:50:17.208078+00:00",
+      "last_checked_at": "2026-11-29T14:50:31.564877+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "mid",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 75,
+      "match_reasons": [
+        "Title matches design role: 'ux/ui'",
+        "Skill: figma (+15)",
+        "Skill: interaction design (+10)",
+        "Remote restricted — may not include Ethiopia"
+      ],
+      "match_category": "design",
+      "age_hours": 2.16,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_zulay-kitchen_e-commerce-graphic-designer-1552229633": {
+      "fingerprint": "himalayas::hm_zulay-kitchen_e-commerce-graphic-designer-1552229633",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_zulay-kitchen_e-commerce-graphic-designer-1552229633",
+      "url": "https://himalayas.app/companies/zulay-kitchen/jobs/e-commerce-graphic-designer-1552229633",
+      "source_job_url": "https://himalayas.app/companies/zulay-kitchen/jobs/e-commerce-graphic-designer-1552229633",
+      "apply_url": "https://himalayas.app/companies/zulay-kitchen/jobs/e-commerce-graphic-designer-1552229633",
+      "title": "E-Commerce Graphic Designer",
+      "company": "Zulay Kitchen",
+      "location": "Peru",
+      "work_location": "Peru",
+      "description": "Categories: Design, Graphic Designer, ECommerce Graphic Designer, Digital Designer, Visual Designer\n\nE-Commerce Graphic Designer Creative & Conversion-Focused Anyone can make a product look good.\n\nE-Commerce Graphic Designer Creative & Conversion-Focused Anyone can make a product look good. Can you make it sell? At Zulay Kitchen , we’re looking for a creative thinker who can turn everyday kitchen products into something people actually want to buy. Every image is an opportunity to grab attention, stand out from the competition, and drive sales. And the exciting part? You get to see if your ideas actually work. Research. Create. Launch. Check the numbers. Did conversions go up? Awesome! Didn’t work? Find out why, improve it, and try again.What You’ll Do Create to sell: Design Amazon listing images, infographics, A+ Content, and marketing assets. Think creatively: Develop fresh concepts that make products stand out. Know your audience: Research customers, competitors, and buying behavior. Bring ideas to life: Combine Photoshop, AI tools, and creative thinking to produce compelling visuals. Test & improve: Analyze performance with our e-commerce team and turn insights into better designs. Who We’re Looking For Creative & Curious: You explore ideas and think beyond the obvious. Independent: You take initiative and make thoughtful design decisions. Photoshop Skills: Solid skills in photo editing, retouching, and compositing. AI Experience: Hands-on experience using AI tools to create and enhance images, with a willingness to learn and experiment with new techniques. Results-Driven: You care about clicks, conversions, and real business impact. Team Player: Intermediate to advanced English communication skills. Why Zulay? Because your work doesn’t end when you export an image. You’ll see how your designs perform, learn from real results, and keep pushing your creativity further. Your next design could help create our next bestseller. Ready for the Challenge? Send us your CV and portfolio . Originally posted on Himalayas",
+      "posted_at": "2026-11-29T12:27:32+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1795955252",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-11-29T14:50:21.214469+00:00",
+      "first_seen_at": "2026-11-29T14:50:21.214469+00:00",
+      "last_checked_at": "2026-11-29T14:50:31.564877+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 58,
+      "match_reasons": [
+        "Title matches design role: 'graphic designer'",
+        "Skill: photoshop (+8)",
+        "Remote restricted — may not include Ethiopia"
+      ],
+      "match_category": "design",
+      "age_hours": 2.38,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
     }
   },
   "source_runs": [
+    {
+      "source": "hays_uae",
+      "success": false,
+      "jobs_found": 0,
+      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
+      "checked_at": "2026-11-29T14:52:13.037711+00:00"
+    },
+    {
+      "source": "prism_digital",
+      "success": true,
+      "jobs_found": 12,
+      "error": "",
+      "checked_at": "2026-11-29T14:52:12.928353+00:00"
+    },
+    {
+      "source": "sawatech",
+      "success": true,
+      "jobs_found": 7,
+      "error": "",
+      "checked_at": "2026-11-29T14:51:46.400781+00:00"
+    },
+    {
+      "source": "email_alerts",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-11-29T14:51:45.229649+00:00"
+    },
+    {
+      "source": "rss_feeds",
+      "success": true,
+      "jobs_found": 81,
+      "error": "",
+      "checked_at": "2026-11-29T14:51:45.177000+00:00"
+    },
+    {
+      "source": "workday",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-11-29T14:51:42.708455+00:00"
+    },
+    {
+      "source": "personio",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-11-29T14:51:42.501740+00:00"
+    },
+    {
+      "source": "recruitee",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-11-29T14:51:38.454258+00:00"
+    },
+    {
+      "source": "ycombinator",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-11-29T14:51:35.099507+00:00"
+    },
+    {
+      "source": "dynamitejobs",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-11-29T14:51:34.973743+00:00"
+    },
+    {
+      "source": "wellfound",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-11-29T14:51:33.357540+00:00"
+    },
+    {
+      "source": "workable",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-11-29T14:51:32.962177+00:00"
+    },
+    {
+      "source": "smartrecruiters",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-11-29T14:51:32.875672+00:00"
+    },
+    {
+      "source": "ashby",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-11-29T14:51:32.680155+00:00"
+    },
+    {
+      "source": "lever",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-11-29T14:51:32.627261+00:00"
+    },
+    {
+      "source": "greenhouse",
+      "success": true,
+      "jobs_found": 621,
+      "error": "",
+      "checked_at": "2026-11-29T14:51:06.385373+00:00"
+    },
+    {
+      "source": "himalayas",
+      "success": true,
+      "jobs_found": 180,
+      "error": "",
+      "checked_at": "2026-11-29T14:50:31.564848+00:00"
+    },
+    {
+      "source": "workingnomads",
+      "success": true,
+      "jobs_found": 1,
+      "error": "",
+      "checked_at": "2026-11-29T14:50:14.956646+00:00"
+    },
+    {
+      "source": "jobicy",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-11-29T14:50:10.060463+00:00"
+    },
+    {
+      "source": "weworkremotely",
+      "success": true,
+      "jobs_found": 331,
+      "error": "",
+      "checked_at": "2026-11-29T14:50:09.699834+00:00"
+    },
+    {
+      "source": "remotive",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-11-29T14:50:05.454449+00:00"
+    },
+    {
+      "source": "remoteok",
+      "success": true,
+      "jobs_found": 100,
+      "error": "",
+      "checked_at": "2026-11-29T14:50:05.346598+00:00"
+    },
     {
       "source": "hays_uae",
       "success": false,
@@ -20147,160 +20580,6 @@
       "jobs_found": 621,
       "error": "",
       "checked_at": "2026-11-20T14:42:39.132731+00:00"
-    },
-    {
-      "source": "himalayas",
-      "success": true,
-      "jobs_found": 179,
-      "error": "",
-      "checked_at": "2026-11-20T14:42:04.399786+00:00"
-    },
-    {
-      "source": "workingnomads",
-      "success": true,
-      "jobs_found": 1,
-      "error": "",
-      "checked_at": "2026-11-20T14:41:47.316289+00:00"
-    },
-    {
-      "source": "jobicy",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-20T14:41:42.444071+00:00"
-    },
-    {
-      "source": "weworkremotely",
-      "success": true,
-      "jobs_found": 134,
-      "error": "",
-      "checked_at": "2026-11-20T14:41:42.127378+00:00"
-    },
-    {
-      "source": "remotive",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-20T14:41:40.847873+00:00"
-    },
-    {
-      "source": "remoteok",
-      "success": true,
-      "jobs_found": 98,
-      "error": "",
-      "checked_at": "2026-11-20T14:41:40.776780+00:00"
-    },
-    {
-      "source": "hays_uae",
-      "success": false,
-      "jobs_found": 0,
-      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
-      "checked_at": "2026-11-20T00:07:55.313035+00:00"
-    },
-    {
-      "source": "prism_digital",
-      "success": true,
-      "jobs_found": 12,
-      "error": "",
-      "checked_at": "2026-11-20T00:07:55.156440+00:00"
-    },
-    {
-      "source": "sawatech",
-      "success": true,
-      "jobs_found": 7,
-      "error": "",
-      "checked_at": "2026-11-20T00:07:28.423721+00:00"
-    },
-    {
-      "source": "email_alerts",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-20T00:07:27.287709+00:00"
-    },
-    {
-      "source": "rss_feeds",
-      "success": true,
-      "jobs_found": 37,
-      "error": "",
-      "checked_at": "2026-11-20T00:07:27.195764+00:00"
-    },
-    {
-      "source": "workday",
-      "success": true,
-      "jobs_found": 20,
-      "error": "",
-      "checked_at": "2026-11-20T00:07:25.255179+00:00"
-    },
-    {
-      "source": "personio",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-20T00:07:23.351197+00:00"
-    },
-    {
-      "source": "recruitee",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-20T00:07:21.840219+00:00"
-    },
-    {
-      "source": "ycombinator",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-20T00:07:19.058720+00:00"
-    },
-    {
-      "source": "dynamitejobs",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-20T00:07:18.897107+00:00"
-    },
-    {
-      "source": "wellfound",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-20T00:07:18.162194+00:00"
-    },
-    {
-      "source": "workable",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-20T00:07:17.604896+00:00"
-    },
-    {
-      "source": "smartrecruiters",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-20T00:07:17.467060+00:00"
-    },
-    {
-      "source": "ashby",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-20T00:07:17.293394+00:00"
-    },
-    {
-      "source": "lever",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-20T00:07:17.141423+00:00"
-    },
-    {
-      "source": "greenhouse",
-      "success": true,
-      "jobs_found": 620,
-      "error": "",
-      "checked_at": "2026-11-20T00:06:30.353744+00:00"
     }
   ],
   "recent_exclusions": [
@@ -20311,8 +20590,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T13:33:09.579Z",
       "posted_at": "2025-07-13T13:33:09.579000+00:00",
-      "detected_at": "2026-11-29T04:54:21.985625+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12087.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:52:12.928177+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12097.3h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -20321,8 +20600,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:24:34.456Z",
       "posted_at": "2025-07-13T14:24:34.456000+00:00",
-      "detected_at": "2026-11-29T04:54:19.992871+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12086.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:52:11.080630+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12096.5h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -20331,8 +20610,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:28:30.976Z",
       "posted_at": "2025-07-13T14:28:30.976000+00:00",
-      "detected_at": "2026-11-29T04:54:17.791381+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12086.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:52:09.001480+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12096.4h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -20341,8 +20620,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:43:38.360Z",
       "posted_at": "2025-07-14T12:43:38.360000+00:00",
-      "detected_at": "2026-11-29T04:54:15.925336+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12064.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:52:06.930976+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12074.1h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -20351,8 +20630,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:52:59.737Z",
       "posted_at": "2025-07-14T12:52:59.737000+00:00",
-      "detected_at": "2026-11-29T04:54:13.928959+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12064.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:52:04.927074+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12074.0h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -20361,8 +20640,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:16:19.904Z",
       "posted_at": "2025-07-14T13:16:19.904000+00:00",
-      "detected_at": "2026-11-29T04:54:11.959593+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12063.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:52:02.977239+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12073.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -20371,8 +20650,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:19:08.728Z",
       "posted_at": "2025-07-14T13:19:08.728000+00:00",
-      "detected_at": "2026-11-29T04:54:09.933057+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12063.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:52:00.852900+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12073.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -20381,8 +20660,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:38:12.008Z",
       "posted_at": "2025-07-14T13:38:12.008000+00:00",
-      "detected_at": "2026-11-29T04:54:07.966370+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12063.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:58.964103+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12073.2h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -20391,8 +20670,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:46:19.605Z",
       "posted_at": "2025-07-14T13:46:19.605000+00:00",
-      "detected_at": "2026-11-29T04:54:05.882864+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12063.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:56.922776+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12073.1h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -20401,8 +20680,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:53:23.456Z",
       "posted_at": "2025-07-14T13:53:23.456000+00:00",
-      "detected_at": "2026-11-29T04:54:04.012926+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12063.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:54.954726+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12073.0h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -20411,8 +20690,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:56:35.352Z",
       "posted_at": "2025-07-14T13:56:35.352000+00:00",
-      "detected_at": "2026-11-29T04:54:02.068185+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12063.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:53.132075+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12072.9h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -20421,8 +20700,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-09-16T05:43:39.124Z",
       "posted_at": "2025-09-16T05:43:39.124000+00:00",
-      "detected_at": "2026-11-29T04:54:00.155275+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 10535.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:51.420300+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 10545.1h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -20431,8 +20710,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 07:56:08 +0000",
       "posted_at": "2024-07-18T07:56:08+00:00",
-      "detected_at": "2026-11-29T04:53:47.391365+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20733.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:46.400614+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20742.9h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -20441,8 +20720,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:01:01 +0000",
       "posted_at": "2024-07-18T08:01:01+00:00",
-      "detected_at": "2026-11-29T04:53:47.391051+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20732.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:46.400356+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20742.8h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -20451,8 +20730,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:02:25 +0000",
       "posted_at": "2024-07-18T08:02:25+00:00",
-      "detected_at": "2026-11-29T04:53:47.390391+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20732.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:46.399736+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20742.8h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -20461,8 +20740,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:03:54 +0000",
       "posted_at": "2024-07-18T08:03:54+00:00",
-      "detected_at": "2026-11-29T04:53:47.390066+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20732.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:46.399474+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20742.8h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -20471,8 +20750,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:05:16 +0000",
       "posted_at": "2024-07-18T08:05:16+00:00",
-      "detected_at": "2026-11-29T04:53:47.389721+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20732.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:46.399192+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20742.8h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -20481,8 +20760,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:07:16 +0000",
       "posted_at": "2024-07-18T08:07:16+00:00",
-      "detected_at": "2026-11-29T04:53:47.389398+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20732.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:46.398883+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20742.7h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -20491,8 +20770,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Sat, 12 Apr 2025 20:10:05 +0000",
       "posted_at": "2025-04-12T20:10:05+00:00",
-      "detected_at": "2026-11-29T04:53:47.389047+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 14288.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:46.398560+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 14298.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20501,8 +20780,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 28 Oct 2026 21:42:43 +0000",
       "posted_at": "2026-10-28T21:42:43+00:00",
-      "detected_at": "2026-11-29T04:53:46.084236+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 751.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.885377+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 761.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20511,8 +20790,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 01 Nov 2026 07:31:04 +0000",
       "posted_at": "2026-11-01T07:31:04+00:00",
-      "detected_at": "2026-11-29T04:53:46.084043+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 669.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.885218+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 679.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20521,8 +20800,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 06:00:50 +0000",
       "posted_at": "2026-11-20T06:00:50+00:00",
-      "detected_at": "2026-11-29T04:53:46.083829+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 214.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.885061+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 224.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20531,8 +20810,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 18:32:19 +0000",
       "posted_at": "2026-11-20T18:32:19+00:00",
-      "detected_at": "2026-11-29T04:53:46.083635+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 202.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.884904+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 212.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20541,8 +20820,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 18:32:29 +0000",
       "posted_at": "2026-11-20T18:32:29+00:00",
-      "detected_at": "2026-11-29T04:53:46.083441+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 202.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.884730+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 212.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20551,8 +20830,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 21 Nov 2026 06:03:00 +0000",
       "posted_at": "2026-11-21T06:03:00+00:00",
-      "detected_at": "2026-11-29T04:53:46.083243+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 190.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.884568+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 200.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20561,8 +20840,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 06:02:29 +0000",
       "posted_at": "2026-11-22T06:02:29+00:00",
-      "detected_at": "2026-11-29T04:53:46.083046+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 166.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.884408+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 176.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20571,8 +20850,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 06:02:33 +0000",
       "posted_at": "2026-11-22T06:02:33+00:00",
-      "detected_at": "2026-11-29T04:53:46.082826+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 166.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.884247+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 176.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20581,8 +20860,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:31:25 +0000",
       "posted_at": "2026-11-22T18:31:25+00:00",
-      "detected_at": "2026-11-29T04:53:46.082625+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 154.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.884088+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 164.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20591,8 +20870,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:31:25 +0000",
       "posted_at": "2026-11-22T18:31:25+00:00",
-      "detected_at": "2026-11-29T04:53:46.082423+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 154.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.883932+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 164.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20601,8 +20880,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:31:57 +0000",
       "posted_at": "2026-11-22T18:31:57+00:00",
-      "detected_at": "2026-11-29T04:53:46.082226+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 154.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.883770+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 164.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20611,8 +20890,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:32:04 +0000",
       "posted_at": "2026-11-22T18:32:04+00:00",
-      "detected_at": "2026-11-29T04:53:46.082028+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 154.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.883607+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 164.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20621,8 +20900,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 06:00:57 +0000",
       "posted_at": "2026-11-23T06:00:57+00:00",
-      "detected_at": "2026-11-29T04:53:46.081810+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 142.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.883452+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 152.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20631,8 +20910,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 18:30:56 +0000",
       "posted_at": "2026-11-23T18:30:56+00:00",
-      "detected_at": "2026-11-29T04:53:46.081608+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 130.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.883296+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 140.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20641,8 +20920,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 18:32:28 +0000",
       "posted_at": "2026-11-23T18:32:28+00:00",
-      "detected_at": "2026-11-29T04:53:46.081413+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 130.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.883141+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 140.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20651,8 +20930,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-11-29T04:53:46.081215+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 94.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.882986+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 104.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20661,8 +20940,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-11-29T04:53:46.081015+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 94.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.882827+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 104.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20671,8 +20950,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:45 +0000",
       "posted_at": "2026-11-25T06:02:45+00:00",
-      "detected_at": "2026-11-29T04:53:46.080791+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 94.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.882655+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 104.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20681,8 +20960,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 18:31:45 +0000",
       "posted_at": "2026-11-25T18:31:45+00:00",
-      "detected_at": "2026-11-29T04:53:46.080594+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 82.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.882498+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 92.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20691,8 +20970,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 18:32:43 +0000",
       "posted_at": "2026-11-25T18:32:43+00:00",
-      "detected_at": "2026-11-29T04:53:46.080398+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 82.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.882338+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 92.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20701,8 +20980,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-11-29T04:53:46.080203+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 58.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.882179+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 68.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20711,8 +20990,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-11-29T04:53:46.080002+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 58.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.882019+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 68.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20721,8 +21000,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:33:07 +0000",
       "posted_at": "2026-11-26T18:33:07+00:00",
-      "detected_at": "2026-11-29T04:53:46.079767+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 58.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.881855+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 68.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20731,8 +21010,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:31:59 +0000",
       "posted_at": "2026-11-27T18:31:59+00:00",
-      "detected_at": "2026-11-29T04:53:46.079568+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 34.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.881678+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 44.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -20741,8 +21020,58 @@
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:32:08 +0000",
       "posted_at": "2026-11-27T18:32:08+00:00",
-      "detected_at": "2026-11-29T04:53:46.079371+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 34.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.881512+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 44.3h ago (exceeds 24h limit)"
+    },
+    {
+      "source": "wwr_frontend",
+      "source_id": "okx-institutional-relationship-management",
+      "title": "OKX: Institutional Relationship Management",
+      "company": "",
+      "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:46 +0000",
+      "posted_at": "2026-11-28T06:00:46+00:00",
+      "detected_at": "2026-11-29T14:51:44.881346+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 32.8h ago (exceeds 24h limit)"
+    },
+    {
+      "source": "wwr_frontend",
+      "source_id": "okx-mlro-indonesia",
+      "title": "OKX: MLRO, Indonesia",
+      "company": "",
+      "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
+      "posted_at": "2026-11-28T06:00:59+00:00",
+      "detected_at": "2026-11-29T14:51:44.881162+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 32.8h ago (exceeds 24h limit)"
+    },
+    {
+      "source": "wwr_frontend",
+      "source_id": "smartsheet-software-engineer-ii-ai-experience-remote-eligible",
+      "title": "Smartsheet: Software Engineer II, AI Experience (Remote Eligible)",
+      "company": "",
+      "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
+      "posted_at": "2026-11-28T06:00:59+00:00",
+      "detected_at": "2026-11-29T14:51:44.880992+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 32.8h ago (exceeds 24h limit)"
+    },
+    {
+      "source": "wwr_frontend",
+      "source_id": "bybit-eu-chief-product-officer-eu",
+      "title": "Bybit: [EU]Chief Product Officer EU",
+      "company": "",
+      "source_timestamp_raw": "Sat, 28 Nov 2026 06:02:40 +0000",
+      "posted_at": "2026-11-28T06:02:40+00:00",
+      "detected_at": "2026-11-29T14:51:44.880812+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 32.8h ago (exceeds 24h limit)"
+    },
+    {
+      "source": "wwr_frontend",
+      "source_id": "bybit-eu-customer-excellence-lead-eu",
+      "title": "Bybit: [EU] Customer Excellence Lead, EU",
+      "company": "",
+      "source_timestamp_raw": "Sat, 28 Nov 2026 06:02:40 +0000",
+      "posted_at": "2026-11-28T06:02:40+00:00",
+      "detected_at": "2026-11-29T14:51:44.880610+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 32.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_design",
@@ -20751,58 +21080,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 30 Sep 2026 15:13:43 +0000",
       "posted_at": "2026-09-30T15:13:43+00:00",
-      "detected_at": "2026-11-29T04:53:45.674441+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 1429.7h ago (exceeds 24h limit)"
-    },
-    {
-      "source": "wwr_design",
-      "source_id": "contra-senior-game-designer",
-      "title": "Contra: Senior Game Designer",
-      "company": "",
-      "source_timestamp_raw": "Wed, 07 Oct 2026 00:08:54 +0000",
-      "posted_at": "2026-10-07T00:08:54+00:00",
-      "detected_at": "2026-11-29T04:53:45.674254+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 1276.7h ago (exceeds 24h limit)"
-    },
-    {
-      "source": "wwr_design",
-      "source_id": "contra-senior-3d-designer",
-      "title": "Contra: Senior 3D Designer",
-      "company": "",
-      "source_timestamp_raw": "Wed, 07 Oct 2026 00:11:33 +0000",
-      "posted_at": "2026-10-07T00:11:33+00:00",
-      "detected_at": "2026-11-29T04:53:45.674060+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 1276.7h ago (exceeds 24h limit)"
-    },
-    {
-      "source": "wwr_design",
-      "source_id": "cata-kor-graphic-designer",
-      "title": "Cata-Kor: Graphic Designer",
-      "company": "",
-      "source_timestamp_raw": "Wed, 21 Oct 2026 12:51:00 +0000",
-      "posted_at": "2026-10-21T12:51:00+00:00",
-      "detected_at": "2026-11-29T04:53:45.673844+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 928.0h ago (exceeds 24h limit)"
-    },
-    {
-      "source": "wwr_design",
-      "source_id": "smartsheet-manager-engineering-remote-eligible-in-bulgaria",
-      "title": "Smartsheet: Manager, Engineering (Remote Eligible in Bulgaria)",
-      "company": "",
-      "source_timestamp_raw": "Fri, 30 Oct 2026 07:31:10 +0000",
-      "posted_at": "2026-10-30T07:31:10+00:00",
-      "detected_at": "2026-11-29T04:53:45.673656+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 717.4h ago (exceeds 24h limit)"
-    },
-    {
-      "source": "wwr_design",
-      "source_id": "breakthrough-design-group-senior-creative-web-designer",
-      "title": "Breakthrough Design Group: Senior Creative & Web Designer",
-      "company": "",
-      "source_timestamp_raw": "Thu, 05 Nov 2026 22:31:50 +0000",
-      "posted_at": "2026-11-05T22:31:50+00:00",
-      "detected_at": "2026-11-29T04:53:45.673465+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 558.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-11-29T14:51:44.301065+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 1439.6h ago (exceeds 24h limit)"
     }
   ],
   "uae_sources": [
@@ -20827,7 +21106,7 @@
       "search_url": "https://ae.indeed.com/jobs?q={query}&l={location}&fromage=1",
       "mode": "email_or_manual",
       "reason": "Cloudflare 403 protection on web search; supported via Gmail Indeed job alert parser or manual search.",
-      "last_checked_at": "2026-11-29T04:53:46.344355+00:00",
+      "last_checked_at": "2026-11-29T14:51:45.229649+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -20879,7 +21158,7 @@
       "search_url": "https://www.linkedin.com/jobs/search/?keywords={query}&location={location}%2C%20United%20Arab%20Emirates&f_TPR=r86400",
       "mode": "email_or_manual",
       "reason": "robots.txt prohibits automated scraping; supported via Gmail LinkedIn alerts or 24h manual search.",
-      "last_checked_at": "2026-11-29T04:53:46.344355+00:00",
+      "last_checked_at": "2026-11-29T14:51:45.229649+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -21009,7 +21288,7 @@
       "search_url": "https://www.hays.ae/job-search?q={query}&location={location}",
       "mode": "automated",
       "reason": "Public job search + JSON-LD parser (strictly excludes date-only listings under 24h rule).",
-      "last_checked_at": "2026-11-29T04:54:22.047188+00:00",
+      "last_checked_at": "2026-11-29T14:52:13.037711+00:00",
       "last_success": false,
       "last_jobs_found": 0,
       "last_error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search"
@@ -21035,7 +21314,7 @@
       "search_url": "https://www.sawatech.com/careers/",
       "mode": "automated",
       "reason": "Permitted public RSS feed (/jobs/feed/) + JSON-LD JobPosting with verified UAE offset timestamp.",
-      "last_checked_at": "2026-11-29T04:53:47.391507+00:00",
+      "last_checked_at": "2026-11-29T14:51:46.400781+00:00",
       "last_success": true,
       "last_jobs_found": 7,
       "last_error": ""
@@ -21048,7 +21327,7 @@
       "search_url": "https://www.prism-me.com/careers",
       "mode": "automated",
       "reason": "Permitted Next.js __NEXT_DATA__ careers feed with verified UTC createdAt timestamps.",
-      "last_checked_at": "2026-11-29T04:54:21.985791+00:00",
+      "last_checked_at": "2026-11-29T14:52:12.928353+00:00",
       "last_success": true,
       "last_jobs_found": 12,
       "last_error": ""
