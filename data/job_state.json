@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T17:59:00.744423+00:00",
+  "last_updated": "2026-12-01T08:21:52.854698+00:00",
   "stats": {
-    "total_jobs": 374,
+    "total_jobs": 384,
     "total_notified": 0
   },
   "jobs": {
@@ -18001,9 +18001,641 @@
       "exclusion_reason": "",
       "notified": false,
       "application_status": "new"
+    },
+    "weworkremotely::metamask-product-designer-money": {
+      "fingerprint": "weworkremotely::metamask-product-designer-money",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "metamask-product-designer-money",
+      "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money",
+      "apply_url": "",
+      "title": "Product Designer, Money",
+      "company": "MetaMask",
+      "location": "Anywhere in the World",
+      "work_location": "Anywhere in the World",
+      "description": "<p>\n  <strong>Headquarters:</strong> UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote\n</p>\n\n<div class=\"content-intro\"><p><em><strong>Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role.</strong></em></p>\n<p>Money is moving onto the internet, and the shift has a name: <strong>Open Money. </strong>This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions in cumulative transaction volume, it's the most trusted self-custodial financial platform on the internet. Now we're building the operating system for your money: one place to hold, move, grow, and use anything you own.&nbsp; Join a remote-first, global team rebuilding how money works: a problem that touches everyone, every day.</p></div><p><strong>About the team</strong></p>\n<p>MetaMask's design team is working to establish MetaMask as the premier wallet in fintech, elevating the craft of design and leading the industry as the next phase of decentralized finance unfolds. Our focus is reducing friction while preserving user trust, so more people can safely explore the world of Web3.</p>\n<p>Money is where MetaMask becomes somewhere people keep their everyday money. It brings together the Money Account and mUSD, the MetaMask Card, virtual bank accounts and the ways money moves in and out of the app. It has to feel effortless. Money should be woven through the whole product so it just works, and it should strengthen everything around it, especially Trade, so that moving between earning, spending and trading feels like one product.</p>\n<p>Not your typical design role</p>\n<p>We're looking for a specific kind of designer: a builder. You won't run a long discovery process or wait for tickets from product. You'll be shipping. You're comfortable owning front-end work end to end, you'd rather open a PR than write a handoff spec, and your prototypes are the real thing, running in code against real data. You'll work with AI agents as collaborators every day: agents that write, review and test alongside you. And you'll help us work out what that means for how product, design and engineering work together. We're redesigning how this team builds, not just what it builds, and we want you shaping that with us.</p>\n<p>This is a senior IC role with real leadership. You'll help lead design for Money alongside the design director, as a peer and thought partner. You won't be handed specs or wait for product input. You'll spot the opportunities, form a view and move.</p>\n<p>We care more about how you work than years on a CV. A sharp, agentic builder hungry to grow will stand out over a long résumé.</p>\n<p><strong>What you’ll do</strong><span><br /></span></p>\n<ul>\n<li>Partner with the design director and product leadership on Money's direction, bringing a strong point of view and turning strategy into shipped experiences.</li>\n<li>Own Money experiences from first idea to production, often shipping the front end yourself.</li>\n<li>Ship production code alongside engineering. Open your own PRs, and fix, polish and optimise front-end experiences in the real app, not just in prototypes.</li>\n<li>Explore ideas in code rather than static files, using agents to build and iterate at a pace a traditional process can't match.</li>\n<li>Make yield, balances, fees, funding and settlement feel clear and trustworthy.</li>\n<li>Keep Money and Trade cohesive, so every surface strengthens the others.</li>\n<li>Raise the bar on how we work. Share your workflows, tools and agent setups so the whole org builds better and faster</li>\n</ul>\n<p><strong>Would be great if you brought this to the role</strong></p>\n<ul>\n<li>A portfolio of shipped consumer products, ideally in fintech, banking, payments or neobanking.</li>\n<li>Real front-end fluency. You've merged PRs into production codebases, preferably React or React Native.</li>\n<li>A daily, hands-on agentic workflow, not just occasional use of AI tools. We'd love to see how you work.</li>\n<li>Exceptional visual and interaction craft, with sharp product instincts.</li>\n<li>Experience with trust-sensitive flows such as onboarding, KYC, payments or money movement.</li>\n<li>High ownership, and the confidence to move without a perfect brief.</li>\n</ul>\n<p><strong>Bonus points</strong></p>\n<ul>\n<li>Experience at companies like Revolut, Monzo, Wise, Starling or Robinhood.</li>\n<li>Experience designing accounts, cards, yield or savings products.</li>\n<li>Experience with crypto or stablecoins, though deep crypto knowledge isn't required</li>\n</ul>\n<p><span>Don't meet all the requirements? Don't sweat it. We’re passionate about building a diverse team of humans and as such, if you think you've got what it takes for our chaotic-but-fun, remote-friendly, start-up environment—apply anyway, detailing your relevant transferable skills in your cover letter. While we have",
+      "posted_at": "2026-12-01T06:03:41+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Tue, 01 Dec 2026 06:03:41 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-01T08:19:33.588412+00:00",
+      "first_seen_at": "2026-12-01T08:19:33.588412+00:00",
+      "last_checked_at": "2026-12-01T08:19:35.152748+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 82,
+      "match_reasons": [
+        "Title matches design role: 'product designer'",
+        "Skill: react (+12)",
+        "Remote worldwide — eligible from Ethiopia"
+      ],
+      "match_category": "design",
+      "age_hours": 2.27,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::airbnb-software-engineer-profile-community-web": {
+      "fingerprint": "weworkremotely::airbnb-software-engineer-profile-community-web",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "airbnb-software-engineer-profile-community-web",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web",
+      "apply_url": "",
+      "title": "Software Engineer, Profile & Community, Web",
+      "company": "Airbnb",
+      "location": "Anywhere in the World",
+      "work_location": "Anywhere in the World",
+      "description": "<p>\n  <strong>Headquarters:</strong> Remote, USA\n</p>\n\n<div class=\"content-intro\"><p><span>Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.</span></p></div><h4><strong>The Community You Will Join&nbsp;</strong></h4>\n<p>As a Web Engineer on the Profile &amp; Community team within Airbnb’s Passport &amp; Commerce organization, you’ll help build the social layer of Airbnb: a trusted social graph of real-world connections, the social features built on top of it, and the foundations that let people connect with the travelers they know and the people they meet along the way. The team is highly collaborative with its partners in design, product, data science, legal, and marketing to deliver features and experiences used by millions of people. We work closely with other engineering teams to ensure we build systems that are performant and configurable with architecture that's scalable and robust.</p>\n<p>&nbsp;</p>\n<p><strong>A typical day</strong></p>\n<ul>\n<li>Collaborate with cross-functional partners such as Product Managers, Experience Designers and Engineers to design and deliver high-quality products on web</li>\n<li>Deliver high-impact social initiatives end to end.</li>\n<li>Build efficient and reusable web components and architect reliable, performant, and scalable solutions</li>\n<li>Identify areas of improvement and drive web best practices</li>\n<li>Working closely with Android and iOS engineers on the team to develop foundational, cross platform solutions</li>\n</ul>\n<h3>&nbsp;</h3>\n<h3><strong>Your Expertise</strong></h3>\n<ul>\n<li>3+ years’ experience developing Web applications at scale with a high volume of users</li>\n<li>Strong expertise building and maintaining high-performance and scalable Web frontend experiences using Javascript/Typescript</li>\n<li>Experience with modern JavaScript/Typescript libraries and tooling (e.g. React, graphql)</li>\n<li>Fluency in HTML, CSS, and related web technologies</li>\n<li>Love collaborating via code reviews and architecture discussions, and are motivated to improve their teammates’ productivity</li>\n<li>You possess strong product sense and a passion for UX product development</li>\n<li>Demonstrated ability to collaborate with Product Management, Design, and other iOS, Android, and Web Engineers</li>\n<li>[Bonus] Experience with animation libraries.</li>\n</ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><span><strong><span>How We'll Take Care of You:</span></strong></span></p>\n<p class=\"p1\"><span>Our job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits. &nbsp;</span></p></div><div class=\"title\">Pay Range</div><div class=\"pay-range\"><span>$162,000</span><span class=\"divider\">—</span><span>$186,000 USD</span></div></div></div><div class=\"content-conclusion\"><p>&nbsp;</p>\n<p><span><strong>Reasonable Accommodations:</strong> We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</span></p>\n<p><span><strong>A Note on Recruiting Scams:</strong> Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @<a href=\"http://airbnb.com\">airbnb.com</a> or @<a href=\"http://ext.airbnb.com\">ext.airbnb.com</a> email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing.&nbsp; We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates to remain vigilant of these recruiting scams and not share sensitive information if you do not believe an individual is actually affiliated with Airbnb.</span></p>\n<p>&nbsp;</p></div>\n\n<p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web\">https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web</a></p>",
+      "posted_at": "2026-12-01T06:02:37+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Tue, 01 Dec 2026 06:02:37 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-01T08:19:35.131688+00:00",
+      "first_seen_at": "2026-12-01T08:19:35.131688+00:00",
+      "last_checked_at": "2026-12-01T08:19:35.152748+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 100,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: react (+12)",
+        "Skill: typescript (+10)",
+        "Skill: javascript (+8)",
+        "Skill: html (+6)",
+        "Skill: css (+6)",
+        "Remote worldwide — eligible from Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 2.28,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::airbnb-software-engineer-passport-commerce-web": {
+      "fingerprint": "weworkremotely::airbnb-software-engineer-passport-commerce-web",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "airbnb-software-engineer-passport-commerce-web",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web",
+      "apply_url": "",
+      "title": "Software Engineer, Passport & Commerce, Web",
+      "company": "Airbnb",
+      "location": "Anywhere in the World",
+      "work_location": "Anywhere in the World",
+      "description": "<p>\n  <strong>Headquarters:</strong> Remote, USA\n</p>\n\n<div class=\"content-intro\"><p><span>Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.</span></p></div><p><strong>The Community You Will Join:</strong></p>\n<ul>\n<li>Passport &amp; Commerce builds the trusted account and commerce foundation that lets anyone, anywhere, become part of the Airbnb community — from their first sign-up, through the profile and connections they build, to every booking, benefit, and business transaction along the way.</li>\n<li>We're a newly formed org within Guest &amp; Host that brings together identity and commerce foundations under one roof. Our mission is to move Airbnb beyond the transaction — building a world where accounts create trust, value sticks, and the benefits our community earns travel with them, and their businesses, wherever they go.</li>\n<li>You'll work closely with Payments and Wallet engineering, Identity &amp; Privacy, Profile &amp; Community, and Guest &amp; Host product, design, and data science partners as we stand up this team's roadmap and technical foundations.</li>\n</ul>\n<p><strong>The Difference You Will Make:</strong></p>\n<ul>\n<li>As a Software Engineer on the Web team within Passport &amp; Commerce, you will build the web experiences that bring various account features to life for millions of guests and hosts. You'll own well-scoped features from technical design through launch, working closely with your backend, iOS, Android, and design counterparts.</li>\n<li>Success in this role looks like shipping reliable, performant, and polished web experiences that keep parity with our iOS and Android surfaces, growing your ownership over time as the web presence for this team expands, and becoming a dependable contributor the team can count on to deliver.</li>\n</ul>\n<p><strong>A Typical Day:</strong></p>\n<ul>\n<li>Design and build web features using modern, component-driven React and TypeScript</li>\n<li>Partner with product and design to turn new concepts into polished, accessible web experiences</li>\n<li>Collaborate with backend, iOS, and Android engineers to keep feature behavior and data consistent across platforms</li>\n<li>Write clean, well-tested, maintainable code, and actively participate in code and design reviews</li>\n<li>Learn from and collaborate with senior engineers on the team, and contribute to shared web patterns and best practices as the team scales</li>\n<li>Troubleshoot and resolve bugs, performance, and reliability issues affecting the web app</li>\n</ul>\n<p><strong>Your Expertise:</strong></p>\n<ul>\n<li>3+ years of professional front-end/web engineering experience, including shipping features in a large-scale, production consumer web application</li>\n<li>Proficiency in TypeScript and React (or a comparable modern framework), including component-driven architecture, state management, and data-fetching patterns (e.g., GraphQL)</li>\n<li>Experience working with backend and other platform (iOS and Android) engineers to integrate APIs and keep cross-platform experiences consistent</li>\n<li>A track record of delivering features from technical design through launch and iteration, with growing scope and independence</li>\n<li>Strong communication and collaboration skills, and a habit of seeking and acting on feedback</li>\n<li>Comfort operating with some ambiguity, including on a newly formed team establishing new surfaces for the first time</li>\n<li>Solid understanding of web performance, accessibility (WCAG), responsive design, and CI/deployment practices for a large-scale consumer site</li>\n</ul>\n<p>&nbsp;</p>\n<p><span><strong>Your Location:</strong></span></p>\n<p><span><span>This position is US - Remote Eligible. The role may include occasional work at an Airbnb office or attendance at offsites, as agreed to with your manager. While the position is Remote Eligible, you must live in a state where Airbnb, Inc. has a registered entity. </span><a href=\"https://careers.airbnb.com/\">Click here for the up-to-date list of excluded states. This list is continuously evolving, so please check back with us if the state you live in is on the exclusion list</a><span> . If your position is employed by another Airbnb entity, your recruiter will inform you what states you are eligible to work from.</span></span></p>\n<p>&nbsp;</p>\n<p><span><strong>Our Commitment To Inclusion &amp; Belonging:</strong></span></p>\n<p><span>Airbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply.</span></p",
+      "posted_at": "2026-12-01T06:02:30+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Tue, 01 Dec 2026 06:02:30 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-01T08:19:35.131764+00:00",
+      "first_seen_at": "2026-12-01T08:19:35.131764+00:00",
+      "last_checked_at": "2026-12-01T08:19:35.152748+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 100,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: responsive design (+8)",
+        "Skill: accessibility (+8)",
+        "Skill: wcag (+10)",
+        "Skill: react (+12)",
+        "Skill: typescript (+10)",
+        "Remote worldwide — eligible from Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 2.28,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::maven-clinic-staff-software-engineer-identity-platform": {
+      "fingerprint": "weworkremotely::maven-clinic-staff-software-engineer-identity-platform",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "maven-clinic-staff-software-engineer-identity-platform",
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-identity-platform",
+      "apply_url": "",
+      "title": "Staff Software Engineer, Identity Platform",
+      "company": "Maven Clinic",
+      "location": "Anywhere in the World",
+      "work_location": "Anywhere in the World",
+      "description": "<p>\n  <strong>Headquarters:</strong> New York, NY; Remote, US (Hub cities)\n</p>\n\n<div class=\"content-intro\"><p>Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com</p>\n<p><strong>An award-winning culture working towards an important mission –&nbsp; Maven Clinic is a recipient of over 30 workplace and innovation awards, including:&nbsp;</strong></p>\n<ul>\n<li>TIME 100 Most Influential Companies (2023, 2026)</li>\n<li>Fortune Change the World (2024)</li>\n<li>CNBC Disruptor 50 List (2022, 2023, 2024)</li>\n<li>Fortune Best Workplaces for Millennials (2024)</li>\n<li>Fortune Best Workplaces in Health Care (2024)</li>\n<li>Fast Company Most Innovative Companies (2020, 2023)</li>\n<li>Fortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)</li>\n</ul></div><p><strong>About the Role</strong></p>\n<p>As a staff level software engineer at Maven Clinic, you will be responsible for driving the technical vision and roadmap for our Identity Platform. You will lead the design, development, and maintenance of highly scalable, performant, and reliable authentication and authorization systems that secure access across Maven's growing product and platform ecosystem. You will work closely with cross-functional teams to ensure the delivery of high-quality identity solutions that meet the needs of our customers and adhere to Maven's quality and security standards.</p>\n<p><strong>As a Staff Software Engineer at Maven, you will:</strong></p>\n<ul>\n<li>Lead the design, development, and maintenance of highly scalable, performant, and reliable authentication and authorization systems, including login flows, session management, token issuance, and access control.</li>\n<li>Propose, design, develop and implement cloud-based identity solutions that ensure the agility, flexibility, and scalability of our auth infrastructure including SSO, MFA, and federated identity integrations.</li>\n<li>Own and evolve Maven's auth platform, setting standards for how authentication and authorization are implemented consistently across services and client applications.</li>\n<li>Drive technical design discussions and provide guidance to team members on best practices, coding standards, and architecture principles for security-sensitive systems.</li>\n<li>Collaborate with and lead cross-functional teams — including product, security, and compliance — to drive the development of new auth features and ensure they meet the needs of our customers and adhere to Maven's quality standards.</li>\n<li>Mentor and guide mid-level engineers, helping to develop their technical skills and cultivate a culture of continuous learning and improvement.</li>\n<li>Identify and evaluate emerging technologies, tools, and trends in identity and access management that can drive innovation and improve the efficiency and effectiveness of our engineering processes.</li>\n</ul>\n<p><strong>We're looking for you to bring:</strong></p>\n<ul>\n<li>Bachelor's or Master's degree in Computer Science or related field, or equivalent experience.</li>\n<li>Minimum of 8 years of experience in backend development, with a proven track record of building highly scalable, performant, and reliable systems — including at least 3 years focused on authentication, authorization, or identity management.</li>\n<li>Deep expertise in modern auth protocols and standards: OAuth 2.0, OpenID Connect (OIDC), SAML, JWT, and MFA/passwordless flows.</li>\n<li>Experience designing and implementing complex distributed systems, including microservices architecture, containerization, and orchestration.</li>\n<li>Strong expertise in developing cloud-based solutions, with hands-on experience in one or more cloud platforms (AWS, Google Cloud, Azure, etc.), including infrastructure as code and serverless architectures.</li>\n<li>Experience building distributed systems with microservices and relational and NoSQL databases, with",
+      "posted_at": "2026-12-01T06:02:12+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Tue, 01 Dec 2026 06:02:12 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-01T08:19:35.132218+00:00",
+      "first_seen_at": "2026-12-01T08:19:35.132218+00:00",
+      "last_checked_at": "2026-12-01T08:19:35.152748+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "lead",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 65,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Remote worldwide — eligible from Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 2.29,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::clover-health-senior-software-engineer": {
+      "fingerprint": "weworkremotely::clover-health-senior-software-engineer",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "clover-health-senior-software-engineer",
+      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer",
+      "apply_url": "",
+      "title": "Senior Software Engineer",
+      "company": "Clover Health",
+      "location": "Anywhere in the World",
+      "work_location": "Anywhere in the World",
+      "description": "<p>\n  <strong>Headquarters:</strong> Remote - USA\n</p>\n\n<p>At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions.&nbsp;</p>\n<p>We are looking for a Senior Software Engineer with expertise in full-stack engineering. In this role, you will collaborate with developers, data scientists, healthcare professionals, and product managers to build tools that improve real-world health outcomes.</p>\n<p><strong>As a Senior Software Engineer, you will:</strong></p>\n<ul>\n<li>Simplify the complexities of healthcare by building scalable, efficient systems that enhance human efforts.</li>\n<li>Stay up-to-date with new tools and technologies to solve challenges and advance our goals.</li>\n<li>Help define and maintain development practices that enable fast iteration while ensuring quality, including writing tests and documenting key implementations.</li>\n<li>Collaborate with Product Managers and operational teams to conceptualize and develop new features.</li>\n</ul>\n<p><strong>You should get in touch if:</strong></p>\n<ul>\n<li>You have 5+ years of experience as a Software Engineer with proficiency in Python, Ruby, Go, C, or Java.</li>\n<li>You approach building and maintaining systems with maturity, rigor, and attention to scalability.</li>\n<li>you are comfortable working across different technical systems and concerns.</li>\n<li>You have experience building and refactoring complex (often distributed) systems.</li>\n</ul>\n<hr />\n<p><strong>Benefits Overview</strong>:</p>\n<ul>\n<li><strong>Financial Well-Being</strong>: Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.</li>\n<li><strong>Physical Well-Being</strong>: We prioritize the health and well-being of our employees and their families by offering comprehensive group medical coverage that include coverage for hospitalization, outpatient care, optical services, and dental benefits.</li>\n<li><strong>Mental Well-Being</strong>: We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, company holidays, access to mental health resources, and a generous annual leave policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.&nbsp;</li>\n<li><strong>Professional Development</strong>: We are committed to developing our talent professionally. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.</li>\n</ul>\n<p><em>Additional Perks:</em></p>\n<ul>\n<li>Reimbursement for office setup expenses</li>\n<li>Flexibility to work from home, enabling collaboration with global teams</li>\n<li>Paid parental leave for all new parents</li>\n<li>And much more!</li>\n</ul>\n<hr />\n<p><strong>About Counterpart Health: </strong>In 2018, Clover Health set out to do something unprecedented: build a clinically intuitive, AI-enabled solution that fits within physicians' workflows to help support the earlier diagnosis and management of chronic conditions.</p>\n<p>Years later, that vision is a reality, with thousands of practitioners using Counterpart Assistant during patient visits to improve disease management, reduce medical expenses, and drive success in value-based care.</p>\n<p>With an exceptional team of value-based care and technology experts, Counterpart Health is driving value-based care at the speed of software.</p>\n<p>Counterpart Health is a subsidiary of Clover Health. From Clover’s inception, Diversity &amp; Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people's lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one’s identity. All of our employee’s points of view are key to our success, and inclusion is everyone's responsibility.</p>\n<hr />\n<p><em>Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We are an</em><a href=\"https://e-verify.uscis.gov/esp/media/resourcesContents/E-Verify_Participation_Poster.pdf\"><em> </em><em>E-Verify</em></a><em> company.<br /><br /></em></p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p>Final pay is b",
+      "posted_at": "2026-12-01T06:01:22+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Tue, 01 Dec 2026 06:01:22 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-01T08:19:35.132372+00:00",
+      "first_seen_at": "2026-12-01T08:19:35.132372+00:00",
+      "last_checked_at": "2026-12-01T08:19:35.152748+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 65,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Remote worldwide — eligible from Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 2.3,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::maven-clinic-staff-software-engineer-ai-ml": {
+      "fingerprint": "weworkremotely::maven-clinic-staff-software-engineer-ai-ml",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "maven-clinic-staff-software-engineer-ai-ml",
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml",
+      "apply_url": "",
+      "title": "Staff Software Engineer, AI/ML",
+      "company": "Maven Clinic",
+      "location": "Anywhere in the World",
+      "work_location": "Anywhere in the World",
+      "description": "<p>\n  <strong>Headquarters:</strong> New York, NY; Remote, US (Hub cities)\n</p>\n\n<div class=\"content-intro\"><p>Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife — improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com</p>\n<p><strong>An award-winning culture working towards an important mission –&nbsp; Maven Clinic is a recipient of over 30 workplace and innovation awards, including:&nbsp;</strong></p>\n<ul>\n<li>TIME 100 Most Influential Companies (2023, 2026)</li>\n<li>Fortune Change the World (2024)</li>\n<li>CNBC Disruptor 50 List (2022, 2023, 2024)</li>\n<li>Fortune Best Workplaces for Millennials (2024)</li>\n<li>Fortune Best Workplaces in Health Care (2024)</li>\n<li>Fast Company Most Innovative Companies (2020, 2023)</li>\n<li>Fortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024)</li>\n</ul></div><p><strong>As a Staff ML/AI Engineer at Maven, you will:</strong></p>\n<ul>\n<li>Design, build, and deploy end-to-end AI-powered solutions using AI models (e.g., OpenAI, Gemini) and modern orchestration techniques such as RAG, multi-call prompting, and agent frameworks to power intelligent product experiences.</li>\n<li>Work with product, data, and engineering teams to turn rich healthcare data into actionable insights and intelligent workflows that improve the care journey for both members and providers.</li>\n<li>Develop robust ML pipelines and platform components that enable model experimentation, fine-tuning, training from scratch when needed, and deployment in production environments — with a strong focus on scalability, safety, and performance.</li>\n<li>Collaborate cross-functionally to prototype and productionize AI-driven features such as personalization, care routing, decision support, and summarization.</li>\n<li>Drive architecture discussions and technical decision-making across AI/ML systems, promoting best practices in coding, design, and evaluation of AI models.</li>\n<li>Mentor engineers and data scientists across the organization, fostering a strong culture of curiosity, experimentation, and AI fluency.</li>\n<li>Stay on the pulse of the evolving LLM and applied AI landscape, continuously exploring how to bring cutting-edge advancements into Maven’s platform.</li>\n</ul>\n<p><strong>We're looking for you to bring:</strong></p>\n<ul>\n<li>A strong track record in either:</li>\n<ul>\n<li>Building AI-powered applications using foundation models and orchestration techniques (e.g., RAG, agents, LangChain, vector search), or</li>\n<li>Deep experience as a data scientist working across the data science lifecycle — from understanding messy, complex datasets to training or fine-tuning models that deliver measurable business impact.</li>\n</ul>\n<li>Experience integrating and deploying foundation models via platforms like OpenAI, Google Vertex AI, or similar.</li>\n<li>A clear understanding of how to work with health-related datasets, including user behavior, care journeys, health profiles, and provider interactions.</li>\n<li>Fluency in Python and experience with backend or platform engineering in one or more additional languages (Go, Java, etc.).</li>\n<li>Familiarity with cloud-native systems (e.g., containerization, orchestration, distributed systems) and how to operationalize AI solutions within them.</li>\n<li>Experience with data preprocessing, feature engineering, model evaluation, and end-to-end ML deployment workflows.</li>\n<li>A collaborative mindset, strong communication skills, and a passion for using AI to improve healthcare outcomes.</li>\n<li>Bachelor's or Master's degree in Computer Science or related field, or equivalent experience.</li>\n<li>Minimum of 8 years of experience in backend development, platform architecture and ML/AI platform or products, with a proven track record of building highly scalable, performant, and reliable systems with modem technologies.</li>\n</ul>\n<p>The base salary range for this role is $220,000 - $300,000 per year. You",
+      "posted_at": "2026-11-30T18:33:31+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Mon, 30 Nov 2026 18:33:31 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-01T08:19:35.132785+00:00",
+      "first_seen_at": "2026-12-01T08:19:35.132785+00:00",
+      "last_checked_at": "2026-12-01T08:19:35.152748+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "lead",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 65,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Remote worldwide — eligible from Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 13.77,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_walmart-com_usa-software-engineer-ii": {
+      "fingerprint": "himalayas::hm_walmart-com_usa-software-engineer-ii",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_walmart-com_usa-software-engineer-ii",
+      "url": "https://himalayas.app/companies/walmart-com/jobs/usa-software-engineer-ii",
+      "source_job_url": "https://himalayas.app/companies/walmart-com/jobs/usa-software-engineer-ii",
+      "apply_url": "https://himalayas.app/companies/walmart-com/jobs/usa-software-engineer-ii",
+      "title": "(USA) Software Engineer II",
+      "company": "Walmart - Internal",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Developer, Software Engineer\n\nPosition Summary...  Role summary: As a Software Engineer II at Walmart, you will deliver high-quality software solutions by collaborating with cross-functional teams to design, develop, and maintain scalable applications and services.\n\nPosition Summary... Role summary: As a Software Engineer II at Walmart, you will deliver high-quality software solutions by collaborating with cross-functional teams to design, develop, and maintain scalable applications and services. You will apply object-oriented programming principles, integrate AI/ML components, and drive continuous development through automated testing and CI/CD pipelines. This role requires strong problem-solving skills, technical judgment, and the ability to translate complex requirements into effective designs. You will contribute to innovation, uphold coding standards, and support project goals while ensuring alignment with business objectives and customer needs. About the team: The Walmart Item Catalog serving team develops critical services and systems that enable partners to manage product catalogs across multiple sales channels. The team is dedicated to delivering accurate, high-quality product content to enhance customer experience in both online and physical stores. Leveraging advanced technologies, team members lead software design, maintain architecture standards, and drive engineering efficiency. Collaboration and innovation are key as the team addresses complex challenges to provide scalable, reliable solutions that support Walmart’s eCommerce growth and operational excellence. What you'll do... What you'll do: Develop, implement, and maintain scalable software solutions using languages such as JavaScript, Python, and C++. Collaborate with cross-functional teams to translate requirements into technical designs and deliver high-quality features. Write clean, efficient, and well-documented code following object-oriented programming and documentation-based coding standards. Integrate AI/ML components and leverage generative AI tools to enhance development efficiency and innovation. Conduct code reviews, debugging, and quality assurance to ensure reliability and performance. Drive continuous integration, automated testing, and deployment processes to support software lifecycle management. Monitor application performance and resolve technical issues to meet project milestones and business objectives. What you'll bring: Proficiency in object-oriented programming and documentation-based coding practices to ensure modular, maintainable software. Experience with full software development lifecycle including continuous integration, automated testing, and deployment. Strong problem-solving skills with the ability to analyze requirements and translate them into technical designs. Familiarity with AI/ML integration and generative AI tools to enhance development efficiency. Ability to conduct code reviews, debugging, and quality assurance to maintain high standards. Effective collaboration and communication skills to work across teams and with stakeholders. Commitment to delivering reliable, scalable, and secure software solutions. At Walmart, we offer competitive pay as well as performance-based bonus awards and other great benefits for a happier mind, body, and wallet. Health benefits include medical, vision and dental coverage. Financial benefits include 401(k), stock purchase and company-paid life insurance. Paid time off benefits include PTO (including sick leave), parental leave, family care leave, bereavement, jury duty, and voting. Other benefits include short-term and long-term disability, company discounts, Military Leave Pay, adoption and surrogacy expense reimbursement, and more. You will also receive PTO and/or PPTO that can be used for vacation, sick leave, holidays, or other purposes. The amount you receive depends on your job classification and length of employment. It will meet or exceed the requirements of paid sick leave laws, where applicable.    For information about PTO, see .  Live Better U is a Walmart-paid education benefit program for full-time and part-time associates in Walmart and Sam's Club facilities. Programs range from high school completion to bachelor's degrees, including English Language Learning and short-form certificates. Tuition, books, and fees are completely paid for by Walmart. Eligibility requirements apply to some benefits and may depend on your job classification and length of employment. Benefits are subject to change and may be subject to a specific plan or program terms. For information about benefits and eligibility, see One.Walmart. The annual salary range for this position is $104,000.00 - $202,000.00   Additional compensation includes annual or quarterly performance bonuses.  Additional compensation for certain positions may also include : - Stock ㅤ ㅤ ㅤ ㅤ ‎ Minimum Qualifications... Outlined below are the required minimum qualifications for this position. If n",
+      "posted_at": "2026-12-01T07:27:35+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1796110055",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-01T08:19:39.731743+00:00",
+      "first_seen_at": "2026-12-01T08:19:39.731743+00:00",
+      "last_checked_at": "2026-12-01T08:19:55.729228+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": 104000,
+      "salary_max": 202000,
+      "salary_currency": "USD",
+      "match_score": 53,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: javascript (+8)",
+        "Remote restricted — may not include Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 0.87,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_one-inc_senior-front-end-engineer-angular": {
+      "fingerprint": "himalayas::hm_one-inc_senior-front-end-engineer-angular",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_one-inc_senior-front-end-engineer-angular",
+      "url": "https://himalayas.app/companies/one-inc/jobs/senior-front-end-engineer-angular",
+      "source_job_url": "https://himalayas.app/companies/one-inc/jobs/senior-front-end-engineer-angular",
+      "apply_url": "https://himalayas.app/companies/one-inc/jobs/senior-front-end-engineer-angular",
+      "title": "Senior Front-End Engineer (Angular)",
+      "company": "One-Inc",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Developer, Frontend Engineer, Web Developer, Angular Developer, UI Engineer\n\nPosition Title: Senior Front-End Engineer (Angular)Department: Technology Reports To: Engineering Manager Location: US, remote One Inc does not offer visa sponsorship, including H1-B sponsorship.\n\nPosition Title: Senior Front-End Engineer (Angular) Department: Technology Reports To: Engineering Manager Location: US, remote One Inc does not offer visa sponsorship, including H1-B sponsorship. One Inc does not accept unsolicited candidate submissions from staffing agencies or recruiters. Overview: One Inc is seeking a Senior Front-End Engineer (Angular) to design, build, and own modern, scalable web applications that power critical consumer payment and onboarding workflows. In this role, you will translate complex business and payment logic into intuitive, secure, and high-performance user interfaces. You will work closely with Product, Design, Backend, and QA teams, while also helping define frontend standards, architecture, and best practices. This role requires strong technical depth in Angular, a product mindset, and a high level of ownership from design through production. Key Responsibilities: Design, build, and maintain production grade Angular applications used in customer facing platforms Own front-end delivery end-to-end, from requirements and technical design through release and ongoing maintenance Collaborate closely with product managers, UX designers, backend engineers, and QA to deliver cohesive solutions Translate complex workflows and payment logic into simple, intuitive, and accessible user experiences Define and uphold front-end architecture, coding standards, and reusable component patterns Contribute to and maintain shared UI components or design systems Optimize applications for performance, accessibility (WCAG), responsiveness, and cross browser compatibility Integrate with RESTful and event driven APIs , including authentication and authorization flows Ensure frontend implementations comply with security, privacy, and regulatory requirements Participate in code reviews , provide technical guidance, and mentor other engineers Contribute to architectural decisions and the long-term frontend technical strategy Required Qualifications: Bachelor's degree in computer science or a related field, or equivalent practical experience 6-8+ years of experience building modern, production web applications Deep, hands-on experience with Angular and its ecosystem (TypeScript, RxJS, Angular CLI) Strong proficiency in JavaScript, TypeScript, HTML, and CSS Experience with state management patterns and tools (NgRx or similar) Solid understanding of modular front-end architecture and component-based design Experience integrating with backend APIs and handling authentication flows Experience working with relational databases like MS SQL and PostgreSQL, good understanding of database principles and ACID properties Strong knowledge of web performance optimization and accessibility standards Strong communication skills and the ability to collaborate across disciplines Preferred Qualifications: Experience implementing ASP.NET based microservices and BFFs Experience in payments, fintech, or other regulated industries Familiarity with PCI compliant or security sensitive user workflows Exposure to design systems or micro front-end architectures Hands-on experience with front-end testing frameworks (unit and E2E; Cypress preferred) Cloud platform experience (AWS, Azure, or GCP) Desired Traits: Strong sense of ownership and accountability Comfortable operating in complex, fastmoving environments User-focused mindset with attention to detail and quality Willingness to influence technical standards and help elevate the team Additional Requirements: This position may periodically require work outside of standard business hours, including evenings and weekends, to support business needs. Employment is contingent upon successful completion of background screening requirements. One Inc may conduct periodic background checks at any time during employment, as permitted by applicable law and company policy. Physical Demands: The conditions herein are representative of those that must be met by an employee to successfully perform the essential functions of this job.  Reasonable accommodations may be made to enable individuals with disabilities to perform the essential job functions. Environment: Standard indoor office setting; exposure to computer screens. Physical: Requires repetitive motion. Substantial movements/motions of the wrists hands, and/or fingers.  Sufficient mobility to work in an office setting; stand or sit for prolonged periods of time; operate office equipment including use of a computer keyboard, mouse, scanner and other tools as needed. Vision: See in the normal vision range with or without correction; vision sufficient to read computer screens and printed documents. Hearing: Ability to hear in the normal audio range wit",
+      "posted_at": "2026-12-01T06:35:13+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1796106913",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-01T08:19:45.733593+00:00",
+      "first_seen_at": "2026-12-01T08:19:45.733593+00:00",
+      "last_checked_at": "2026-12-01T08:19:55.729228+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "senior",
+      "salary_min": 140000,
+      "salary_max": 150000,
+      "salary_currency": "USD",
+      "match_score": 80,
+      "match_reasons": [
+        "Title matches frontend role: 'front-end'",
+        "Skill: design system (+12)",
+        "Skill: accessibility (+8)",
+        "Skill: wcag (+10)",
+        "Skill: typescript (+10)",
+        "Skill: javascript (+8)",
+        "Remote restricted — may not include Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.75,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_bestpass-inc_senior-software-engineer-ai": {
+      "fingerprint": "himalayas::hm_bestpass-inc_senior-software-engineer-ai",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_bestpass-inc_senior-software-engineer-ai",
+      "url": "https://himalayas.app/companies/bestpass-inc/jobs/senior-software-engineer-ai",
+      "source_job_url": "https://himalayas.app/companies/bestpass-inc/jobs/senior-software-engineer-ai",
+      "apply_url": "https://himalayas.app/companies/bestpass-inc/jobs/senior-software-engineer-ai",
+      "title": "Senior Software Engineer - AI",
+      "company": "Bestpass, Inc.",
+      "location": "Canada",
+      "work_location": "Canada",
+      "description": "Categories: Developer, Data Science, Software Engineer, AI Engineer, AI Platform Engineer, Machine Learning Engineer, Platform Engineer\n\nFleetworthy offers the only complete technology suite for fleet readiness, uniting safety and compliance, toll management, and weigh station bypass solutions.\n\nFleetworthy offers the only complete technology suite for fleet readiness, uniting safety and compliance, toll management, and weigh station bypass solutions. We help fleets streamline operations, control costs, and operate with confidence. Trusted by 75% of the top fleets in North America, Fleetworthy offers the most adopted toll management solution and largest weigh station bypass network. Going beyond regulatory requirements, our safety and compliance capabilities strengthen safety programs and enable proactive audit readiness. We support millions of vehicles and drivers and are recognized across the industry for innovation and leadership. Fleetworthy is shaping the future of fleet readiness with AI-enabled, connected fleet technology that keeps drivers safe, fleets compliant, and operations running at peak efficiency. Learn more at . About the role: We're hiring a Senior Software Engineer for the AI Platform team. The team builds AI agents and products across Fleetworthy's fleet readiness suite, the shared platform they run on, and the tooling that helps every engineering team build with agents. Above all, we need someone who ships working software to production and keeps it running. The work spans four areas: AI agents and products for customers and internal teams, across safety and compliance, toll management and weigh station bypass Enterprise context layer that gives agents permission-aware access to company knowledge and data Agentic engineering tooling and practices used across all engineering teams Automated workflows for problems that don't need an agent What you ship affects fleet safety, compliance and operations directly. This is a senior role on a small team: you'll own systems long term and help set how engineering builds with agents. Responsibilities: Ship working software to production frequently, in small increments, and lead projects end to end from spec to launch Build and deploy AI agents and AI features for customers and internal teams Build and extend the enterprise context layer: connectors, retrieval, permission enforcement and MCP access Build shared tooling and practices that help other teams build with agents Choose between an agent and a deterministic workflow, and build either Provision and run the infrastructure behind what you build: environments, pipelines and deployments Turn loose problems from product, support and engineering into clear requirements Own what you ship once it's live: monitoring, evals, cost and failure handling Mentor engineers on the team and across engineering How we work: Our engineers use coding agents as their main way of building software. Most of your time goes to defining work, checking what agents produce and making the calls that matter. That means breaking work into pieces an agent can finish and you can verify, running agents in parallel, and relying on tests, CI and agent review so speed doesn't cost quality. Requirements: Senior engineer with a track record of shipping software to production frequently and owning it after release Experience shipping AI agents or AI features to production that users rely on today Proficiency in Agentic SDLC, with coding agents as the primary way of building software Advanced skills with Python and/or TypeScript Hands-on experience with LLM APIs, MCP and agent frameworks, including when not to use one Experience with retrieval systems (search, RAG) and permission-aware data access Experience using evals and data to decide when an agent is ready to ship and whether it's working DevOps experience: Docker, Kubernetes or managed container platforms, infrastructure as code (Terraform or similar) and building CI/CD pipelines Experience running production services: observability (Datadog or similar), alerting, secrets and identity management, and incident response Proficient in SQL and PostgreSQL Strong live communication skills, ability to work independently, and candor about what you don't know Preferred, but not required: Background in fleet operations, transportation or logistics Databricks, including Unity Catalog or Genie Enterprise search connectors (Confluence, SharePoint, Jira, Slack) and vector databases Identity and access control for services and agents Workflow orchestration or automation platforms Azure (App Service, AKS, Azure DevOps) or AWS Fleetworthy is committed to fostering a diverse and inclusive culture that is respectful and welcoming of individual differences. We are proud to be an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion or belief (or lack thereof), sex, nationality, national or ethnic origin, civil statu",
+      "posted_at": "2026-12-01T06:27:17+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1796106437",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-01T08:19:45.745017+00:00",
+      "first_seen_at": "2026-12-01T08:19:45.745017+00:00",
+      "last_checked_at": "2026-12-01T08:19:55.729228+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 55,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: typescript (+10)",
+        "Remote restricted — may not include Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.88,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_centurylink_lead-software-engineer-remote-us-4508264935": {
+      "fingerprint": "himalayas::hm_centurylink_lead-software-engineer-remote-us-4508264935",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_centurylink_lead-software-engineer-remote-us-4508264935",
+      "url": "https://himalayas.app/companies/centurylink/jobs/lead-software-engineer-remote-us-4508264935",
+      "source_job_url": "https://himalayas.app/companies/centurylink/jobs/lead-software-engineer-remote-us-4508264935",
+      "apply_url": "https://himalayas.app/companies/centurylink/jobs/lead-software-engineer-remote-us-4508264935",
+      "title": "Lead Software Engineer (Remote, US)",
+      "company": "CenturyLink",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Developer, Field Service Developer, Salesforce Engineer, Field Service Management Engineer, Software Engineer, Senior Lead Software Developer, Lead Software Engineering, Developer\n\nLumen is the trusted network for the AI‑powered world, connecting people, data, and applications through our expansive fiber network and connected ecosystem.\n\nLumen is the trusted network for the AI‑powered world, connecting people, data, and applications through our expansive fiber network and connected ecosystem. We enable secure, high‑performance connectivity across cloud, edge, and AI workloads for enterprises, governments, and communities. At Lumen, you’ll work on infrastructure customers rely on today and build for what’s next, where performance, security, and resilience matter. This is a high accountability environment where bold ideas drive real innovation for our customers, partners, and industry. The work is challenging, expectations are clear, and trust is built into how we operate. If you’re ready to take ownership, deliver meaningful impact, and help shape the future of AI‑ready connectivity, join us today. The Role As the Lead Salesforce Software Engineer, you will be responsible for designing, building, and maintaining scalable, secure, and reliable solutions for field operations. Provides technical leadership to a team of developers on the creation, delivery, and integration of complex software solutions that meet business requirements. Only U.S. citizens or Permanent Residents/Green Card holders will be considered for this position. Salesforce Field Service (FSL/SFS) and SFS Mobile App Development experience is highly preferred. Location This role is designated as a fully remote position within the United States. The Main Responsibilities Lead the design, configuration, development, testing, deployment, and ongoing support of Salesforce Field Service and the SFS Mobile App for field technician and dispatcher workflows. Own end-to-end technical solution design for complex field service capabilities, including Work Orders, Service Appointments, Service Resources, Service Territories, Work Types, Scheduling Policies, Dispatcher Console, Field Service Mobile, and offline/mobile-first experiences. Develop scalable, secure, and maintainable Salesforce solutions using Apex, Lightning Web Components, Flows, Platform Events, Custom Metadata, SOQL, and Visualforce where needed. Integrate Salesforce Field Service with enterprise platforms and legacy field operations systems using REST/SOAP APIs, MuleSoft, middleware, event-driven architecture, and data synchronization patterns. Design and optimize scheduling, routing, appointment booking, capacity, technician skill matching, dispatch gating, and real-time technician notification capabilities to improve field productivity and customer experience. Partner with Product, Operations, Dispatch, Field Operations, Architecture, Security, and Engineering teams to translate business outcomes, KPIs, and user stories into durable technical designs and delivery plans. Provide technical leadership within Agile teams by guiding solution design, breaking down complex work, reviewing code, mentoring engineers, establishing engineering standards, and ensuring production readiness. Lead design and implementation of AI-enabled field service capabilities, including work order summaries, technician recommendations, knowledge retrieval, anomaly detection, predictive insights, and intelligent automation. Evaluate and implement Salesforce Agentforce use cases for field technician assistance, guided troubleshooting, knowledge-grounded answers, job preparation, next-best-action workflows, and back-office automation. Apply responsible AI practices, including grounding strategy, prompt design, guardrails, auditability, privacy, security, access control, and alignment with Lumen AI governance processes. Build observability, exception handling, automated testing, CI/CD deployment pipelines, and operational dashboards to improve quality, reliability, supportability, and incident response. Provide production support, root-cause analysis, defect resolution, and continuous improvement for Salesforce Field Service desktop and mobile capabilities. Create and maintain technical documentation, design artifacts, release notes, support runbooks, user enablement materials, and knowledge transfer content. Communicate clearly with technical and non-technical stakeholders, presenting design decisions, tradeoffs, risks, dependencies, and delivery progress in an executive-ready manner. What We Look For in a Candidate Required Qualifications: 8+ years of professional software engineering experience, including hands-on design, development, testing, deployment, and support of enterprise applications. 5+ years of Salesforce development experience with strong hands-on expertise in Service Cloud and Salesforce Field Service. 2+ years of Salesforce Field Service and Field Service Mobile App development experience, ",
+      "posted_at": "2026-12-01T06:27:16+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1796106436",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-01T08:19:45.755084+00:00",
+      "first_seen_at": "2026-12-01T08:19:45.755084+00:00",
+      "last_checked_at": "2026-12-01T08:19:55.729228+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "lead",
+      "salary_min": 105786,
+      "salary_max": 155152,
+      "salary_currency": "USD",
+      "match_score": 45,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Remote restricted — may not include Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.88,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
     }
   },
   "source_runs": [
+    {
+      "source": "hays_uae",
+      "success": false,
+      "jobs_found": 0,
+      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
+      "checked_at": "2026-12-01T08:21:52.854332+00:00"
+    },
+    {
+      "source": "prism_digital",
+      "success": true,
+      "jobs_found": 12,
+      "error": "",
+      "checked_at": "2026-12-01T08:21:52.794904+00:00"
+    },
+    {
+      "source": "sawatech",
+      "success": true,
+      "jobs_found": 7,
+      "error": "",
+      "checked_at": "2026-12-01T08:21:26.430397+00:00"
+    },
+    {
+      "source": "email_alerts",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-01T08:21:25.153263+00:00"
+    },
+    {
+      "source": "rss_feeds",
+      "success": true,
+      "jobs_found": 93,
+      "error": "",
+      "checked_at": "2026-12-01T08:21:25.043544+00:00"
+    },
+    {
+      "source": "workday",
+      "success": true,
+      "jobs_found": 23,
+      "error": "",
+      "checked_at": "2026-12-01T08:21:23.941985+00:00"
+    },
+    {
+      "source": "personio",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-01T08:21:22.138101+00:00"
+    },
+    {
+      "source": "recruitee",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-01T08:21:20.094575+00:00"
+    },
+    {
+      "source": "ycombinator",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-01T08:21:17.891400+00:00"
+    },
+    {
+      "source": "dynamitejobs",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-01T08:21:17.839349+00:00"
+    },
+    {
+      "source": "wellfound",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-01T08:21:17.469801+00:00"
+    },
+    {
+      "source": "workable",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-01T08:21:17.354616+00:00"
+    },
+    {
+      "source": "smartrecruiters",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-01T08:21:17.327660+00:00"
+    },
+    {
+      "source": "ashby",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-01T08:21:17.290576+00:00"
+    },
+    {
+      "source": "lever",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-01T08:21:17.270911+00:00"
+    },
+    {
+      "source": "greenhouse",
+      "success": true,
+      "jobs_found": 613,
+      "error": "",
+      "checked_at": "2026-12-01T08:20:30.176723+00:00"
+    },
+    {
+      "source": "himalayas",
+      "success": true,
+      "jobs_found": 180,
+      "error": "",
+      "checked_at": "2026-12-01T08:19:55.729196+00:00"
+    },
+    {
+      "source": "workingnomads",
+      "success": true,
+      "jobs_found": 1,
+      "error": "",
+      "checked_at": "2026-12-01T08:19:39.623123+00:00"
+    },
+    {
+      "source": "jobicy",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-01T08:19:35.493236+00:00"
+    },
+    {
+      "source": "weworkremotely",
+      "success": true,
+      "jobs_found": 375,
+      "error": "",
+      "checked_at": "2026-12-01T08:19:35.152731+00:00"
+    },
+    {
+      "source": "remotive",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-01T08:19:33.309535+00:00"
+    },
+    {
+      "source": "remoteok",
+      "success": true,
+      "jobs_found": 100,
+      "error": "",
+      "checked_at": "2026-12-01T08:19:33.249554+00:00"
+    },
     {
       "source": "hays_uae",
       "success": false,
@@ -21349,160 +21981,6 @@
       "jobs_found": 620,
       "error": "",
       "checked_at": "2026-11-21T22:40:19.002327+00:00"
-    },
-    {
-      "source": "himalayas",
-      "success": true,
-      "jobs_found": 180,
-      "error": "",
-      "checked_at": "2026-11-21T22:39:44.048301+00:00"
-    },
-    {
-      "source": "workingnomads",
-      "success": true,
-      "jobs_found": 1,
-      "error": "",
-      "checked_at": "2026-11-21T22:39:27.450389+00:00"
-    },
-    {
-      "source": "jobicy",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T22:39:22.561172+00:00"
-    },
-    {
-      "source": "weworkremotely",
-      "success": true,
-      "jobs_found": 189,
-      "error": "",
-      "checked_at": "2026-11-21T22:39:22.081412+00:00"
-    },
-    {
-      "source": "remotive",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T22:39:20.470739+00:00"
-    },
-    {
-      "source": "remoteok",
-      "success": true,
-      "jobs_found": 100,
-      "error": "",
-      "checked_at": "2026-11-21T22:39:20.347235+00:00"
-    },
-    {
-      "source": "hays_uae",
-      "success": false,
-      "jobs_found": 0,
-      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
-      "checked_at": "2026-11-21T14:00:22.770146+00:00"
-    },
-    {
-      "source": "prism_digital",
-      "success": true,
-      "jobs_found": 12,
-      "error": "",
-      "checked_at": "2026-11-21T14:00:22.660857+00:00"
-    },
-    {
-      "source": "sawatech",
-      "success": true,
-      "jobs_found": 7,
-      "error": "",
-      "checked_at": "2026-11-21T13:59:56.147768+00:00"
-    },
-    {
-      "source": "email_alerts",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T13:59:55.004528+00:00"
-    },
-    {
-      "source": "rss_feeds",
-      "success": true,
-      "jobs_found": 46,
-      "error": "",
-      "checked_at": "2026-11-21T13:59:54.906572+00:00"
-    },
-    {
-      "source": "workday",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T13:59:53.972313+00:00"
-    },
-    {
-      "source": "personio",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T13:59:53.817429+00:00"
-    },
-    {
-      "source": "recruitee",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T13:59:52.405206+00:00"
-    },
-    {
-      "source": "ycombinator",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T13:59:49.682403+00:00"
-    },
-    {
-      "source": "dynamitejobs",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T13:59:49.536893+00:00"
-    },
-    {
-      "source": "wellfound",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T13:59:48.925834+00:00"
-    },
-    {
-      "source": "workable",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T13:59:48.545380+00:00"
-    },
-    {
-      "source": "smartrecruiters",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T13:59:48.489775+00:00"
-    },
-    {
-      "source": "ashby",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T13:59:48.364130+00:00"
-    },
-    {
-      "source": "lever",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T13:59:48.295745+00:00"
-    },
-    {
-      "source": "greenhouse",
-      "success": true,
-      "jobs_found": 620,
-      "error": "",
-      "checked_at": "2026-11-21T13:59:22.020485+00:00"
     }
   ],
   "recent_exclusions": [
@@ -21513,8 +21991,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T13:33:09.579Z",
       "posted_at": "2025-07-13T13:33:09.579000+00:00",
-      "detected_at": "2026-11-30T17:59:00.604956+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12124.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:52.794762+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12138.8h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -21523,8 +22001,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:24:34.456Z",
       "posted_at": "2025-07-13T14:24:34.456000+00:00",
-      "detected_at": "2026-11-30T17:58:58.514742+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12123.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:50.897627+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12138.0h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -21533,8 +22011,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:28:30.976Z",
       "posted_at": "2025-07-13T14:28:30.976000+00:00",
-      "detected_at": "2026-11-30T17:58:56.565036+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12123.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:48.842322+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12137.9h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -21543,8 +22021,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:43:38.360Z",
       "posted_at": "2025-07-14T12:43:38.360000+00:00",
-      "detected_at": "2026-11-30T17:58:54.526067+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12101.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:47.094890+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12115.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -21553,8 +22031,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:52:59.737Z",
       "posted_at": "2025-07-14T12:52:59.737000+00:00",
-      "detected_at": "2026-11-30T17:58:52.543573+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12101.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:44.890128+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12115.5h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -21563,8 +22041,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:16:19.904Z",
       "posted_at": "2025-07-14T13:16:19.904000+00:00",
-      "detected_at": "2026-11-30T17:58:50.497647+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12100.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:42.842845+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12115.1h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -21573,8 +22051,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:19:08.728Z",
       "posted_at": "2025-07-14T13:19:08.728000+00:00",
-      "detected_at": "2026-11-30T17:58:48.505725+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12100.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:40.758926+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12115.0h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -21583,8 +22061,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:38:12.008Z",
       "posted_at": "2025-07-14T13:38:12.008000+00:00",
-      "detected_at": "2026-11-30T17:58:46.482051+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12100.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:38.877920+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12114.7h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -21593,8 +22071,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:46:19.605Z",
       "posted_at": "2025-07-14T13:46:19.605000+00:00",
-      "detected_at": "2026-11-30T17:58:44.993684+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12100.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:37.079795+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12114.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -21603,8 +22081,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:53:23.456Z",
       "posted_at": "2025-07-14T13:53:23.456000+00:00",
-      "detected_at": "2026-11-30T17:58:42.569622+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12100.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:34.876241+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12114.5h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -21613,8 +22091,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:56:35.352Z",
       "posted_at": "2025-07-14T13:56:35.352000+00:00",
-      "detected_at": "2026-11-30T17:58:40.571955+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12100.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:33.383392+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12114.4h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -21623,8 +22101,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-09-16T05:43:39.124Z",
       "posted_at": "2025-09-16T05:43:39.124000+00:00",
-      "detected_at": "2026-11-30T17:58:38.906923+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 10572.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:30.962974+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 10586.6h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -21633,8 +22111,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 07:56:08 +0000",
       "posted_at": "2024-07-18T07:56:08+00:00",
-      "detected_at": "2026-11-30T17:58:33.981816+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20770.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:26.430273+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20784.4h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -21643,8 +22121,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:01:01 +0000",
       "posted_at": "2024-07-18T08:01:01+00:00",
-      "detected_at": "2026-11-30T17:58:33.981627+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20770.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:26.430075+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20784.3h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -21653,8 +22131,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:02:25 +0000",
       "posted_at": "2024-07-18T08:02:25+00:00",
-      "detected_at": "2026-11-30T17:58:33.981448+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20769.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:26.429887+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20784.3h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -21663,8 +22141,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:03:54 +0000",
       "posted_at": "2024-07-18T08:03:54+00:00",
-      "detected_at": "2026-11-30T17:58:33.981261+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20769.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:26.429688+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20784.3h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -21673,8 +22151,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:05:16 +0000",
       "posted_at": "2024-07-18T08:05:16+00:00",
-      "detected_at": "2026-11-30T17:58:33.981076+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20769.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:26.429481+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20784.3h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -21683,8 +22161,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:07:16 +0000",
       "posted_at": "2024-07-18T08:07:16+00:00",
-      "detected_at": "2026-11-30T17:58:33.980885+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20769.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:26.429278+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20784.2h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -21693,8 +22171,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Sat, 12 Apr 2025 20:10:05 +0000",
       "posted_at": "2025-04-12T20:10:05+00:00",
-      "detected_at": "2026-11-30T17:58:33.980658+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 14325.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:26.429029+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 14340.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21703,18 +22181,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 28 Oct 2026 21:42:43 +0000",
       "posted_at": "2026-10-28T21:42:43+00:00",
-      "detected_at": "2026-11-30T17:58:31.353611+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 788.3h ago (exceeds 24h limit)"
-    },
-    {
-      "source": "wwr_frontend",
-      "source_id": "knock-lending-manager-front-end-remote",
-      "title": "Knock: Lending Manager (Front End) - Remote",
-      "company": "",
-      "source_timestamp_raw": "Sun, 01 Nov 2026 07:31:04 +0000",
-      "posted_at": "2026-11-01T07:31:04+00:00",
-      "detected_at": "2026-11-30T17:58:31.353488+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 706.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.852654+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 802.6h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21723,8 +22191,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 06:00:50 +0000",
       "posted_at": "2026-11-20T06:00:50+00:00",
-      "detected_at": "2026-11-30T17:58:31.353367+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 252.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.852540+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 266.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21733,8 +22201,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 18:32:19 +0000",
       "posted_at": "2026-11-20T18:32:19+00:00",
-      "detected_at": "2026-11-30T17:58:31.353244+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 239.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.852423+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 253.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21743,8 +22211,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 18:32:29 +0000",
       "posted_at": "2026-11-20T18:32:29+00:00",
-      "detected_at": "2026-11-30T17:58:31.353117+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 239.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.852306+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 253.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21753,8 +22221,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 21 Nov 2026 06:03:00 +0000",
       "posted_at": "2026-11-21T06:03:00+00:00",
-      "detected_at": "2026-11-30T17:58:31.352992+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 227.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.852175+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 242.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21763,8 +22231,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 06:02:29 +0000",
       "posted_at": "2026-11-22T06:02:29+00:00",
-      "detected_at": "2026-11-30T17:58:31.352870+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 203.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.852063+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 218.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21773,8 +22241,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 06:02:33 +0000",
       "posted_at": "2026-11-22T06:02:33+00:00",
-      "detected_at": "2026-11-30T17:58:31.352734+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 203.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.851948+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 218.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21783,8 +22251,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:31:25 +0000",
       "posted_at": "2026-11-22T18:31:25+00:00",
-      "detected_at": "2026-11-30T17:58:31.352613+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 191.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.851834+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 205.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21793,8 +22261,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:31:25 +0000",
       "posted_at": "2026-11-22T18:31:25+00:00",
-      "detected_at": "2026-11-30T17:58:31.352490+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 191.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.851718+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 205.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21803,8 +22271,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:31:57 +0000",
       "posted_at": "2026-11-22T18:31:57+00:00",
-      "detected_at": "2026-11-30T17:58:31.352368+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 191.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.851600+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 205.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21813,8 +22281,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:32:04 +0000",
       "posted_at": "2026-11-22T18:32:04+00:00",
-      "detected_at": "2026-11-30T17:58:31.352246+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 191.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.851485+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 205.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21823,8 +22291,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 06:00:57 +0000",
       "posted_at": "2026-11-23T06:00:57+00:00",
-      "detected_at": "2026-11-30T17:58:31.352125+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 180.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.851369+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 194.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21833,8 +22301,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 18:30:56 +0000",
       "posted_at": "2026-11-23T18:30:56+00:00",
-      "detected_at": "2026-11-30T17:58:31.352005+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 167.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.851252+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 181.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21843,8 +22311,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 18:32:28 +0000",
       "posted_at": "2026-11-23T18:32:28+00:00",
-      "detected_at": "2026-11-30T17:58:31.351882+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 167.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.851121+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 181.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21853,8 +22321,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-11-30T17:58:31.351743+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 131.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.851004+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 146.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21863,8 +22331,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-11-30T17:58:31.351621+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 131.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.850890+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 146.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21873,8 +22341,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:45 +0000",
       "posted_at": "2026-11-25T06:02:45+00:00",
-      "detected_at": "2026-11-30T17:58:31.351499+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 131.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.850772+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 146.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21883,8 +22351,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 18:31:45 +0000",
       "posted_at": "2026-11-25T18:31:45+00:00",
-      "detected_at": "2026-11-30T17:58:31.351377+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 119.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.850653+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 133.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21893,8 +22361,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 18:32:43 +0000",
       "posted_at": "2026-11-25T18:32:43+00:00",
-      "detected_at": "2026-11-30T17:58:31.351254+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 119.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.850540+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 133.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21903,8 +22371,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-11-30T17:58:31.351132+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 95.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.850423+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 109.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21913,8 +22381,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-11-30T17:58:31.351009+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 95.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.850305+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 109.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21923,8 +22391,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:33:07 +0000",
       "posted_at": "2026-11-26T18:33:07+00:00",
-      "detected_at": "2026-11-30T17:58:31.350884+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 95.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.850171+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 109.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21933,8 +22401,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:31:59 +0000",
       "posted_at": "2026-11-27T18:31:59+00:00",
-      "detected_at": "2026-11-30T17:58:31.350736+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 71.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.850055+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 85.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21943,8 +22411,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:32:08 +0000",
       "posted_at": "2026-11-27T18:32:08+00:00",
-      "detected_at": "2026-11-30T17:58:31.350614+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 71.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.849941+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 85.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21953,8 +22421,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:46 +0000",
       "posted_at": "2026-11-28T06:00:46+00:00",
-      "detected_at": "2026-11-30T17:58:31.350486+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 60.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.849827+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 74.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21963,8 +22431,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
       "posted_at": "2026-11-28T06:00:59+00:00",
-      "detected_at": "2026-11-30T17:58:31.350359+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 60.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.849712+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 74.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21973,8 +22441,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
       "posted_at": "2026-11-28T06:00:59+00:00",
-      "detected_at": "2026-11-30T17:58:31.350227+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 60.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.849597+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 74.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21983,8 +22451,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:02:40 +0000",
       "posted_at": "2026-11-28T06:02:40+00:00",
-      "detected_at": "2026-11-30T17:58:31.350101+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 59.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.849480+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 74.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -21993,8 +22461,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:02:40 +0000",
       "posted_at": "2026-11-28T06:02:40+00:00",
-      "detected_at": "2026-11-30T17:58:31.349971+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 59.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.849363+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 74.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22003,8 +22471,18 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 18:31:13 +0000",
       "posted_at": "2026-11-28T18:31:13+00:00",
-      "detected_at": "2026-11-30T17:58:31.349840+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 47.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-01T08:21:24.849245+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 61.8h ago (exceeds 24h limit)"
+    },
+    {
+      "source": "wwr_frontend",
+      "source_id": "okx-senior-ai-creative-innovator-paid-ads",
+      "title": "OKX: Senior AI Creative Innovator (Paid Ads)",
+      "company": "",
+      "source_timestamp_raw": "Sun, 29 Nov 2026 06:01:44 +0000",
+      "posted_at": "2026-11-29T06:01:44+00:00",
+      "detected_at": "2026-12-01T08:21:24.849103+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 50.3h ago (exceeds 24h limit)"
     }
   ],
   "uae_sources": [
@@ -22029,7 +22507,7 @@
       "search_url": "https://ae.indeed.com/jobs?q={query}&l={location}&fromage=1",
       "mode": "email_or_manual",
       "reason": "Cloudflare 403 protection on web search; supported via Gmail Indeed job alert parser or manual search.",
-      "last_checked_at": "2026-11-30T17:58:31.675908+00:00",
+      "last_checked_at": "2026-12-01T08:21:25.153263+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -22081,7 +22559,7 @@
       "search_url": "https://www.linkedin.com/jobs/search/?keywords={query}&location={location}%2C%20United%20Arab%20Emirates&f_TPR=r86400",
       "mode": "email_or_manual",
       "reason": "robots.txt prohibits automated scraping; supported via Gmail LinkedIn alerts or 24h manual search.",
-      "last_checked_at": "2026-11-30T17:58:31.675908+00:00",
+      "last_checked_at": "2026-12-01T08:21:25.153263+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -22211,7 +22689,7 @@
       "search_url": "https://www.hays.ae/job-search?q={query}&location={location}",
       "mode": "automated",
       "reason": "Public job search + JSON-LD parser (strictly excludes date-only listings under 24h rule).",
-      "last_checked_at": "2026-11-30T17:59:00.744000+00:00",
+      "last_checked_at": "2026-12-01T08:21:52.854332+00:00",
       "last_success": false,
       "last_jobs_found": 0,
       "last_error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search"
@@ -22237,7 +22715,7 @@
       "search_url": "https://www.sawatech.com/careers/",
       "mode": "automated",
       "reason": "Permitted public RSS feed (/jobs/feed/) + JSON-LD JobPosting with verified UAE offset timestamp.",
-      "last_checked_at": "2026-11-30T17:58:33.981945+00:00",
+      "last_checked_at": "2026-12-01T08:21:26.430397+00:00",
       "last_success": true,
       "last_jobs_found": 7,
       "last_error": ""
@@ -22250,7 +22728,7 @@
       "search_url": "https://www.prism-me.com/careers",
       "mode": "automated",
       "reason": "Permitted Next.js __NEXT_DATA__ careers feed with verified UTC createdAt timestamps.",
-      "last_checked_at": "2026-11-30T17:59:00.605101+00:00",
+      "last_checked_at": "2026-12-01T08:21:52.794904+00:00",
       "last_success": true,
       "last_jobs_found": 12,
       "last_error": ""
