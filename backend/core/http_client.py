@@ -153,3 +153,72 @@ def get(
 def get_json(url: str, **kwargs) -> dict:
     resp = get(url, **kwargs)
     return resp.json()
+
+
+def post(
+    url: str,
+    json_body: Optional[dict] = None,
+    headers: Optional[dict] = None,
+    params: Optional[dict] = None,
+    timeout: int = 30,
+    delay: Optional[float] = None,
+    check_robots: bool = False,
+    session: Optional[requests.Session] = None,
+    use_cache: bool = False,
+) -> requests.Response:
+    """
+    HTTP POST with rate limiting, optional robots.txt checking, caching, and retry.
+    Raises requests.HTTPError on 5xx / 429 after retries, PermanentHTTPError on 4xx.
+    """
+    cache_key = f"POST::{url}::{sorted((params or {}).items())}::{sorted((json_body or {}).items())}"
+    if use_cache and cache_key in _response_cache:
+        return _response_cache[cache_key]
+
+    if check_robots and not is_allowed(url):
+        raise PermissionError(f"robots.txt disallows: {url}")
+
+    parsed = urlparse(url)
+    domain = parsed.netloc
+    _rate_limiter.wait(domain, delay)
+
+    merged_headers = {**DEFAULT_HEADERS, **(headers or {})}
+    client = session or requests.Session()
+
+    @retry(
+        reraise=True,
+        stop=stop_after_attempt(3),
+        wait=wait_exponential(multiplier=1, min=2, max=30),
+        retry=retry_if_exception_type(
+            (requests.ConnectionError, requests.Timeout, requests.HTTPError)
+        ),
+        before_sleep=before_sleep_log(logger, logging.WARNING),
+    )
+    def _do_post() -> requests.Response:
+        resp = client.post(
+            url,
+            headers=merged_headers,
+            params=params,
+            json=json_body,
+            timeout=timeout,
+        )
+        if resp.status_code == 429:
+            retry_after = min(int(resp.headers.get("Retry-After", "60")), 60)
+            logger.warning("Rate limited by %s — sleeping %ds", domain, retry_after)
+            time.sleep(retry_after)
+            raise requests.HTTPError(response=resp)
+        if resp.status_code >= 500:
+            raise requests.HTTPError(response=resp)
+        return resp
+
+    resp = _do_post()
+    if 400 <= resp.status_code < 500:
+        raise PermanentHTTPError(f"HTTP {resp.status_code} for {url}", response=resp)
+    resp.raise_for_status()
+    if use_cache:
+        _response_cache[cache_key] = resp
+    return resp
+
+
+def post_json(url: str, **kwargs) -> dict:
+    resp = post(url, **kwargs)
+    return resp.json()
