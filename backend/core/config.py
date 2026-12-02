@@ -44,6 +44,11 @@ class Config:
         default_factory=lambda: os.environ.get("TELEGRAM_CHAT_ID", "")
     )
 
+    # Jooble API (optional official API key)
+    jooble_api_key: str = field(
+        default_factory=lambda: os.environ.get("JOOBLE_API_KEY", "")
+    )
+
     # Collector thresholds
     max_posting_age_hours: float = field(
         default_factory=lambda: float(os.environ.get("MAX_POSTING_AGE_HOURS", "24"))

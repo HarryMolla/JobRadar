@@ -18,6 +18,8 @@ import {
   getJobDetailUrl,
   getRelocationStatus,
   getVisaStatus,
+  getEligibilityStatus,
+  isEthiopiaEligible,
   isUaeJob,
   isWithinPostingAge,
 } from '../lib/filters.js';
@@ -25,6 +27,7 @@ import {
 let allJobs = [];
 let uaeSources = [...DEFAULT_UAE_SOURCES];
 let currentFilter = 'all';
+let currentEligibility = 'eligible';
 let currentSource = '';
 let currentCategory = '';
 let currentVisa = '';
@@ -48,6 +51,7 @@ const statusText = document.getElementById('statusText');
 const syncBtn = document.getElementById('syncBtn');
 const optionsBtn = document.getElementById('optionsBtn');
 const searchInput = document.getElementById('searchInput');
+const eligibilityFilter = document.getElementById('eligibilityFilter');
 const sourceFilter = document.getElementById('sourceFilter');
 const categoryFilter = document.getElementById('categoryFilter');
 const visaFilter = document.getElementById('visaFilter');
@@ -146,6 +150,14 @@ if (sourceFilter) {
   });
 }
 
+// Eligibility filter
+if (eligibilityFilter) {
+  eligibilityFilter.addEventListener('change', () => {
+    currentEligibility = eligibilityFilter.value;
+    renderCurrentView();
+  });
+}
+
 // Category filter
 categoryFilter.addEventListener('change', () => {
   currentCategory = categoryFilter.value;
@@ -196,6 +208,9 @@ function populateSourceFilter() {
   const currentVal = sourceFilter.value;
   const sourcesMap = new Map([
     ['himalayas', 'Himalayas'],
+    ['mmcy_tech', 'MMCY Tech'],
+    ['jooble', 'Jooble'],
+    ['linkedin', 'LinkedIn Jobs'],
   ]);
   for (const job of allJobs) {
     if (job.source) {
@@ -277,6 +292,7 @@ function getCommonFilterState() {
     category: currentCategory,
     visa: currentVisa,
     remote: currentRemote,
+    eligibility: currentEligibility,
     searchQuery,
     maxAgeHours: 24,
   };
@@ -441,6 +457,23 @@ function createJobCard(job) {
 
   // Tags & verified benefit indicators
   const tags = [];
+
+  // Candidate eligibility badge for applicants in Ethiopia
+  const elig = getEligibilityStatus(job);
+  if (elig === 'ethiopia') {
+    tags.push(`<span class="tag tag-eligibility tag-ethiopia">🇪🇹 Ethiopia Eligible</span>`);
+  } else if (elig === 'africa') {
+    tags.push(`<span class="tag tag-eligibility tag-africa">🌍 Africa Remote</span>`);
+  } else if (elig === 'worldwide') {
+    tags.push(`<span class="tag tag-eligibility tag-worldwide">🌍 Worldwide Remote</span>`);
+  } else if (elig === 'relocation_sponsorship') {
+    tags.push(`<span class="tag tag-eligibility tag-relocation">✈️ Relocation / Sponsorship</span>`);
+  } else if (elig === 'restricted') {
+    tags.push(`<span class="tag tag-eligibility tag-restricted">🚫 Restricted</span>`);
+  } else if (elig === 'unknown') {
+    tags.push(`<span class="tag tag-eligibility tag-unknown">❓ Unknown</span>`);
+  }
+
   const visaStatus = getVisaStatus(job);
   if (visaStatus === 'confirmed') {
     tags.push(`<span class="tag tag-sponsored">✓ Visa Confirmed</span>`);

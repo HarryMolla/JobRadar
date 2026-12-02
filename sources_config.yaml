@@ -99,6 +99,23 @@ hays_max_details: 10
 himalayas_max_pages: 5
 himalayas_page_limit: 20
 
+# --- MMCY Tech adapter settings ---
+mmcy_page_size: 50
+mmcy_max_jobs: 30
+
+# --- Jooble adapter settings ---
+# jooble_api_key can be set here or via JOOBLE_API_KEY environment variable / GitHub Secret
+jooble_api_key: ""
+jooble_queries:
+  - ["Frontend Developer", "Remote"]
+  - ["UI UX Designer", "Remote"]
+  - ["WordPress Developer", "Remote"]
+  - ["Software Engineer", "Ethiopia"]
+
+# --- LinkedIn adapter settings ---
+# Ingests user-configured LinkedIn alert feeds or uses Gmail alert integration
+linkedin_feed_urls: []
+
 uae_search_keywords:
   - "visa sponsorship"
   - "employment visa provided"

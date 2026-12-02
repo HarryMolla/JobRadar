@@ -22,6 +22,15 @@ class RemoteType(str, Enum):
     UNKNOWN = "unknown"
 
 
+class EligibilityType(str, Enum):
+    ETHIOPIA = "ethiopia"                      # Explicitly accepts Ethiopia / based in Ethiopia
+    AFRICA = "africa"                          # Remote open to Africa / Sub-Saharan Africa
+    WORLDWIDE = "worldwide"                    # Remote open worldwide / anywhere in the world
+    RELOCATION = "relocation_sponsorship"      # Viable relocation / sponsorship route advertised
+    RESTRICTED = "restricted"                  # Restricted to US, Canada, UK, EU, etc. (excludes Ethiopia)
+    UNKNOWN = "unknown"                        # Unverified eligibility / uncertain
+
+
 class SponsorshipStatus(str, Enum):
     SPONSORED = "sponsored"            # Explicitly offers visa sponsorship
     NOT_SPONSORED = "not_sponsored"    # Explicitly states no sponsorship
@@ -78,6 +87,9 @@ class JobListing:
     # Classification
     remote_type: RemoteType = RemoteType.UNKNOWN
     remote_countries: list[str] = field(default_factory=list)   # if restricted
+    eligibility: EligibilityType = EligibilityType.UNKNOWN
+    ethiopia_eligible: bool = False
+    eligibility_reason: str = ""
     sponsorship: SponsorshipStatus = SponsorshipStatus.UNKNOWN
     relocation_offered: bool = False
     visa_sponsorship: BenefitStatus = BenefitStatus.NOT_CONFIRMED
@@ -155,6 +167,9 @@ class JobListing:
             "last_checked_at": self.last_checked_at.isoformat() if self.last_checked_at else None,
             "remote_type": self.remote_type.value,
             "remote_countries": self.remote_countries,
+            "eligibility": self.eligibility.value if hasattr(self.eligibility, "value") else str(self.eligibility),
+            "ethiopia_eligible": self.ethiopia_eligible,
+            "eligibility_reason": self.eligibility_reason,
             "sponsorship": self.sponsorship.value,
             "relocation_offered": self.relocation_offered,
             "visa_sponsorship": self.visa_sponsorship.value,
@@ -232,6 +247,13 @@ class JobListing:
                 pass
         job.remote_type = RemoteType(data.get("remote_type", RemoteType.UNKNOWN.value))
         job.remote_countries = data.get("remote_countries", [])
+        raw_eligibility = data.get("eligibility", EligibilityType.UNKNOWN.value)
+        try:
+            job.eligibility = EligibilityType(raw_eligibility)
+        except ValueError:
+            job.eligibility = EligibilityType.UNKNOWN
+        job.ethiopia_eligible = bool(data.get("ethiopia_eligible", False))
+        job.eligibility_reason = str(data.get("eligibility_reason", ""))
         job.sponsorship = SponsorshipStatus(data.get("sponsorship", SponsorshipStatus.UNKNOWN.value))
         job.relocation_offered = data.get("relocation_offered", False)
         job.visa_sponsorship = BenefitStatus(

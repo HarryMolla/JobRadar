@@ -12,6 +12,7 @@ from typing import Optional
 
 from backend.core.models import (
     BenefitStatus,
+    EligibilityType,
     JobListing,
     MatchCategory,
     RemoteType,
@@ -309,6 +310,104 @@ def _merge_remote_type(adapter_remote: RemoteType, detected_remote: RemoteType) 
     return adapter_remote
 
 
+def evaluate_ethiopia_eligibility(
+    job: JobListing,
+    combined_text: str = "",
+) -> tuple[EligibilityType, bool, str]:
+    """
+    Evaluate job availability for an applicant residing in Ethiopia.
+    Returns:
+        (EligibilityType, ethiopia_eligible, reason)
+
+    Categories:
+    - ETHIOPIA: Explicitly accepts Ethiopia or based in Ethiopia (e.g. Addis Ababa, MMCY Tech).
+    - AFRICA: Remote role open to applicants across Africa / Sub-Saharan Africa.
+    - WORLDWIDE: Fully remote worldwide / work from anywhere.
+    - RELOCATION: Viable advertised relocation and confirmed visa sponsorship route.
+    - RESTRICTED: Restricted to US, Canada, UK, EU, or specific countries excluding Ethiopia.
+    - UNKNOWN: Eligibility unverified or location restrictions unclear.
+    """
+    text = (combined_text or f"{job.title} {job.description} {job.location} {job.work_location}").lower()
+    loc = (job.location or "").lower()
+    work_loc = (job.work_location or "").lower()
+    countries = [c.lower().strip() for c in (job.remote_countries or []) if c.strip()]
+
+    # 1. Explicit Ethiopia
+    if (
+        "ethiopia" in countries
+        or "ethiopia" in loc
+        or "addis ababa" in loc
+        or "ethiopia" in work_loc
+        or "addis ababa" in work_loc
+        or "ethiopia" in text
+        or "addis ababa" in text
+    ):
+        return EligibilityType.ETHIOPIA, True, "Based in or explicitly open to applicants in Ethiopia"
+
+    # 2. Explicit Africa
+    if (
+        "africa" in countries
+        or "sub-saharan africa" in countries
+        or any(
+            s in text
+            for s in (
+                "remote - africa",
+                "remote africa",
+                "open to africa",
+                "africa only",
+                "africa timezone",
+                "based in africa",
+                "sub-saharan africa",
+                "east africa",
+            )
+        )
+    ):
+        return EligibilityType.AFRICA, True, "Remote role explicitly open to applicants in Africa"
+
+    # 3. Relocation & Visa Sponsorship (viable route for Ethiopian applicant)
+    has_confirmed_visa = (
+        job.visa_sponsorship == BenefitStatus.CONFIRMED
+        or job.sponsorship == SponsorshipStatus.SPONSORED
+    )
+    has_relocation = (
+        job.relocation_support == BenefitStatus.CONFIRMED
+        or job.flight_covered == BenefitStatus.CONFIRMED
+        or job.accommodation_covered == BenefitStatus.CONFIRMED
+        or job.relocation_offered
+    )
+    if has_confirmed_visa and has_relocation:
+        if not any(x in text for x in ("no international", "must already reside", "no visa")):
+            return EligibilityType.RELOCATION, True, "Viable visa sponsorship and relocation support confirmed"
+
+    # 4. Check for explicit Country/Region restrictions excluding Ethiopia
+    restricted_keywords = (
+        "us only", "usa only", "uk only", "eu only", "europe only", "north america only",
+        "canada only", "latam only", "australia only", "germany only", "netherlands only",
+        "must reside in", "must be located in", "must be based in",
+        "authorized to work in the us", "us citizenship", "right to work in the uk",
+        "us work authorization", "eligible to work in the us", "eligible to work in the uk",
+    )
+    if any(k in text for k in restricted_keywords):
+        return EligibilityType.RESTRICTED, False, "Restricted to specific countries/regions excluding Ethiopia"
+
+    if countries and not any(c in ("worldwide", "anywhere", "global", "all") for c in countries):
+        return EligibilityType.RESTRICTED, False, f"Restricted to: {', '.join(job.remote_countries[:3])}"
+
+    # 5. On-site or hybrid in another country without relocation/sponsorship
+    if job.remote_type in (RemoteType.ONSITE, RemoteType.HYBRID):
+        return EligibilityType.RESTRICTED, False, f"Onsite/hybrid role in {job.location or 'another country'} without relocation support"
+
+    # 6. Genuinely unrestricted worldwide remote
+    if job.remote_type == RemoteType.WORLDWIDE or any(s in text for s in REMOTE_WORLDWIDE_SIGNALS):
+        return EligibilityType.WORLDWIDE, True, "Fully remote worldwide — open to applicants from Ethiopia"
+
+    # 7. Fallback: Restricted if remote but with unclear restricted scope, else Unknown
+    if job.remote_type == RemoteType.RESTRICTED:
+        return EligibilityType.RESTRICTED, False, "Remote role with restricted geographic scope"
+
+    return EligibilityType.UNKNOWN, False, "Eligibility unverified for applicants residing in Ethiopia"
+
+
 @dataclass
 class MatchConfig:
     min_title_score: int = 30
@@ -483,16 +582,32 @@ class JobMatcher:
 
         # --- Eligibility & benefit priority bonuses ---
         combined_with_loc = f"{combined} {(job.location or '').lower()}"
-        if job.remote_type == RemoteType.WORLDWIDE:
+
+        # Evaluate Ethiopia Candidate Eligibility
+        eligibility, ethiopia_eligible, eligibility_reason = evaluate_ethiopia_eligibility(
+            job, combined_text=combined_with_loc
+        )
+        job.eligibility = eligibility
+        job.ethiopia_eligible = ethiopia_eligible
+        job.eligibility_reason = eligibility_reason
+
+        if job.eligibility == EligibilityType.ETHIOPIA:
+            score += 15
+            reasons.append("Eligible from Ethiopia: Based in / open to Ethiopia (+15)")
+        elif job.eligibility == EligibilityType.AFRICA:
+            score += 12
+            reasons.append("Eligible from Ethiopia: Remote Africa (+12)")
+        elif job.eligibility == EligibilityType.WORLDWIDE:
             score += 10
-            reasons.append("Remote worldwide — eligible from Ethiopia")
-        elif job.remote_type == RemoteType.RESTRICTED:
-            if not any(
-                c in combined_with_loc
-                for c in ["ethiopia", "africa", "worldwide", "uae", "united arab emirates", "dubai", "abu dhabi"]
-            ):
-                score = max(0, score - 10)
-                reasons.append("Remote restricted — may not include Ethiopia")
+            reasons.append("Eligible from Ethiopia: Remote worldwide (+10)")
+        elif job.eligibility == EligibilityType.RELOCATION:
+            score += 8
+            reasons.append("Eligible from Ethiopia: Relocation & visa sponsorship (+8)")
+        elif job.eligibility == EligibilityType.RESTRICTED:
+            score = max(0, score - 15)
+            reasons.append("Ineligible from Ethiopia: Country restricted (-15)")
+        elif job.eligibility == EligibilityType.UNKNOWN:
+            reasons.append("Eligibility unverified for Ethiopia")
 
         if job.visa_sponsorship == BenefitStatus.CONFIRMED:
             score += 15

@@ -133,6 +133,52 @@ export function getRelocationStatus(job) {
   return job.relocation_offered ? 'confirmed' : 'not_confirmed';
 }
 
+export function getEligibilityStatus(job) {
+  if (!job) return 'unknown';
+  if (job.eligibility) return job.eligibility;
+
+  const loc = `${job.work_location || ''} ${job.location || ''}`.toLowerCase();
+  const desc = `${job.title || ''} ${job.description || ''}`.toLowerCase();
+  const combined = `${desc} ${loc}`;
+
+  if (loc.includes('ethiopia') || loc.includes('addis ababa') || combined.includes('ethiopia')) {
+    return 'ethiopia';
+  }
+  if (loc.includes('africa') || /\b(africa|sub-saharan africa|east africa)\b/i.test(combined)) {
+    return 'africa';
+  }
+
+  const hasVisa = getVisaStatus(job) === 'confirmed';
+  const hasReloc = getRelocationStatus(job) === 'confirmed' || job.flight_covered === 'confirmed' || job.accommodation_covered === 'confirmed';
+  if (hasVisa && hasReloc && !combined.includes('no international')) {
+    return 'relocation_sponsorship';
+  }
+
+  const restrictedKeywords = ['us only', 'usa only', 'uk only', 'eu only', 'europe only', 'canada only', 'must reside in', 'authorized to work in'];
+  if (restrictedKeywords.some((k) => combined.includes(k))) {
+    return 'restricted';
+  }
+
+  if (job.remote_type === 'remote_worldwide' || combined.includes('remote worldwide') || combined.includes('work from anywhere') || combined.includes('100% remote')) {
+    return 'worldwide';
+  }
+
+  if (job.remote_type === 'remote_restricted' || job.remote_type === 'onsite' || job.remote_type === 'hybrid') {
+    return 'restricted';
+  }
+
+  return 'unknown';
+}
+
+export function isEthiopiaEligible(job) {
+  if (!job) return false;
+  if (typeof job.ethiopia_eligible === 'boolean') {
+    return job.ethiopia_eligible;
+  }
+  const status = getEligibilityStatus(job);
+  return ['ethiopia', 'africa', 'worldwide', 'relocation_sponsorship'].includes(status);
+}
+
 export function formatDescriptionPreview(description, maxLen = 140) {
   if (!description || typeof description !== 'string') return '';
   const stripped = description
@@ -338,6 +384,7 @@ export function applyCommonJobFilters(
     category = '',
     visa = '',
     remote = '',
+    eligibility = '',
     searchQuery = '',
     maxAgeHours = 24,
   } = {}
@@ -353,6 +400,12 @@ export function applyCommonJobFilters(
     if (tab === 'all' || tab === 'new') {
       jobs = jobs.filter((j) => isWithinPostingAge(j, maxAgeHours));
     }
+  }
+
+  if (eligibility === 'eligible') {
+    jobs = jobs.filter((j) => isEthiopiaEligible(j));
+  } else if (eligibility) {
+    jobs = jobs.filter((j) => getEligibilityStatus(j) === eligibility);
   }
 
   if (source) {

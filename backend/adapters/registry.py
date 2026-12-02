@@ -33,6 +33,9 @@ from backend.adapters.email_alerts import EmailAlertsAdapter
 from backend.adapters.sawatech import SawaTechAdapter
 from backend.adapters.prism_digital import PrismDigitalAdapter
 from backend.adapters.hays_uae import HaysUAEAdapter
+from backend.adapters.mmcy_tech import MMCYTechAdapter
+from backend.adapters.jooble import JoobleAdapter
+from backend.adapters.linkedin import LinkedInAdapter
 
 logger = logging.getLogger(__name__)
 
@@ -44,6 +47,9 @@ ALL_ADAPTERS: list[type[BaseAdapter]] = [
     JobicyAdapter,
     WorkingNomadsAdapter,
     HimalayasAdapter,
+    MMCYTechAdapter,
+    JoobleAdapter,
+    LinkedInAdapter,
     GreenhouseAdapter,
     LeverAdapter,
     AshbyAdapter,

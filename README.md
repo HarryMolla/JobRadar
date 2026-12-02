@@ -114,6 +114,24 @@ The system continuously scans **~20 real job sources** every 6 hours, filters op
 | 20 | **Prism Digital (UAE)** | `prism_digital.py` | Public Next.js `__NEXT_DATA__` careers feed (`createdAt` verified) | ✅ Active |
 | 21 | **Hays UAE** | `hays_uae.py` | Public `/job-search` + Schema.org `JobPosting` JSON-LD (24h UTC timestamps enforced) | ✅ Active |
 | 22 | **Himalayas** | `himalayas.py` | Public cursor-paginated `/jobs/api` + permitted `/jobs/api/search` (Unix UTC `pubDate` + direct `applicationLink`) | ✅ Active |
+| 23 | **MMCY Tech** | `mmcy_tech.py` | Official careers API (`careers.mmcytech.com/api/jobs`) — Addis Ababa, Ethiopia operations | ✅ Active |
+| 24 | **Jooble** | `jooble.py` | Official Jooble POST API (`jooble.org/api/{api_key}`) | ✅ Active (needs `JOOBLE_API_KEY`) |
+| 25 | **LinkedIn Jobs** | `linkedin.py` | Compliant Gmail Job Alert parsing + custom feed integration | ✅ Active (via Gmail OAuth) |
+
+### 🇪🇹 Ethiopia Candidate Eligibility & Priority Filtering
+
+Jobs are prioritized for applicants located in Ethiopia across collection, notifications, and extension display:
+- **Worldwide Remote:** Fully remote positions open to applicants globally without country restrictions.
+- **Africa Remote:** Remote positions explicitly open to candidates in Africa / Sub-Saharan Africa.
+- **Ethiopia Eligible:** Jobs based in Ethiopia (e.g. MMCY Tech in Addis Ababa) or explicitly accepting candidates in Ethiopia.
+- **Relocation & Sponsorship:** Viable opportunities offering confirmed visa sponsorship combined with confirmed relocation, flights, or accommodation.
+- **Country Restricted:** Jobs restricted to the US, Canada, UK, EU, or specific countries excluding Ethiopia (excluded from default notifications and eligible-only view).
+- **Unknown:** Positions with unverified remote eligibility (excluded from default notifications; viewable via dropdown filter).
+
+### 🔑 Jooble & LinkedIn Configuration
+
+- **Jooble API Key:** Obtain a free API key from [jooble.org/api/about](https://jooble.org/api/about) and add it as `JOOBLE_API_KEY` in your `.env` file or repository GitHub Actions Secrets. If omitted, the collector skips Jooble gracefully without interruption.
+- **LinkedIn Integration:** LinkedIn actively rate-limits and blocks unauthenticated web scrapers with Cloudflare/anti-bot challenges (HTTP 429) and restricts its official Jobs API to enterprise partners. JobRadar uses the official, compliant alternative: set up free LinkedIn Job Alerts delivered to your Gmail inbox, which JobRadar's `email_alerts.py` ingests via the authorized Google Gmail API with verified direct application links.
 
 ### 🇦🇪 UAE Job Sources, Target Roles, Direct Apply Links & Benefits
 

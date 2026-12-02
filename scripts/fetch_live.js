@@ -180,16 +180,48 @@ function scoreJob(job) {
 
   // Remote & Ethiopia eligibility detection
   let remoteType = 'unknown';
-  if (combined.includes('worldwide') || combined.includes('anywhere in the world') || combined.includes('global remote') || combined.includes('100% remote')) {
-    remoteType = 'remote_worldwide';
-    score += 10;
-    reasons.push('Remote worldwide — eligible from Ethiopia');
-  } else if (combined.includes('us only') || combined.includes('usa only') || combined.includes('europe only')) {
+  let eligibility = 'unknown';
+  let ethiopiaEligible = false;
+  let eligibilityReason = 'Eligibility unverified for Ethiopia';
+
+  const isEthiopia = combined.includes('ethiopia') || combined.includes('addis ababa');
+  const isAfrica = combined.includes('africa') || combined.includes('sub-saharan africa');
+  const isWorldwide = combined.includes('worldwide') || combined.includes('anywhere in the world') || combined.includes('global remote') || combined.includes('100% remote') || combined.includes('work from anywhere');
+  const isCountryRestricted = combined.includes('us only') || combined.includes('usa only') || combined.includes('uk only') || combined.includes('canada only') || combined.includes('europe only') || combined.includes('eu only') || combined.includes('must reside in') || combined.includes('authorized to work in');
+
+  if (isEthiopia) {
+    eligibility = 'ethiopia';
+    ethiopiaEligible = true;
+    eligibilityReason = 'Based in or explicitly open to applicants in Ethiopia';
+    remoteType = combined.includes('remote') ? 'remote_restricted' : 'onsite';
+    score += 15;
+    reasons.push('Eligible from Ethiopia: Based in / open to Ethiopia (+15)');
+  } else if (isAfrica) {
+    eligibility = 'africa';
+    ethiopiaEligible = true;
+    eligibilityReason = 'Remote role explicitly open to applicants in Africa';
     remoteType = 'remote_restricted';
-    score = Math.max(0, score - 10);
-    reasons.push('Remote restricted — may not include Ethiopia');
+    score += 12;
+    reasons.push('Eligible from Ethiopia: Remote Africa (+12)');
+  } else if (isCountryRestricted) {
+    remoteType = 'remote_restricted';
+    eligibility = 'restricted';
+    ethiopiaEligible = false;
+    eligibilityReason = 'Remote restricted to countries outside Ethiopia';
+    score = Math.max(0, score - 15);
+    reasons.push('Ineligible from Ethiopia: Country restricted (-15)');
+  } else if (isWorldwide) {
+    remoteType = 'remote_worldwide';
+    eligibility = 'worldwide';
+    ethiopiaEligible = true;
+    eligibilityReason = 'Fully remote worldwide — open to applicants from Ethiopia';
+    score += 10;
+    reasons.push('Eligible from Ethiopia: Remote worldwide (+10)');
   } else if (combined.includes('remote')) {
-    remoteType = 'remote_worldwide'; // default permissive
+    remoteType = 'remote_restricted';
+    eligibility = 'unknown';
+    ethiopiaEligible = false;
+    eligibilityReason = 'Remote eligibility not confirmed worldwide';
   }
 
   // Sponsorship & Relocation
@@ -204,6 +236,13 @@ function scoreJob(job) {
   if (relocation) {
     score += 8;
     reasons.push('Relocation package mentioned');
+    if (sponsorship === 'sponsored' && !ethiopiaEligible) {
+      eligibility = 'relocation_sponsorship';
+      ethiopiaEligible = true;
+      eligibilityReason = 'Viable visa sponsorship and relocation support confirmed';
+      score += 8;
+      reasons.push('Eligible from Ethiopia: Relocation & visa sponsorship (+8)');
+    }
   }
 
   score = Math.min(100, Math.max(0, score));
@@ -213,6 +252,9 @@ function scoreJob(job) {
     reasons: reasons.slice(0, 6),
     category,
     remoteType,
+    eligibility,
+    ethiopiaEligible,
+    eligibilityReason,
     sponsorship,
     relocation,
     ageCheck
@@ -387,17 +429,97 @@ async function fetchJobicy() {
   }
 }
 
+async function fetchMmcyTech() {
+  console.log('Fetching live jobs from MMCY Tech API...');
+  try {
+    const res = await fetch('https://careers.mmcytech.com/api/jobs?pageSize=50&offset=0', {
+      headers: { 'User-Agent': 'JobRadar/1.0', 'Accept': 'application/json' }
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    const rawJobs = Array.isArray(data.list) ? data.list : [];
+
+    const jobs = [];
+    for (const item of rawJobs) {
+      if (!item || !item.id || item.jobStatus !== 'Open') continue;
+      const jobId = String(item.id);
+      const pageUrl = `https://careers.mmcytech.com/jobs/${jobId}`;
+      jobs.push({
+        source: 'mmcy_tech',
+        source_name: 'MMCY Tech',
+        source_id: `mmcy_${jobId}`,
+        url: pageUrl,
+        source_job_url: pageUrl,
+        apply_url: pageUrl,
+        title: item.name || '',
+        company: 'MMCY Tech',
+        location: `${item.location || 'Addis Ababa'}, Ethiopia`,
+        description: `${item.category ? 'Category: ' + item.category + '\n\n' : ''}${item.summary || ''}`,
+        posted_at: item.createdAt || item.dateOpened || item.endDate || null,
+        salary_min: null,
+        salary_max: null,
+        salary_currency: 'ETB',
+      });
+    }
+    return jobs;
+  } catch (err) {
+    console.error('MMCY Tech fetch failed:', err.message);
+    return [];
+  }
+}
+
+async function fetchJooble() {
+  const apiKey = process.env.JOOBLE_API_KEY;
+  if (!apiKey) {
+    console.log('Jooble API key not configured (set JOOBLE_API_KEY) — skipping Jooble');
+    return [];
+  }
+  console.log('Fetching live jobs from Jooble API...');
+  try {
+    const res = await fetch(`https://jooble.org/api/${apiKey}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'User-Agent': 'JobRadar/1.0' },
+      body: JSON.stringify({ keywords: 'developer', location: 'Remote', page: 1 })
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    const rawJobs = Array.isArray(data.jobs) ? data.jobs : [];
+
+    return rawJobs.map((item) => ({
+      source: 'jooble',
+      source_name: 'Jooble',
+      source_id: `jooble_${item.id || abs(hash(item.link))}`,
+      url: item.link || '',
+      source_job_url: item.link || '',
+      apply_url: item.link || '',
+      title: item.title || '',
+      company: item.company || 'Company via Jooble',
+      location: item.location || 'Remote',
+      description: item.snippet || '',
+      posted_at: item.updated || null,
+      salary_min: null,
+      salary_max: null,
+      salary_currency: 'USD',
+    }));
+  } catch (err) {
+    console.error('Jooble fetch failed:', err.message);
+    return [];
+  }
+}
+
 async function main() {
   console.log('--- Starting Live Job Discovery ---');
 
-  const [remoteokJobs, remotiveJobs, jobicyJobs, himalayasJobs] = await Promise.all([
+  const [remoteokJobs, remotiveJobs, jobicyJobs, himalayasJobs, mmcyJobs, joobleJobs] = await Promise.all([
     fetchRemoteOK(),
     fetchRemotive(),
     fetchJobicy(),
-    fetchHimalayas()
+    fetchHimalayas(),
+    fetchMmcyTech(),
+    fetchJooble(),
   ]);
 
-  const allRaw = [...remoteokJobs, ...remotiveJobs, ...jobicyJobs, ...himalayasJobs];
+  const allRaw = [...remoteokJobs, ...remotiveJobs, ...jobicyJobs, ...himalayasJobs, ...mmcyJobs, ...joobleJobs];
   console.log(`Fetched ${allRaw.length} total live job listings.`);
 
   // Load existing storage
@@ -456,6 +578,9 @@ async function main() {
         age_filter_passed: true,
         detected_at: new Date().toISOString(),
         remote_type: match.remoteType,
+        eligibility: match.eligibility,
+        ethiopia_eligible: match.ethiopiaEligible,
+        eligibility_reason: match.eligibilityReason,
         sponsorship: match.sponsorship,
         relocation_offered: match.relocation,
         salary_min: raw.salary_min,

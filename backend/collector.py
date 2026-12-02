@@ -133,6 +133,16 @@ def run_collection() -> None:
     for job in all_new_jobs:
         if job.match_score < config.notification_min_score:
             continue
+        # Strict Ethiopia eligibility: only notify for jobs verified open to applicants from Ethiopia
+        if not job.ethiopia_eligible:
+            logger.info(
+                "Notification skipped for non-Ethiopia eligible job '%s' (%s) | eligibility=%s | reason=%s",
+                job.title,
+                job.company,
+                job.eligibility.value if hasattr(job.eligibility, "value") else job.eligibility,
+                job.eligibility_reason,
+            )
+            continue
         passed, reason = matcher.evaluate_posting_age(job, now=pre_notify_now)
         if not passed:
             logger.info(

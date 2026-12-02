@@ -165,10 +165,21 @@ class GmailNotifier:
             if accom == "confirmed":
                 benefit_lines.append('<p style="color:#0369a1;margin:0 0 4px 0;font-size:12px;">🏠 Accommodation covered</p>')
 
+            eligibility = job.get("eligibility", "")
+            eligibility_badge = ""
+            if eligibility == "ethiopia":
+                eligibility_badge = '<span style="display:inline-block;background:#059669;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold;margin-right:6px;">🇪🇹 Ethiopia Eligible</span>'
+            elif eligibility == "africa":
+                eligibility_badge = '<span style="display:inline-block;background:#0d9488;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold;margin-right:6px;">🌍 Africa Remote</span>'
+            elif eligibility == "worldwide":
+                eligibility_badge = '<span style="display:inline-block;background:#2563eb;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold;margin-right:6px;">🌍 Worldwide Remote</span>'
+            elif eligibility == "relocation_sponsorship":
+                eligibility_badge = '<span style="display:inline-block;background:#7c3aed;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:bold;margin-right:6px;">✈️ Relocation / Sponsorship</span>'
+
             title_html = (
-                f'<a href="{apply_url}" style="color:#1a1a2e;text-decoration:none;">{job.get("title","Unknown")}</a>'
+                f'{eligibility_badge}<a href="{apply_url}" style="color:#1a1a2e;text-decoration:none;">{job.get("title","Unknown")}</a>'
                 if apply_url
-                else job.get("title", "Unknown")
+                else f'{eligibility_badge}{job.get("title", "Unknown")}'
             )
             cta_html = (
                 f'<a href="{apply_url}" style="display:inline-block;background:#1a1a2e;color:white;padding:8px 16px;border-radius:4px;text-decoration:none;font-size:14px;margin-top:4px;">Apply Now →</a>'
@@ -212,7 +223,9 @@ class GmailNotifier:
     def _build_text(self, jobs: list[dict]) -> str:
         lines = [f"JobRadar — {len(jobs)} new job(s) found\n", "=" * 50]
         for job in jobs:
-            lines.append(f"\n{job.get('title','?')} at {job.get('company','?')}")
+            elig = job.get("eligibility", "")
+            elig_label = f" [{elig.upper()}]" if elig else ""
+            lines.append(f"\n{job.get('title','?')}{elig_label} at {job.get('company','?')}")
             lines.append(f"Location: {job.get('location','?')}")
             lines.append(f"Score: {job.get('match_score',0)}/100")
             lines.append(f"Why: {'; '.join(job.get('match_reasons',[])[:3])}")

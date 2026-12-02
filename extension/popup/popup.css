@@ -249,6 +249,12 @@ body {
 }
 .tag-remote-worldwide { background: #dbeafe; color: #1d4ed8; }
 .tag-remote-restricted { background: #f3f4f6; color: #374151; }
+.tag-ethiopia { background: #ecfdf5; color: #047857; font-weight: 600; border: 1px solid #a7f3d0; }
+.tag-africa { background: #f0fdfa; color: #0f766e; font-weight: 600; border: 1px solid #99f6e4; }
+.tag-worldwide { background: #eff6ff; color: #1d4ed8; font-weight: 600; border: 1px solid #bfdbfe; }
+.tag-relocation { background: #f5f3ff; color: #6d28d9; font-weight: 600; border: 1px solid #ddd6fe; }
+.tag-restricted { background: #fef2f2; color: #b91c1c; }
+.tag-unknown { background: #f3f4f6; color: #6b7280; }
 .tag-sponsored { background: #dcfce7; color: #15803d; }
 .tag-unverified { background: #f3f4f6; color: #6b7280; }
 .tag-unavailable { background: #fee2e2; color: #b91c1c; }
