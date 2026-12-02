@@ -69,8 +69,11 @@ def parse_utc_timestamp(
     if any(word in lower for word in ("today", "yesterday", "ago", "recent", "just now")):
         return None, raw_str, False
 
+    # Normalize >6 fractional-second digits (e.g. .NET 7-digit '.0000000') to microseconds
+    parse_str = re.sub(r"\.(\d{6})\d+", r".\1", raw_str)
+
     try:
-        dt = dateutil_parser.parse(raw_str)
+        dt = dateutil_parser.parse(parse_str)
     except (ValueError, OverflowError, TypeError):
         return None, raw_str, False
 

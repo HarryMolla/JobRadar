@@ -118,9 +118,12 @@ class JoobleAdapter(BaseAdapter):
         title_lower = title.lower()
         combined_text = f"{title_lower} {snippet_lower} {loc_lower}"
 
-        # Parse posting / updated date
+        # Jooble API returns UTC-aligned ISO/.NET timestamps in `updated` (e.g. "2026-11-20T09:00:00.0000000").
+        # Date-only strings and relative phrases remain rejected as unreliable by parse_utc_timestamp.
         raw_updated = item.get("updated")
-        posted_at, raw_ts_str, reliable = parse_utc_timestamp(raw_updated)
+        posted_at, raw_ts_str, reliable = parse_utc_timestamp(
+            raw_updated, assume_utc_if_naive=True
+        )
 
         # Remote type and eligibility evaluation
         if "ethiopia" in loc_lower or "addis ababa" in loc_lower:

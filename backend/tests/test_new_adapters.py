@@ -100,6 +100,28 @@ class TestMMCYTechAdapter:
         assert "timed out" in result.error
         assert len(result.jobs) == 0
 
+    @patch("backend.adapters.mmcy_tech.get_json")
+    def test_mmcy_handles_malformed_and_valid_empty_responses(self, mock_get_json):
+        mock_get_json.return_value = {"unexpected": "payload"}
+        malformed_res = MMCYTechAdapter().run()
+        assert malformed_res.success is False
+        assert "malformed" in malformed_res.error.lower()
+
+        mock_get_json.return_value = {"total": 0, "list": []}
+        empty_res = MMCYTechAdapter().run()
+        assert empty_res.success is True
+        assert len(empty_res.jobs) == 0
+
+    def test_mmcy_does_not_treat_date_only_or_end_date_as_reliable_posted_at(self):
+        adapter = MMCYTechAdapter()
+        job = adapter._normalize(
+            {"id": "job-1", "name": "UI Designer", "endDate": "2026-12-30"},
+            {"id": "job-1", "name": "UI Designer", "dateOpened": "2026-11-20"},
+        )
+        assert job is not None
+        assert job.posted_at is None
+        assert job.timestamp_reliable is False
+
 
 class TestJoobleAdapter:
     SAMPLE_JOOBLE_RESPONSE = {
@@ -144,8 +166,36 @@ class TestJoobleAdapter:
         assert job.apply_url == "https://example.com/apply/jb_9988"
         assert job.source_job_url == "https://example.com/apply/jb_9988"
         assert job.posted_at is not None
+        assert job.timestamp_reliable is True
+        assert job.posted_at == datetime(2026, 11, 20, 9, 0, 0, tzinfo=timezone.utc)
         assert job.eligibility == EligibilityType.WORLDWIDE
         assert job.ethiopia_eligible is True
+
+    def test_jooble_converts_tz_aware_and_rejects_date_only(self):
+        adapter = JoobleAdapter(config={"jooble_api_key": "test_valid_key_123"})
+        tz_job = adapter._normalize({
+            "id": "jb_tz",
+            "title": "UI Designer",
+            "company": "GlobalCo",
+            "location": "Worldwide",
+            "link": "https://example.com/apply/jb_tz",
+            "updated": "2026-11-20T12:00:00+03:00",
+        })
+        assert tz_job is not None
+        assert tz_job.timestamp_reliable is True
+        assert tz_job.posted_at == datetime(2026, 11, 20, 9, 0, 0, tzinfo=timezone.utc)
+
+        date_only_job = adapter._normalize({
+            "id": "jb_date",
+            "title": "UI Designer",
+            "company": "GlobalCo",
+            "location": "Worldwide",
+            "link": "https://example.com/apply/jb_date",
+            "updated": "2026-11-20",
+        })
+        assert date_only_job is not None
+        assert date_only_job.posted_at is None
+        assert date_only_job.timestamp_reliable is False
 
 
 class TestLinkedInAdapter:

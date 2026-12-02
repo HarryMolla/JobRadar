@@ -39,54 +39,52 @@ class MMCYTechAdapter(BaseAdapter):
 
     def fetch(self) -> list[JobListing]:
         listings: list[JobListing] = []
-        try:
-            data = get_json(
-                LIST_API_URL,
-                params={"pageSize": self._page_size, "offset": 0},
-                timeout=25,
-                use_cache=True,
-            )
-            raw_list = data.get("list") if isinstance(data, dict) else []
-            if not isinstance(raw_list, list) or not raw_list:
-                self.logger.info("MMCY Tech: no listings returned from API")
-                return []
+        data = get_json(
+            LIST_API_URL,
+            params={"pageSize": self._page_size, "offset": 0},
+            timeout=25,
+            use_cache=True,
+        )
+        if not isinstance(data, dict) or "list" not in data or not isinstance(data.get("list"), list):
+            raise ValueError("MMCY Tech API returned malformed payload")
 
-            for item in raw_list[:self._max_jobs]:
-                if not isinstance(item, dict):
-                    continue
-                job_id = str(item.get("id") or "").strip()
-                if not job_id:
-                    continue
-
-                # Skip non-open jobs
-                status = str(item.get("jobStatus") or "").strip().lower()
-                if status and status != "open":
-                    continue
-
-                # Fetch detailed job data
-                detail = {}
-                try:
-                    detail_res = get_json(
-                        DETAIL_API_URL,
-                        params={"id": job_id},
-                        timeout=15,
-                        use_cache=True,
-                    )
-                    if isinstance(detail_res, dict) and detail_res.get("id"):
-                        detail = detail_res
-                except Exception as d_exc:
-                    self.logger.debug("MMCY Tech: detail fetch failed for %s: %s", job_id, d_exc)
-
-                job = self._normalize(item, detail)
-                if job:
-                    listings.append(job)
-
-            self.logger.info("MMCY Tech: collected %d listings", len(listings))
-            return listings
-
-        except Exception as exc:
-            self.logger.warning("MMCY Tech fetch failed: %s", exc)
+        raw_list = data["list"]
+        if not raw_list:
+            self.logger.info("MMCY Tech: no listings returned from API")
             return []
+
+        for item in raw_list[:self._max_jobs]:
+            if not isinstance(item, dict):
+                continue
+            job_id = str(item.get("id") or "").strip()
+            if not job_id:
+                continue
+
+            # Skip non-open jobs
+            status = str(item.get("jobStatus") or "").strip().lower()
+            if status and status != "open":
+                continue
+
+            # Fetch detailed job data
+            detail = {}
+            try:
+                detail_res = get_json(
+                    DETAIL_API_URL,
+                    params={"id": job_id},
+                    timeout=15,
+                    use_cache=True,
+                )
+                if isinstance(detail_res, dict) and detail_res.get("id"):
+                    detail = detail_res
+            except Exception as d_exc:
+                self.logger.debug("MMCY Tech: detail fetch failed for %s: %s", job_id, d_exc)
+
+            job = self._normalize(item, detail)
+            if job:
+                listings.append(job)
+
+        self.logger.info("MMCY Tech: collected %d listings", len(listings))
+        return listings
 
     def _normalize(self, item: dict, detail: Optional[dict] = None) -> Optional[JobListing]:
         detail = detail or {}
@@ -107,9 +105,15 @@ class MMCYTechAdapter(BaseAdapter):
         if not is_valid_job_url(page_url):
             return None
 
-        # Timestamps: detail has "createdAt" e.g. "2026-11-16 06:36:42" or "dateOpened"
-        raw_ts = detail.get("createdAt") or detail.get("dateOpened") or item.get("endDate")
-        posted_at, raw_ts_str, reliable = parse_utc_timestamp(raw_ts)
+        # Timestamps: detail["createdAt"] is a UTC timestamp ("YYYY-MM-DD HH:MM:SS").
+        # dateOpened is date-only (ambiguous/unreliable), and endDate is a closing deadline.
+        raw_created = detail.get("createdAt")
+        if raw_created:
+            posted_at, raw_ts_str, reliable = parse_utc_timestamp(
+                raw_created, assume_utc_if_naive=True
+            )
+        else:
+            posted_at, raw_ts_str, reliable = parse_utc_timestamp(detail.get("dateOpened"))
 
         summary = (detail.get("summary") or item.get("summary") or "").strip()
         job_desc_html = str(detail.get("jobDescription") or "")

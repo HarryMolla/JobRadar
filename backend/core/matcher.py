@@ -313,6 +313,7 @@ def _merge_remote_type(adapter_remote: RemoteType, detected_remote: RemoteType) 
 def evaluate_ethiopia_eligibility(
     job: JobListing,
     combined_text: str = "",
+    adapter_remote: Optional[RemoteType] = None,
 ) -> tuple[EligibilityType, bool, str]:
     """
     Evaluate job availability for an applicant residing in Ethiopia.
@@ -401,8 +402,24 @@ def evaluate_ethiopia_eligibility(
     if job.remote_type == RemoteType.WORLDWIDE or any(s in text for s in REMOTE_WORLDWIDE_SIGNALS):
         return EligibilityType.WORLDWIDE, True, "Fully remote worldwide — open to applicants from Ethiopia"
 
-    # 7. Fallback: Restricted if remote but with unclear restricted scope, else Unknown
-    if job.remote_type == RemoteType.RESTRICTED:
+    # 7. Fallback: Restricted only when there is evidence of a restriction, else Unknown
+    has_restriction_evidence = (
+        adapter_remote == RemoteType.RESTRICTED
+        or any(s in text for s in REMOTE_RESTRICTED_SIGNALS)
+        or any(
+            k in text
+            for k in (
+                "restricted",
+                "specific time zone",
+                "specific timezone",
+                "time zone",
+                "timezone",
+                "eligible countries",
+                "selected countries",
+            )
+        )
+    )
+    if job.remote_type == RemoteType.RESTRICTED and has_restriction_evidence:
         return EligibilityType.RESTRICTED, False, "Remote role with restricted geographic scope"
 
     return EligibilityType.UNKNOWN, False, "Eligibility unverified for applicants residing in Ethiopia"
@@ -556,8 +573,9 @@ class JobMatcher:
         reasons.extend(skill_reasons)
 
         # --- Determine remote type, benefits & UAE location ---
+        adapter_remote = job.remote_type
         detected_remote = self._detect_remote(combined, job.location)
-        job.remote_type = _merge_remote_type(job.remote_type, detected_remote)
+        job.remote_type = _merge_remote_type(adapter_remote, detected_remote)
         job.work_location = self._detect_work_location(job.location, combined) or job.location
 
         job.visa_sponsorship = self._detect_visa_benefit(combined)
@@ -585,7 +603,7 @@ class JobMatcher:
 
         # Evaluate Ethiopia Candidate Eligibility
         eligibility, ethiopia_eligible, eligibility_reason = evaluate_ethiopia_eligibility(
-            job, combined_text=combined_with_loc
+            job, combined_text=combined_with_loc, adapter_remote=adapter_remote
         )
         job.eligibility = eligibility
         job.ethiopia_eligible = ethiopia_eligible

@@ -180,3 +180,18 @@ class TestEthiopiaCandidateEligibility:
         assert job.eligibility == EligibilityType.RESTRICTED
         assert job.ethiopia_eligible is False
         assert job.eligibility != EligibilityType.WORLDWIDE
+
+    def test_missing_location_and_no_remote_evidence_stays_unknown(self):
+        job = make_test_job(
+            title="UI/UX Designer",
+            location="",
+            description="Figma, prototyping, and design systems.",
+            remote_type=RemoteType.UNKNOWN,
+        )
+        matcher = JobMatcher()
+        matcher.match(job)
+
+        assert job.eligibility == EligibilityType.UNKNOWN
+        assert job.ethiopia_eligible is False
+        assert job.eligibility != EligibilityType.WORLDWIDE
+        assert job.eligibility != EligibilityType.RESTRICTED
