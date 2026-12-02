@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "last_updated": "2026-12-01T08:21:52.854698+00:00",
+  "last_updated": "2026-12-02T09:56:42.799900+00:00",
   "stats": {
-    "total_jobs": 384,
+    "total_jobs": 399,
     "total_notified": 0
   },
   "jobs": {
@@ -18479,9 +18479,950 @@
       "exclusion_reason": "",
       "notified": false,
       "application_status": "new"
+    },
+    "weworkremotely::reddit-principal-ux-engineer-ads": {
+      "fingerprint": "weworkremotely::reddit-principal-ux-engineer-ads",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "reddit-principal-ux-engineer-ads",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-ux-engineer-ads",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/reddit-principal-ux-engineer-ads",
+      "apply_url": "",
+      "title": "Principal UX Engineer, Ads",
+      "company": "Reddit",
+      "location": "Anywhere in the World",
+      "work_location": "Anywhere in the World",
+      "description": "<p>\n  <strong>Headquarters:</strong> Remote - United States\n</p>\n\n<div class=\"content-intro\"><div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\">\n<div class=\"c-message__message_blocks c-message__message_blocks--rich_text\">\n<div class=\"p-block_kit_renderer\">\n<div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\">\n<div class=\"p-rich_text_block\">\n<div class=\"p-rich_text_section\">Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit <a class=\"c-link\" href=\"http://www.redditinc.com/\">www.redditinc.com</a>.</div>\n</div>\n</div>\n</div>\n</div>\n</div></div><p>Reddit’s Ads Design &amp; Research team shapes the end-to-end advertising experience across advertiser tools, consumer ad experiences, measurement, and the systems that connect them.</p>\n<p>We’re looking for a <strong>Principal UX Engineer</strong> who sees code as a product-design medium: a way to make ideas tangible, connect prototypes to real systems and data, and help teams move from exploration to engineering-ready product direction faster.</p>\n<p>This is a strategic, hands-on role at the intersection of design and engineering. You’ll work across Reddit Ads to shape product direction, build production-adjacent prototypes and tools, and help establish UX Engineering as a capability for the Ads Design team.</p>\n<p>You’ll partner closely with Design, Research, Product, Engineering, and Data Science while staying deeply involved in the craft.</p>\n<h3>What You’ll Do</h3>\n<ul>\n<li>Define and lead the UX Engineering strategy across multiple areas of Reddit Ads.</li>\n<li>Build high-quality functional prototypes, workflow tools, agents, and PR-ready product experiences that help teams explore ideas, test assumptions, and move faster from design intent to engineering review.</li>\n<li>Partner with senior cross-functional leaders to shape product direction and bring clarity to complex, ambiguous opportunities.</li>\n<li>Create reusable tools, systems, components, and workflows that make it easier to move from design and research into production.</li>\n<li>Raise the bar for interaction quality, accessibility, performance, and technical craft across the Ads experience.</li>\n<li>Build AI-native workflows, skills, agents, and tools that improve how Ads Design explores, prototypes, collaborates, and ships.</li>\n<li>Mentor other practitioners and help grow UX Engineering as a capability across Reddit.</li>\n</ul>\n<h3>What We’re Looking For</h3>\n<ul>\n<li>Deep experience at the intersection of product design and engineering, with a track record of building sophisticated interactive products.</li>\n<li>Strong hands-on expertise with modern frontend technologies such as React and TypeScript.</li>\n<li>Experience building production-adjacent prototypes, internal tools, systems, or frontend infrastructure that other designers and engineers can use.</li>\n<li>Excellent product and interaction judgment, with the ability to turn complex ideas into intuitive, high-quality experiences.</li>\n<li>Experience working across multiple teams or product areas and influencing product direction beyond a single project.</li>\n<li>Strong systems thinking, with experience creating reusable patterns, platforms, or tools that help other teams move faster.</li>\n<li>Fluency with AI-assisted coding, agents, and advanced prototyping workflows.</li>\n<li>The ability to navigate ambiguity, make thoughtful tradeoffs, and bring design, engineering, product, and research perspectives together.</li>\n<li>Strong communication and collaboration skills, particularly with senior cross-functional partners.</li>\n<li>A portfolio or body of work that shows use cases, technical architecture, systems thinking, organizational complexity, and collaboration with engineering teams, not only polished UI outcomes.</li>\n<li>A passion for staying hands-on while helping others do their best work.</li>\n</ul>\n<p>Experience in advertising is helpful, but it isn’t required. We’re also interested in people who have worked on complex products such as marketplaces, enterprise tools, analytics, commerce, developer platforms, AI-powered experiences, or other multi-sided ecosystems.</p>\n<p><strong>Benefits:</strong></p>\n<ul>\n<li>Comprehensive Healthcare Benefits and Income Replacement Programs</li>\n<li>401k with Employer Match</li>\n<li>Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support</li>\n<li>Family Planning Support</li>\n<li>Gender-Affirming Care</li>\n<li>Mental Health &amp; Coaching Benefits</li>\n<li>Flexible Vacation &amp; Paid Volunteer Time Off</li>\n<li>",
+      "posted_at": "2026-12-02T06:03:48+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Wed, 02 Dec 2026 06:03:48 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:53:51.667759+00:00",
+      "first_seen_at": "2026-12-02T09:53:51.667759+00:00",
+      "last_checked_at": "2026-12-02T09:53:55.174627+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "eligibility": "worldwide",
+      "ethiopia_eligible": true,
+      "eligibility_reason": "Fully remote worldwide — open to applicants from Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "lead",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 45,
+      "match_reasons": [
+        "Skill: prototyping (+8)",
+        "Skill: accessibility (+8)",
+        "Skill: react (+12)",
+        "Skill: typescript (+10)",
+        "Eligible from Ethiopia: Remote worldwide (+10)"
+      ],
+      "match_category": "irrelevant",
+      "age_hours": 3.84,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::dropbox-product-designer-1": {
+      "fingerprint": "weworkremotely::dropbox-product-designer-1",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "dropbox-product-designer-1",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1",
+      "apply_url": "",
+      "title": "Product Designer",
+      "company": "Dropbox",
+      "location": "Anywhere in the World",
+      "work_location": "Anywhere in the World",
+      "description": "<p>\n  <strong>Headquarters:</strong> Remote - Canada: Select locations\n</p>\n\n<h2>Role Description</h2>\n<div><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">This past year, Dropbox took a major step in its evolution from file storage to action. We launched a new experience that brings AI-powered action directly to the files and context people already have—helping them move from finding and understanding information to getting work done.</span></div>\n<div>&nbsp;</div>\n<div><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">As a Lead Product Designer on Smarter Dropbox, you’ll help define what comes next. You’ll set a compelling design vision and lead strategic initiatives that turn customer needs into thoughtful, intuitive experiences across platforms. You will deliver high-quality designs that meet a range of customer needs: people using AI for the first time alongside people deeply familiar with AI paradigms. This is an opportunity to shape both the product and the team: raising the bar for craft and storytelling, exploring AI-first ways of working, and helping others do their best work. Ultimately, your work will help make Dropbox a trusted place where customers can put their content to work and turn it into meaningful outcomes.</span></div>\n<h2>Responsibilities</h2>\n<ul>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Define the right problems: Identify opportunities to meaningfully improve how customers work and drive business growth. Turn broad, ambiguous challenges into clear problems and a focused direction for multiple teams.</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Lead from concept to launch: Own strategic design projects from early exploration through delivery. Build support for bold ideas grounded in customer needs, and guide the team toward solutions that make a meaningful difference.</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Deliver exceptional designs: Create thoughtful, polished, easy-to-use experiences that make complex workflows feel simple. Design for a range of customers, platforms, and use cases. Partner with other designers to strengthen shared components and patterns, making the product more consistent and intuitive.&nbsp;</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Shape long-term strategy: Help set the long-term design vision and influence what we build and why. Partner with leaders across Design, Product, and Engineering to connect customer needs with business priorities and align teams around a shared direction.</span></li>\n</ul>\n<h2>Requirements</h2>\n<ul>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">9+ years of experience for hands-on design roles, with a track record of leading complex projects and turning challenging problems into simple, elegant experiences.</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">A portfolio of launched products or features that shows your contributions and their measurable impact on customers and the business.</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Experience partnering with Engineering, Product Management, and senior leaders to shape product direction and bring high-quality experiences to market.</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Strong written, verbal, and visual communication skills. You can tell a compelling story, explain your design decisions, and build support for your ideas.</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Experience using generative AI to explore ideas and create prototypes.</span></li>\n</ul>\n<h2>Preferred Qualifications</h2>\n<ul>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Experience designing consumer or business products where AI plays a central role in the customer experience.</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85z",
+      "posted_at": "2026-12-01T18:32:29+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Tue, 01 Dec 2026 18:32:29 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:53:51.667918+00:00",
+      "first_seen_at": "2026-12-02T09:53:51.667918+00:00",
+      "last_checked_at": "2026-12-02T09:53:55.174627+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "eligibility": "worldwide",
+      "ethiopia_eligible": true,
+      "eligibility_reason": "Fully remote worldwide — open to applicants from Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 78,
+      "match_reasons": [
+        "Title matches design role: 'product designer'",
+        "Skill: prototyping (+8)",
+        "Eligible from Ethiopia: Remote worldwide (+10)"
+      ],
+      "match_category": "design",
+      "age_hours": 15.36,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::dropbox-product-designer": {
+      "fingerprint": "weworkremotely::dropbox-product-designer",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "dropbox-product-designer",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer",
+      "apply_url": "",
+      "title": "Product Designer",
+      "company": "Dropbox",
+      "location": "Anywhere in the World",
+      "work_location": "Anywhere in the World",
+      "description": "<p>\n  <strong>Headquarters:</strong> Remote - US: Select locations\n</p>\n\n<h2>Role Description</h2>\n<div><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">This past year, Dropbox took a major step in its evolution from file storage to action. We launched a new experience that brings AI-powered action directly to the files and context people already have—helping them move from finding and understanding information to getting work done.</span></div>\n<div>&nbsp;</div>\n<div><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">As a Lead Product Designer on Smarter Dropbox, you’ll help define what comes next. You’ll set a compelling design vision and lead strategic initiatives that turn customer needs into thoughtful, intuitive experiences across platforms. You will deliver high-quality designs that meet a range of customer needs: people using AI for the first time alongside people deeply familiar with AI paradigms. This is an opportunity to shape both the product and the team: raising the bar for craft and storytelling, exploring AI-first ways of working, and helping others do their best work. Ultimately, your work will help make Dropbox a trusted place where customers can put their content to work and turn it into meaningful outcomes.</span></div>\n<h2>Responsibilities</h2>\n<ul>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Define the right problems: Identify opportunities to meaningfully improve how customers work and drive business growth. Turn broad, ambiguous challenges into clear problems and a focused direction for multiple teams.</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Lead from concept to launch: Own strategic design projects from early exploration through delivery. Build support for bold ideas grounded in customer needs, and guide the team toward solutions that make a meaningful difference.</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Deliver exceptional designs: Create thoughtful, polished, easy-to-use experiences that make complex workflows feel simple. Design for a range of customers, platforms, and use cases. Partner with other designers to strengthen shared components and patterns, making the product more consistent and intuitive.&nbsp;</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Shape long-term strategy: Help set the long-term design vision and influence what we build and why. Partner with leaders across Design, Product, and Engineering to connect customer needs with business priorities and align teams around a shared direction.</span></li>\n</ul>\n<h2>Requirements</h2>\n<ul>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">9+ years of experience for hands-on design roles, with a track record of leading complex projects and turning challenging problems into simple, elegant experiences.</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">A portfolio of launched products or features that shows your contributions and their measurable impact on customers and the business.</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Experience partnering with Engineering, Product Management, and senior leaders to shape product direction and bring high-quality experiences to market.</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Strong written, verbal, and visual communication skills. You can tell a compelling story, explain your design decisions, and build support for your ideas.</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Experience using generative AI to explore ideas and create prototypes.</span></li>\n</ul>\n<h2>Preferred Qualifications</h2>\n<ul>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66zz70zuz76zn\">Experience designing consumer or business products where AI plays a central role in the customer experience.</span></li>\n<li><span class=\" author-d-1gg9uz65z1iz85zgdz68zmqkz84zo2qotuz85zq7z84zaspknz71zz82zz67zz67zz75zpz88zz81zz85z1q1z74zz73zz85zyz66",
+      "posted_at": "2026-12-01T18:32:26+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Tue, 01 Dec 2026 18:32:26 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:53:51.668011+00:00",
+      "first_seen_at": "2026-12-02T09:53:51.668011+00:00",
+      "last_checked_at": "2026-12-02T09:53:55.174627+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "eligibility": "worldwide",
+      "ethiopia_eligible": true,
+      "eligibility_reason": "Fully remote worldwide — open to applicants from Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 78,
+      "match_reasons": [
+        "Title matches design role: 'product designer'",
+        "Skill: prototyping (+8)",
+        "Eligible from Ethiopia: Remote worldwide (+10)"
+      ],
+      "match_category": "design",
+      "age_hours": 15.36,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::clover-health-senior-software-engineer-r-d": {
+      "fingerprint": "weworkremotely::clover-health-senior-software-engineer-r-d",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "clover-health-senior-software-engineer-r-d",
+      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d",
+      "apply_url": "",
+      "title": "Senior Software Engineer (R&D)",
+      "company": "Clover Health",
+      "location": "Anywhere in the World",
+      "work_location": "Anywhere in the World",
+      "description": "<p>\n  <strong>Headquarters:</strong> Remote - USA\n</p>\n\n<p>At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&amp;D organization operates with high autonomy, fast delivery cadence, and a bias toward AI-native development: empowered individuals own business outcomes, not tasks.</p>\n<p>We are looking for a Senior Software Engineer with expertise in full-stack engineering. In this role, you will collaborate with our operators, clinicians, and product managers to build tools that drive real change in healthcare. You won't just write code to spec — you'll understand the business problem, engage with stakeholders, and shape the solution.</p>\n<p><strong>As a Senior Software Engineer, you will:</strong></p>\n<ul>\n<li>Simplify the complexities of healthcare by building systems that enhance human efforts. Understand the business context behind what you build — why it matters, who it serves, and how it connects to outcomes.</li>\n<li>Exercise agency: make informed technical and product decisions on your own to advance outcomes. Take ownership of your work from problem understanding through delivery and measurement.</li>\n<li>Stay up-to-date with new tools and technologies to solve challenges and advance our goals.</li>\n<li>Adopt and evangelize AI both in your own work and in the solutions you build.</li>\n<li>Help define and maintain development practices that enable fast iteration while ensuring quality, including writing tests and documenting key implementations.</li>\n<li>Collaborate with Product Managers and operational teams to conceptualize and develop new features. Engage directly with users and stakeholders to understand their needs — don't wait for requirements to be handed to you.</li>\n</ul>\n<p><strong>You should get in touch if:</strong></p>\n<ul>\n<li>You have 5+ years of experience in software with proficiency in one or more common languages, and are also familiar with various databases and web frontend technology.</li>\n<li>You know how to build systems with AI agents as your partners and team members, and are passionate about the impact AI can have in technology.</li>\n<li>You approach building and maintaining systems with maturity, rigor, and attention to scalability.</li>\n<li>You are comfortable working across different technical systems and concerns.</li>\n<li>You have experience building and refactoring complex (often distributed) systems.</li>\n<li>You care about outcomes, not just output. You want to understand the \"why\" behind what you build and can connect your work to business and user impact.</li>\n</ul>\n<p>&nbsp;</p>\n<hr />\n<p><strong>Benefits Overview</strong>:</p>\n<ul>\n<li><strong>Financial Well-Being</strong>: Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.</li>\n<li><strong>Physical Well-Being</strong>: We prioritize the health and well-being of our employees and their families by offering comprehensive group medical coverage that include coverage for hospitalization, outpatient care, optical services, and dental benefits.</li>\n<li><strong>Mental Well-Being</strong>: We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, company holidays, access to mental health resources, and a generous annual leave policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.&nbsp;</li>\n<li><strong>Professional Development</strong>: We are committed to developing our talent professionally. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.</li>\n</ul>\n<p><em>Additional Perks:</em></p>\n<ul>\n<li>Reimbursement for office setup expenses</li>\n<li>Flexibility to work from home, enabling collaboration with global teams</li>\n<li>Paid parental leave for all new parents</li>\n<li>And much more!</li>\n</ul>\n<hr />\n<p><strong>About Clover Health: </strong>We are reinventing health insurance by combining the power of data with human empathy to keep our members healthier. We believe the healthcare system is broken, so we've created custom software and analytics to empower our clinical staff to intervene and provide personalized care to the people who need it most.</p>\n<p>We always put our members first, and our success as a team is measured by the quality of life of the people we serve. Those who work at Clover are passionate and mission-driven individuals with diverse areas of expertise, working together to solve the most complicated problem in the world: healthcare.</p>\n<p>From Clover’s inception, Diversity &amp; Inclusion have always been key to our success. We are an Equal ",
+      "posted_at": "2026-12-02T06:03:51+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Wed, 02 Dec 2026 06:03:51 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:53:52.426705+00:00",
+      "first_seen_at": "2026-12-02T09:53:52.426705+00:00",
+      "last_checked_at": "2026-12-02T09:53:55.174627+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "eligibility": "worldwide",
+      "ethiopia_eligible": true,
+      "eligibility_reason": "Fully remote worldwide — open to applicants from Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 65,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Eligible from Ethiopia: Remote worldwide (+10)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 3.83,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible": {
+      "fingerprint": "weworkremotely::smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible",
+      "apply_url": "",
+      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
+      "company": "Smartsheet",
+      "location": "Anywhere in the World",
+      "work_location": "Anywhere in the World",
+      "description": "<p>\n  <strong>Headquarters:</strong>  -REMOTE, USA-\n</p>\n\n<div class=\"content-intro\"><p>For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.</p></div><p>As a Senior Software Engineer II at Smartsheet, you will create the next generation of our platform while tackling meaningful distributed systems challenges alongside a talented engineering team. You will collaborate closely with product managers and fellow engineers through code reviews and architectural discussions, and you will have the opportunity to mentor other engineers. This role is a great fit for someone with a strong background of hands-on development as well as solid technical leadership experience.</p>\n<p><strong>About the Team</strong></p>\n<p>Smart Assist is Smartsheet’s AI agent for work management, used by enterprise customers to analyze, create, and act on their work. AI Experiences builds the orchestration for Smart Assist and the user-facing implementations that expose Smartsheet’s Intelligent Work capabilities to any AI surface, so users can reach the right intelligence at the right time through a coherent, reliable experience.</p>\n<p>AI Experiences is a pillar within Applied AI, and this is a full-stack team. The work spans the Smart Assist frontend (UI components, interaction patterns, and rendering for AI experiences across Smartsheet), the Smart Assist backend and orchestrator, and UX for Smart Assist tools and agents, from response formatting and onboarding to error states. On the backend, the orchestrator routes each request to the right sub-agent based on user intent, keeps conversation state across multi-turn interactions, handles fallbacks when sub-agents are unavailable, and controls feature-flagged rollout of new capabilities. We partner closely with Agent Engineering on much of this logic.</p>\n<p>The role. You will own features and components of Smart Assist from prototype to production, across the front end, the orchestrator, and back-end services. You will turn ambiguous product asks into reliable, well-measured behavior customers can trust, and lead the technical direction for your area with product, design, and the rest of AI Experience.</p>\n<p><strong>You Will:</strong></p>\n<ul>\n<li>Contribute to Smartsheet’s most critically visible initiatives into FY28</li>\n<li>Own and lead core pieces of the Smartsheet AI experience (for example conversational analytics, chart-to-dashboard creation, or a new entry point into the assistant) from design through production</li>\n<li>Build full-stack: user-facing components, the services behind them, and the contracts between the two, with typed APIs, clear error states, and tests</li>\n<li>Design and ship agent tools, skills, MCP tools, and MCP Apps with contracts the model can use reliably, and decide when an action belongs in a tool, a service, or the model</li>\n<li>Shape how agent output appears to users: streaming responses, loading and failure states, and handling of long or partial results, working with design and product</li>\n<li>Build and evolve the Smart Assist orchestrator: intent-based routing to sub-agents, multi-turn conversation state, fallback and degradation handling, and feature-flag rollout of new capabilities, partnering closely with Agent Engineering</li>\n<li>Define how quality is measured for your area: build golden cases and scorers, set regression gates, and use traces and production signals to decide whether a failure needs a prompt, tool, context, or UI fix</li>\n<li>Instrument features with tracing, structured logs, and latency, cost, and error dashboards, and act on what they show</li>\n<li>Take part in on-call, security, and cost work for Smart Assist, shared with Agent Engineering</li>\n<li>Build scalable back-end services for the next generation of applications at Smartsheet (Kotlin, Java)</li>\n<li>Solve challenging distributed systems problems and work with modern cloud infrastructure (AWS, Kubernetes)</li>\n<li>Lead code reviews and architectural discussions as you work with other software engineers and product managers</li>\n<li>Be a force multiplying team lead at the helm of our most important work</li>\n<li>Mentor other engineers on code quality and other industry best practices</li>\n<li>Forge a strong partnership with product management and other key areas of the business</li>\n<li>Own and lead core pieces of the Smartsheet AI experience (for example conversational analytics, chart-to-dashboard creation, or a new entry point into the assistant) from design through production</li>\n<li>Build full-stack: user-facing components, the services behind them, and the contracts",
+      "posted_at": "2026-12-02T06:02:44+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Wed, 02 Dec 2026 06:02:44 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:53:52.426824+00:00",
+      "first_seen_at": "2026-12-02T09:53:52.426824+00:00",
+      "last_checked_at": "2026-12-02T09:53:55.174627+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "eligibility": "worldwide",
+      "ethiopia_eligible": true,
+      "eligibility_reason": "Fully remote worldwide — open to applicants from Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 97,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: aria (+6)",
+        "Skill: react (+12)",
+        "Skill: typescript (+10)",
+        "Skill: rest api (+4)",
+        "Eligible from Ethiopia: Remote worldwide (+10)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 3.85,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::warner-music-group-senior-software-engineer-financial-operations-engineering": {
+      "fingerprint": "weworkremotely::warner-music-group-senior-software-engineer-financial-operations-engineering",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "warner-music-group-senior-software-engineer-financial-operations-engineering",
+      "url": "https://weworkremotely.com/remote-jobs/warner-music-group-senior-software-engineer-financial-operations-engineering",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/warner-music-group-senior-software-engineer-financial-operations-engineering",
+      "apply_url": "",
+      "title": "Senior Software Engineer,  Financial Operations Engineering",
+      "company": "Warner Music Group",
+      "location": "Canada Only",
+      "work_location": "Canada Only",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7272/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Ontario\n</p>\n\n<div><span>At Warner Music Group, we’re a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into fans. We are guided by three core values that underpin everything we do across all our diverse businesses:&nbsp;</span></div>\n<div><span>&nbsp;</span></div>\n<div><span>• <strong>Curiosity</strong>: We do our best work when we’re immersing ourselves in culture and breaking through barriers. Curiosity is the driving force behind creativity and ingenuity. It fuels innovation, and innovation is the key to our future.&nbsp;</span></div>\n<div>&nbsp;</div>\n<div><span>• <strong>Collaboration</strong>: Making music and bringing it to the world is all about the power of originality amplified by teamwork. A great idea, like a great song, travels globally. We ignite passions and build connections across our diverse community of artists, songwriters, partners, and fans.</span></div>\n<div>&nbsp;</div>\n<div><span>• <strong>Commitment</strong>: We pursue excellence for our team and our talent. Everything in music starts with a leap into the unknown, and we’re committed to keeping the faith, acting with integrity, and delivering on our promises.</span></div>\n<div>&nbsp;</div>\n<div><span>Technology is one of the most important parts of our business. Whether it’s signing up new artists; ensuring we provide the right data to Spotify, YouTube, and other digital service providers; or helping artists use the latest AI tools and make thoughtful decisions with data-driven insights – technology plays an invaluable role in our success. The engineering team at Warner Music Group makes all of it a reality. Check out first-hand accounts from the WMG engineering, product, design, infrastructure and data teams in <span><a href=\"https://tech.wmg.com/\">our blog</a></span>!</span></div>\n<div>&nbsp;</div>\n<div><span>WMG is home to a wide range of artists, musicians, and songwriters that fuel our success. That is why we are committed to creating a work environment that actively values, appreciates, and respects everyone. We encourage applications from people with a wide variety of backgrounds and experiences.</span></div>\n<div>&nbsp;</div>\n<div><span>Consider a career at WMG and get the best of both worlds – an innovative global music company that retains the creative spirit of a nimble independent.</span></div><p><strong>A little bit about our team:</strong></p>\n<p>The Financial Operations Engineering team will apply cutting edge data and AI technology to modernize our critical financial systems and infrastructure. The goal is to fully understand financial and Global Business Services processes to determine what can be fully automated, what processes can be improved with newer and better technology, and what can be reimagined to accelerate our business.</p><h4>Here you’ll get to:</h4><ul><div>\n\n<li>\n<p>Reimagine and implement the future of tech for the music industry</p>\n</li>\n<li>\n<p>Work as part of a dynamic and highly effective team</p>\n</li>\n<li>\n<p>Own features though full development lifecycle – design, creation, test, deployment, maintenance, operations</p>\n</li>\n<li>\n<p>Implement maintainable solutions with high quality and reliability that can scale as our business continues to grow and expand</p>\n</li>\n<li>\n<p>Learn and grow as a professional through close collaboration with your team members and engineering leaders, and by being part of culture of continuous improvement and learning</p>\n</li>\n<li>\n<p>Wield cutting edge AI tooling to apply best practice engineering and accelerate productivity</p>\n</li>\n\n</div></ul><h4>About you:</h4><ul><div>\n\n<li>\n<p>You have an undergraduate or graduate degree in Computer Science, Computer Engineering, or equivalent experience</p>\n</li>\n<li>\n<p>You have at least 6 years of experience in backend or full stack development</p>\n</li>\n<li>\n<p>You have a deep knowledge of AWS or other large cloud computing environment</p>\n</li>\n<li>\n<p>You have strong distributed systems skills: How to make things fast and scalable, how to measure things (e.g. latency, throughput)</p>\n</li>\n<li>\n<p>You have strong operational excellence best practices: Testing, monitoring, paging, and incident management</p>\n</li>\n<li>\n<p>You have a strong understanding of developing APIs, backend services, databases, data pipelines, data warehousing&nbsp;</p>\n</li>\n<li>\n<p>Tech stack primarily consists of Python, Databricks, AWS, Postgres, Typescript, React, and Snowflake.&nbsp; Experience in this tech stack is a plus although not mandatory</p>\n</li>\n<li>\n<p>You have a high sense of ownership and a drive to deliver impact in a fast-paced, evolving, ambiguous environment</p>\n</li>\n<li>\n<p>You have ",
+      "posted_at": "2026-12-01T22:40:26+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Tue, 01 Dec 2026 22:40:26 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:53:55.154625+00:00",
+      "first_seen_at": "2026-12-02T09:53:55.154625+00:00",
+      "last_checked_at": "2026-12-02T09:53:55.174627+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Restricted to specific countries/regions excluding Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 62,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: react (+12)",
+        "Skill: typescript (+10)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 11.22,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::veeva-systems-senior-technical-consultant-front-end-development": {
+      "fingerprint": "weworkremotely::veeva-systems-senior-technical-consultant-front-end-development",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "veeva-systems-senior-technical-consultant-front-end-development",
+      "url": "https://weworkremotely.com/remote-jobs/veeva-systems-senior-technical-consultant-front-end-development",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/veeva-systems-senior-technical-consultant-front-end-development",
+      "apply_url": "",
+      "title": "Senior Technical Consultant - Front-end Development",
+      "company": "Veeva Systems",
+      "location": "USA Only",
+      "work_location": "USA Only",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7271/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> New Jersey - Princeton\n</p>\n\n<div>Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.</div>\n<div>&nbsp;</div>\n<div>At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company – we made history in 2021 by becoming a&nbsp;<a href=\"https://medium.com/@peter.gassner/public-benefit-corporation-pbc-486e1e9508a6\">public benefit corporation</a>&nbsp;(PBC), legally bound to balancing the interests of customers, employees, society, and investors.</div>\n<div>&nbsp;</div>\n<div>As a&nbsp;<a href=\"https://careers.veeva.com/work-anywhere/\">Work Anywhere</a>&nbsp;company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.</div>\n<div>&nbsp;</div>\n<div>Join us in&nbsp;<a href=\"https://www.youtube.com/watch?v=TaPSP8cCSKY&amp;ab_channel=Forbes\">transforming the life sciences industry</a>, committed to making a positive impact on its customers, employees, and communities.</div><h3><span>The Role</span></h3>\n<div>Are you a creative front-end developer looking for a company to grow with?&nbsp;Do you have a passion for crafting top-quality code, but you have an equal passion for talking about it?&nbsp;Do you enjoy having the power of being a hands-on software developer, but the flexibility and face-time of a consultant?&nbsp;</div>\n<div>&nbsp;</div>\n<div>If so, we would love to talk to you!</div>\n<div>&nbsp;</div>\n<div>Our Technical Services Team is growing to meet the needs of our ever- growing customer base.&nbsp;Vault CRM is the premier cloud-based CRM system used by the Life Sciences Industry, built on the Veeva Vault platform. Technical Architects like you will help craft unique user experiences with CRM X-Pages. Come grow with us.&nbsp;</div>\n<div>&nbsp;</div>\n<div>This is a remote, full-time permanent role with Veeva. This is a customer-facing role and we have no work location requirement if you are in close proximity to an airport and able to meet travel requirements.</div><h4>What You’ll Do</h4><ul><li>Design, develop, and evangelize custom user experiences, with an emphasis on data-driven workflow</li>\n<li>Direct customer-facing workshops, “own” project success, and overall solution design (both technical and functional)</li>\n<li>Design and implement custom UI’s in Veeva CRM &amp; Vault CRM (Vue.js, Veeva Vault JavaSDK)</li>\n<li>Develop internal and external tools to help our customers and our consultants</li>\n<li>Provide leadership to customers leadership and mentorship to members on the team</li></ul><h4>Requirements</h4><ul><li>6+ years of development or technical consulting experience</li>\n<li>Experience in front-end web development</li>\n<li>Some experience in cloud-based full-stack development</li>\n<li>Familiarity with API-based development</li>\n<li>Working knowledge of modern JavaScript frameworks or languages (React or Vue.js)</li>\n<li>Experience with source code control systems like Git</li>\n<li>Good presentation skills and ability to learn quickly</li>\n<li>Ability to travel up to 25%</li></ul><h4>Nice to Have</h4><ul><li>Experience in Veeva Commercial Cloud products (CRM, PromoMats, MedComms, Nitro, Align, Network, OpenData)</li>\n<li>Experience designing and developing cloud-based integrations</li>\n<li>Experience designing and developing data visualizations (Tableau, Qlik, PowerBI)</li>\n<li>Development on AWS</li>\n<li>Demonstrated contributions to open-source JavaScript projects</li></ul><h4>Interviewing with Veeva</h4><ul><div>\n<div>\n<p>We value your time and believe in a transparent hiring process. Here is the process you can expect.</p>\n\n<li>Follow the application process and submit your resume.</li>\n<li>Within 3 days, you will receive a link to a personality assessment administered by a third party<span>, unless you have already completed it with Veeva previously.</span></li>\n<li>Once you complete the assessment, our team will review your full application package and follow up via email with our decision.</li>\n<li>If moving to the interview stage, the process is as follows:\n<ol>\n<li>A conversation with the hiring manager</li>\n<li>A practical case exercise</li>\n<li>A final conversation with our group's Senior Leader.</li>\n</ol>\n</li>\n<li>Once all interviews are complete, the manager will be in touch with a final decision.</li>\n\n</div>\n</div></ul><h4>Perks &amp; Benefits</h4><ul><div>\n\n<li>Medical, dental, vision, and basic life insurance</li>\n<li>Flexible PTO and company paid holidays</li>\n<li>Retirement programs</li>\n<li>1% charitable giving program</",
+      "posted_at": "2026-12-01T22:20:26+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Tue, 01 Dec 2026 22:20:26 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:53:55.154705+00:00",
+      "first_seen_at": "2026-12-02T09:53:55.154705+00:00",
+      "last_checked_at": "2026-12-02T09:53:55.174627+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Restricted to specific countries/regions excluding Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 72,
+      "match_reasons": [
+        "Title matches frontend role: 'front-end'",
+        "Skill: aria (+6)",
+        "Skill: react (+12)",
+        "Skill: javascript (+8)",
+        "Skill: vue (+6)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 11.56,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::clover-health-senior-software-engineer-interoperability": {
+      "fingerprint": "weworkremotely::clover-health-senior-software-engineer-interoperability",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "clover-health-senior-software-engineer-interoperability",
+      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-interoperability",
+      "apply_url": "",
+      "title": "Senior Software Engineer, Interoperability",
+      "company": "Clover Health",
+      "location": "Anywhere in the World",
+      "work_location": "Anywhere in the World",
+      "description": "<p>\n  <strong>Headquarters:</strong> Remote - USA\n</p>\n\n<p><em>Clover is reinventing health insurance by working to keep people healthier.</em></p>\n<p>We value diversity — in backgrounds and in experiences. Healthcare is a universal concern, and we need people from all backgrounds and swaths of life to help build the future of healthcare. Clover's engineering team is empathetic, caring, and supportive. We are deliberate and self-reflective about the engineering team and culture that we are building, seeking engineers that are not only strong in their own aptitudes but care deeply about supporting each other's growth.</p>\n<p>We are looking for senior software engineers that want to solve many different kinds of problems. You will work with other engineers, data scientists, and healthcare professionals and build tools to improve the health of real people.</p>\n<p><strong>As a Senior Software Engineer, you will:</strong></p>\n<ul>\n<li>Be responsible for simplifying the complexities of healthcare by building systems that multiply human efforts.</li>\n<li>Build and maintain production software that implements healthcare interoperability standards such as FHIR and HL7:</li>\n<ul>\n<li>Develop and test the APIs, services, and data pipelines that work with FHIR resources and HL7 messages.</li>\n<li>Translate standards and implementation guides into code, data models, validation logic, and automated tests.</li>\n<li>Preserve clinical meaning and data quality as information moves between systems.</li>\n</ul>\n<li>Master new tools and technologies to solve problems and move our goals forward.</li>\n<li>Help the team define and maintain development practices that let us iterate quickly while maintaining quality — including writing tests and documenting key implementations.</li>\n<li>Work with Product Managers and operational staff to develop new features.</li>\n</ul>\n<p><strong>You should get in touch if:</strong></p>\n<ul>\n<li>You have hands-on experience building production software with FHIR and HL7.</li>\n<li>You have been a Software Engineer for 5+ years and have experience in Python, Javascript, or Go.</li>\n<li>You have experience writing SQL queries in Postgres, MySQL, BigQuery, Snowflake, or other database systems.</li>\n<li>You are comfortable working as a data engineer cleaning, normalizing, and improving data quality.</li>\n<li>You can create and call Restful APIs, experience with gRPC is a plus.</li>\n<li>You have experience working with cloud services such as GCP or AWS</li>\n</ul>\n<p><strong>You will love this job if:</strong></p>\n<ul>\n<li>You are excited by big, complicated problems and try to solve them with pragmatic, well-engineered solutions. You have a natural <strong>curiosity</strong> that drives you to find out how things work and if they can work better.</li>\n<li>You enjoy working in a <strong>fluid, collaborative</strong> environment, defining and owning priorities that add to our larger goals. You can bring clarity to ambiguity while remaining open-minded to new information that might change your mind.</li>\n<li>You are <strong>not hesitant </strong>to jump in to help fix things that are broken and you feel great responsibility to make sustainable systems. You are happy to fill in the gaps to reach a goal where necessary, even if it does not always fit your job description.</li>\n<li>You have a <strong>genuine</strong> interest in what good technology can do to help people and have a positive attitude about tackling hard problems in an important industry.</li>\n</ul>\n<hr />\n<p><strong>Benefits Overview</strong>:</p>\n<ul>\n<li><strong>Financial Well-Being</strong>: Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.</li>\n<li><strong>Physical Well-Being</strong>: We prioritize the health and well-being of our employees and their families by offering comprehensive group medical coverage that include coverage for hospitalization, outpatient care, optical services, and dental benefits.</li>\n<li><strong>Mental Well-Being</strong>: We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, company holidays, access to mental health resources, and a generous annual leave policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location.&nbsp;</li>\n<li><strong>Professional Development</strong>: We are committed to developing our talent professionally. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews.</li>\n</ul>\n<p><em>Additional Perks:</em></p>\n<ul>\n<li>Reimbursement for office setup expenses</li>\n<li>Flexibility to work from home, enabling collaboration",
+      "posted_at": "2026-12-01T18:31:10+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Tue, 01 Dec 2026 18:31:10 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:53:55.155364+00:00",
+      "first_seen_at": "2026-12-02T09:53:55.155364+00:00",
+      "last_checked_at": "2026-12-02T09:53:55.174627+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "eligibility": "worldwide",
+      "ethiopia_eligible": true,
+      "eligibility_reason": "Fully remote worldwide — open to applicants from Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 73,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: javascript (+8)",
+        "Eligible from Ethiopia: Remote worldwide (+10)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 15.38,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::clover-health-senior-software-engineer-agentic-ai": {
+      "fingerprint": "weworkremotely::clover-health-senior-software-engineer-agentic-ai",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "clover-health-senior-software-engineer-agentic-ai",
+      "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai",
+      "apply_url": "",
+      "title": "Senior Software Engineer, Agentic AI",
+      "company": "Clover Health",
+      "location": "Anywhere in the World",
+      "work_location": "Anywhere in the World",
+      "description": "<p>\n  <strong>Headquarters:</strong> Remote - USA\n</p>\n\n<p><em>Clover is reinventing health insurance by working to keep people healthier.</em></p>\n<p>We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all backgrounds and walks of life to help build the future of healthcare. Clover's engineering team is empathetic, caring, and supportive. We are deliberate about the team and culture we are building. We seek engineers who are strong in their own work and care deeply about supporting each other's growth.</p>\n<p>We are looking for a senior software engineer to make Counterpart Health's existing customer-facing platform agentic. You will build applied AI systems that retrieve relevant information, call tools, and help healthcare users complete meaningful work. You will work with engineers, data scientists, and healthcare professionals, with ownership across data pipelines, backend services, model behavior, and the user experience.</p>\n<p><strong>As a Senior Software Engineer, you will:</strong></p>\n<ul>\n<li>Simplify the complexities of healthcare by building systems that multiply human efforts.</li>\n<li>Build and maintain customer-facing agentic AI software, with ownership from data ingestion through to the user interface.</li>\n<ul>\n<li>Develop retrieval-augmented generation, or RAG, pipelines for ingestion, ETL, storage, indexing, retrieval, and context assembly.</li>\n<li>Build agent workflows that call tools and use application services, with clear permissions, execution limits, and human review where needed.</li>\n<li>Choose models, storage, retrieval, and orchestration patterns based on product needs and measured results.</li>\n</ul>\n<li>Protect PHI and tenant boundaries across data, prompts, retrieval, tools, and outputs in a HIPAA-regulated environment.</li>\n<li>Use customer feedback and failure analysis to improve answers and tool execution.</li>\n<li>Measure and improve quality, reliability, latency, and cost.</li>\n<li>Master new tools and technologies to solve concrete user problems while keeping the system simple enough for the team to maintain and operate.</li>\n<li>Help the team define development practices that support fast iteration and quality, including tests and documentation of key implementations.</li>\n<li>Work with Product Managers and operational staff to choose useful workflows, define success, and deliver features to customers.</li>\n</ul>\n<p><strong>You should get in touch if:</strong></p>\n<ul>\n<li>You have personally owned a production agentic system used by external customers. You can explain your contribution across ingestion, ETL, storage, retrieval, the tool-calling loop, inference, and UI integration.</li>\n<li>You have used evaluations to improve a live system. Can explain the test data, failure categories, release criteria, and limits of automated or LLM-as-judge scoring.</li>\n<li>You bring senior software engineering experience and can write, test, debug, and operate the application code behind an AI feature. Python and TypeScript or JavaScript experience are useful, as is comparable experience in another production language.</li>\n<li>You have experience with SQL, APIs, data pipelines, and cloud services such as GCP or AWS.</li>\n<li>You have handled practical LLM limitations, such as context-window limits, unsupported answers, retrieval failures, and incorrect tool calls.</li>\n<li>Experience with healthcare or another regulated industry is a plus. Experience with tools such as LangGraph, Langfuse, pgvector, or OpenSearch is useful, but we care more about your engineering decisions and production results than a particular framework. Using AI coding assistants, building demos, or shipping internal tools alone does not meet the production AI experience required for this role.</li>\n</ul>\n<p><strong>You will love this job if:</strong></p>\n<ul>\n<li>You are curious about how systems work and use pragmatic engineering to solve complicated problems. You test whether an AI approach improves the workflow and use simpler software when it is the better choice.</li>\n<li>You enjoy a collaborative environment where you help define priorities and own delivery. You bring clarity to ambiguity and change your view when new evidence calls for it.</li>\n<li>You take responsibility for what reaches customers. You investigate broken behavior, fix the cause, and improve the tests and evaluations that should catch it.</li>\n<li>You care about what good technology can do for people and want to work with healthcare professionals on tools they can trust.</li>\n</ul>\n<hr />\n<p><strong>Benefits Overview</strong>:</p>\n<ul>\n<li><strong>Financial Well-Being</strong>: Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program and regular compensation reviews to recognize and reward exceptional contributions.</li>\n<li><strong>Physical Well-Being</stro",
+      "posted_at": "2026-12-01T18:31:09+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Tue, 01 Dec 2026 18:31:09 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:53:55.155428+00:00",
+      "first_seen_at": "2026-12-02T09:53:55.155428+00:00",
+      "last_checked_at": "2026-12-02T09:53:55.174627+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "eligibility": "worldwide",
+      "ethiopia_eligible": true,
+      "eligibility_reason": "Fully remote worldwide — open to applicants from Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 83,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: typescript (+10)",
+        "Skill: javascript (+8)",
+        "Eligible from Ethiopia: Remote worldwide (+10)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 15.38,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_orderyoyo_lead-software-engineer-payments-1170442469": {
+      "fingerprint": "himalayas::hm_orderyoyo_lead-software-engineer-payments-1170442469",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_orderyoyo_lead-software-engineer-payments-1170442469",
+      "url": "https://himalayas.app/companies/orderyoyo/jobs/lead-software-engineer-payments-1170442469",
+      "source_job_url": "https://himalayas.app/companies/orderyoyo/jobs/lead-software-engineer-payments-1170442469",
+      "apply_url": "https://himalayas.app/companies/orderyoyo/jobs/lead-software-engineer-payments-1170442469",
+      "title": "Lead Software Engineer – Payments",
+      "company": "OrderYOYO",
+      "location": "Denmark",
+      "work_location": "Denmark",
+      "description": "Categories: Developer, Software Engineer, Payments Engineer, Engineering Manager, Backend Engineer\n\nORDERYOYO Lead Software Engineer – Payments Remote · Quarterly team gatherings in one of our global offices · Competitive salary About the Role At OrderYOYO, payments sit at the heart of everything we do.\n\nORDERYOYO Lead Software Engineer – Payments Remote · Quarterly team gatherings in one of our global offices · Competitive salary About the Role At OrderYOYO , payments sit at the heart of everything we do. Every order placed, every restaurant paid, and every dispute resolved runs through the systems this team owns and operates. We're looking for a Lead Software Engineer – Payments to own the next stage of our payments platform's evolution — as a hands-on technical leader who can grow and manage a team of payments engineers, set the technical direction for a business-critical domain, and support our transition to a more scalable operating model across online ordering and in-store platforms (POS, Kiosk, and payment terminals). You'll play a central role in shaping how OrderYOYO handles money — from authorisation and settlement to disputes and merchant invoicing — while building and developing the people who make that possible. Role Mission Lead the people, architecture, and delivery behind OrderYOYO 's payments platform — enabling KYC onboarding, deductions, settlement/payout timing, dispute flows, and merchant invoicing — while growing a high-performing engineering team and raising the bar on reliability, security, and engineering quality in one of our most business-critical domains. Core Responsibilities People Leadership & Team Development Lead, mentor, and grow a team of payments engineers — providing hands-on technical guidance, regular feedback, and clear paths for career development. Own hiring and team-building for the payments engineering function, partnering with recruiting to define role profiles, run interviews, and bring in strong talent. Run day-to-day people management: 1:1s, goal-setting, performance reviews, and career progression conversations for direct reports. Build a team culture where payments knowledge is documented and shared, not tribal — through design reviews, standards, and mentoring. Represent the payments engineering team in leadership and cross-functional conversations, translating business needs into technical strategy and team priorities. Balance hands-on technical contribution with people-management responsibilities, staying close enough to the codebase to lead by example and unblock the team. Technical & Domain Ownership Set the technical direction and long-term architecture strategy for payment-domain services, including gateway integrations, payment intent/authorisation/capture/refund flows, payout orchestration, and reconciliation. Oversee marketplace capabilities: onboarding/KYC integration, merchant configuration, settlement instructions, deductions, and invoicing/merchant-statement alignment. Ensure robust “flow-of-funds” primitives across the team's systems — idempotency, ledgers/events, and audit trails that are fully supportable for finance and compliance. Own the strategy for PSP and partner integrations, with close attention to tri-party / sub-merchant implications where applicable. Oversee dispute/chargeback and fraud-handling touchpoints across internal workflows and PSP tooling, and drive collaboration with Ops on runbooks and escalation paths. Partner closely with Product, Legal/Compliance, Finance, and Support to convert requirements into safe, testable production behaviour. Raise engineering quality in a high-change domain: automated testing, safe rollouts/canaries, observability, and incident-response improvements, with accountability for outcomes across the team. Must-Have Requirements Proven experience leading, mentoring, or people-managing a team of software engineers — including hiring, performance management, and career development. Strong backend engineering background in distributed systems — microservices, async processing, resilient APIs, and eventual consistency. Production experience with payment flows (auth/capture/refund, webhooks, reconciliation) and “money correctness” patterns such as idempotency keys, double-entry thinking, and auditability. A solid security mindset: PCI compliance, PII protection, secrets management, least privilege, and secure coding practices. Comfort working in an Azure-first environment (APIs, queues/eventing, monitoring), with strong CI/CD and automated testing practices. Clear, confident communication with both engineers and non-technical stakeholders in high-stakes scenarios — incidents, financial breaks, and compliance requests. Strong judgement on when to move fast, when to standardise, and when to say “not yet” with evidence — balancing team capacity, technical debt, and business priorities. Strong-to-Have Experience Experience scaling or restructuring an engineering team through periods of growth or organisatio",
+      "posted_at": "2026-12-02T07:59:50+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1796198390",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:54:02.095041+00:00",
+      "first_seen_at": "2026-12-02T09:54:02.095041+00:00",
+      "last_checked_at": "2026-12-02T09:54:16.221787+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "lead",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.91,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_akitabox_senior-software-engineer": {
+      "fingerprint": "himalayas::hm_akitabox_senior-software-engineer",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_akitabox_senior-software-engineer",
+      "url": "https://himalayas.app/companies/akitabox/jobs/senior-software-engineer",
+      "source_job_url": "https://himalayas.app/companies/akitabox/jobs/senior-software-engineer",
+      "apply_url": "https://himalayas.app/companies/akitabox/jobs/senior-software-engineer",
+      "title": "Senior Software Engineer",
+      "company": "AkitaBox",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Developer, Software Engineer, Full Stack Engineer, Web Developer\n\nAbout Us: AkitaBox is a Madison based startup with about 40 employees.\n\nAbout Us: AkitaBox is a Madison based startup with about 40 employees. We were founded in August of 2015 by a nuclear engineer, a building technology guru and a lifelong salesman who had a vision to advance the built environment to improve the lives of others. Our software-as-a-service product helps building managers and operators automate their manual maintenance processes, saving them time, money, and likely a few choice words. With our ridiculously easy to use software interface, phenomenal customer success and efficient implementation; our product is selling faster than a newly launched frontier AI model. If you’re looking for a startup company that values transparency, empathy, personal AND professional growth, but still knows how to have some fun - we’re the company for you. We’re disrupting the world’s largest market - the world you and we live in. Our team is expanding, and we want you to help us continue our growth. What we will do for you: We practice the golden rule - we treat you as you want to be treated. We only hire people we trust (seriously it’s written in our core values), so from day one, you’ll be treated as an expert with valid opinions. You’ll work with us, not for us. We want to help you achieve your goals, while you help us achieve ours. We have a relaxed and flexible small business work environment with tons of opportunity for growth and upward mobility. We’ve also got you covered with full health benefits, vacation, and paid holidays. In short, we let you be… well... You! Awarded - Top Workplaces Compensation will be a Competitive Base Medical, Dental and Vision Insurance Unlimited Paid Time Off Flexible Schedule Who you are: You have a passion to work collaboratively and continuously learn. You want to deliver a balance of sound engineering and help develop, design and execute ideas into creative solutions. You want to contribute to a company, find fulfillment in the work you’re doing and see the results of your efforts in real time. You’ll fit in here if you’re hardworking, find enjoyment in developing ideas and want to be part of an awesome team that loves to celebrate a win! Why Join Us?: You will be instrumental in developing, designing, and owning new products and features from the ground up. This role offers the unique opportunity to shape our architecture, integrate next-generation AI capabilities into our platform, and directly drive our technical roadmap as we scale. What you’ll do: As one of our Senior Software Engineers, you’ll play a critical role in part of our team structure. You will help to make what matters most to our customers and users of AkitaBox when it is needed most. Architect and lead the development of scalable solutions, making high-level technical decisions Translate business needs into robust technical requirements and epic plans Implement scalable, secure, low-latency and highly available web applications and APIs Design, build, debug, and maintain efficient, reusable, reliable, and readable code Execute full software development lifecycle Leverage AI-assisted coding tools to accelerate the software development life cycle while applying rigorous verification to ensure code quality and prevent 'AI slop' Follow industry standards in securing applications and data Perform validation and verification testing Write automated integration and unit tests Perform code reviews and offer constructive feedback Document and maintain software functionality Balance completed tasks vs implementing a perfect/elegant solution Participate in and help evolve our agile processes and sprint planning to improve team velocity and quality Elevate the team with creative and critical thinking Mentor and guide the broader team to elevate collective technical capabilities Requirements Requirements Candidates who not only understand what it takes to be a software engineer but to also work together as a team to develop creative solutions. 5+ years of experience in SaaS development, with a track record of successfully designing, building, and maintaining products in production Expert-level proficiency in the full stack (TypeScript, React, Node.js, NestJS, Prisma) and object-oriented design; openness to similar modern frameworks is welcome Proven ability in AI-assisted development, specifically managing AI harnesses, optimizing prompts, and maintaining code quality while detecting and remediating 'AI slop' Strong grasp of modern engineering fundamentals, including automated testing (unit/integration), CI/CD pipelines, Git/GitHub, and cloud infrastructure (AWS/containers) Self-driven and communicative professional with excellent creative problem-solving skills, adept at thriving in a fast-paced, collaborative team Preferred Qualifications: Experience designing, developing, deploying, observing, and maintaining: Native applications, espec",
+      "posted_at": "2026-12-02T07:58:51+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1796198331",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:54:04.080948+00:00",
+      "first_seen_at": "2026-12-02T09:54:04.080948+00:00",
+      "last_checked_at": "2026-12-02T09:54:16.221787+00:00",
+      "remote_type": "hybrid",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Onsite/hybrid role in United States without relocation support",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 62,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: react (+12)",
+        "Skill: typescript (+10)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.92,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_netflix_ai-software-engineer-5": {
+      "fingerprint": "himalayas::hm_netflix_ai-software-engineer-5",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_netflix_ai-software-engineer-5",
+      "url": "https://himalayas.app/companies/netflix/jobs/ai-software-engineer-5",
+      "source_job_url": "https://himalayas.app/companies/netflix/jobs/ai-software-engineer-5",
+      "apply_url": "https://himalayas.app/companies/netflix/jobs/ai-software-engineer-5",
+      "title": "AI Software Engineer 5",
+      "company": "Netflix",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Data Science, Developer, Artificial Intelligence Engineer, Machine Learning Engineer, ML Platform Engineer, Software Engineer\n\nAt Netflix, our mission is to entertain the world.\n\nAt Netflix , our mission is to entertain the world. Together, we are writing the next episode - pushing the boundaries of storytelling, global fandom and making the unimaginable a reality. We are a dream team obsessed with the uncomfortable excitement of discovering what happens when you merge creativity, intuition and cutting-edge technology. Come be a part of what’s next. AI for Member Systems (AIMS) develops the machine learning that powers personalization, recommendations, search, discovery, messaging, and creative assets across Netflix . Our work helps hundreds of millions of members discover stories they’ll love. We work across a broad range of areas, including foundation models, deep learning, recommender systems, causal inference, reinforcement learning, and creative asset generation, and we build these systems end to end, from research to production at global scale. This is a pivotal moment to join the team. Generative AI is transforming personalization, and as our catalog grows in scale and diversity, the challenges are becoming more complex, impactful, and exciting. These challenges extend beyond entertainment, creating opportunities to shape member experiences in meaningful ways. On AIMS, ideas come from the people closest to the problem. You’ll collaborate with leading researchers and engineers, test your ideas with real members, and help bring cutting-edge innovation into production. We’re looking for people who are excited to advance the state of the art and build systems with real-world impact. Come build with us. About the role As a senior AI Software Engineer on AIMS, you own critical systems end to end and set the engineering standard for how the organization builds and ships ML. You work with research scientists, research engineers, and product managers to architect scalable, reliable software, and you take on the hardest systems problems: reliability at scale, cost efficiency, and developer velocity across a fast-moving ML stack. What you will do Own the design, architecture, and delivery of critical ML systems and platforms used across multiple teams. Drive technical direction for how AIMS trains, serves, and experiments with models, making architecture decisions that hold up as the catalog and model portfolio grow. Lead complex, cross-team initiatives such as platform migrations, reliability programs, or major performance and cost improvements. Raise the engineering bar: establish best practices, review designs, and mentor other engineers. Partner with research and product leaders to shape roadmaps and resolve the toughest systems tradeoffs. Spot systemic gaps in reliability, cost, or developer productivity and lead the work to close them. What we are looking for Degree in Computer Science or a related field. 7+ years of software engineering experience with a bachelor's degree, or 5+ years with a graduate degree, or equivalent. Deep software design skills in Python plus one of Java, Scala, C++, or C#, with a track record of architecting large-scale systems. Demonstrated ownership of production systems end to end, including reliability, scalability, and cost. Experience building web-scale distributed systems and large-scale data pipelines using frameworks such as Spark or Flink. Solid understanding of how ML systems behave in production and the ability to partner deeply with ML practitioners. Track record of leading cross-functional technical initiatives and influencing beyond your immediate team. Excellent communication skills. Nice to have Led a platform migration, a major reliability effort, or an ML infrastructure build used by multiple teams. Depth in scaling and optimizing training and serving for large models. Strength in developer productivity, observability, or cost efficiency for ML systems. Modern ML tooling and cloud platform experience, for example AWS. Significant open-source contributions or a record of external technical leadership. Additional information This posting covers a range of positions within AI for Member Systems. Based on your background, expertise, and interests, we will route you to the team or teams that are the best fit. Not all teams are hiring at the same time. Generally, our compensation structure consists solely of an annual salary; we do not have bonuses. You choose each year how much of your compensation you want in salary versus stock options. To determine your personal top of market compensation, we rely on market indicators and consider your specific job family, background, skills, and experience to determine your compensation in the market range. The range for this role is $500,000.00 - $860,000.00. This compensation range will vary based on location. Netflix provides comprehensive benefits including Health Plans, Mental Health support, a 401(k) Retirement ",
+      "posted_at": "2026-12-02T07:54:34+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1796198074",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:54:08.087942+00:00",
+      "first_seen_at": "2026-12-02T09:54:08.087942+00:00",
+      "last_checked_at": "2026-12-02T09:54:16.221787+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": 500000,
+      "salary_max": 860000,
+      "salary_currency": "USD",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 2.0,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "greenhouse::gh_6266114004": {
+      "fingerprint": "greenhouse::gh_6266114004",
+      "source": "greenhouse",
+      "source_name": "Greenhouse ATS",
+      "source_id": "gh_6266114004",
+      "url": "https://boards.greenhouse.io/figma/jobs/6266114004?gh_jid=6266114004",
+      "source_job_url": "https://boards.greenhouse.io/figma/jobs/6266114004?gh_jid=6266114004",
+      "apply_url": "",
+      "title": "Motion Designer - Figma Weave (Tel Aviv, Israel) ",
+      "company": "Figma",
+      "location": "Tel Aviv, Israel",
+      "work_location": "Tel Aviv, Israel",
+      "description": "Department: Figma Weave\n\n&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you&#39;re brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you&#39;re excited to shape the future of design and collaboration, join us!&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;section page-centered&quot;&gt;\n&lt;p&gt;We’re building the next chapter of AI-native craft and creativity - where craft and technology meet. Our unified platform bridges the gap between AI capabilities and human creativity, and lets professional creatives and designers harness the power of the world’s leading AI models without losing precision, expression, or soul. Together, we’re building tools that help people move faster without sacrificing quality, precision, or craft — a platform where AI supports creativity instead of flattening it.&lt;/p&gt;\n&lt;p&gt;We’re looking for a Motion Designer to produce manual and AI-generated videos that tell Weave’s brand and product stories. You’ll develop ideas with the studio and own each video from brief through generation, animation, editing, and final delivery. You’ll also build AI automations that speed up repeatable production work while preserving craft and quality.&amp;nbsp;The work includes brand stories, feature announcements, model launches, and everyday marketing. Some projects also involve shooting and editing tutorials or documentary-style pieces. Some projects need a new visual world. Others need the right cut, clear pacing, and a precise explanation of what a tool does.&lt;/p&gt;\n&lt;p&gt;This is a full time role that can be held from our Tel Aviv hub.&lt;/p&gt;\n&lt;h4&gt;&lt;strong&gt;What you’ll do at Figma Weave&lt;/strong&gt;&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop concepts, storyboards, and animatics with the studio&lt;/li&gt;\n&lt;li&gt;Produce marketing videos, both hand-crafted and AI-generated, from brief to delivery. Generate and refine shots, then animate, edit, composite, and finish the work&lt;/li&gt;\n&lt;li&gt;Combine generated material with hands-on craft where it helps the work&lt;/li&gt;\n&lt;li&gt;Collaborate with brand designers and adapt work across channels and formats&lt;/li&gt;\n&lt;li&gt;Build reusable workflows powered by AI that reduce manual work and turnaround time. Keep source files organized and build in reviews to protect quality&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4&gt;&lt;strong&gt;We’d love to hear from you if you have&lt;/strong&gt;&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;A track record of producing AI-generated videos, from initial brief through final delivery&lt;/li&gt;\n&lt;li&gt;Experience building AI automations for video production that make the work more efficient while maintaining a high creative standard&lt;/li&gt;\n&lt;li&gt;A strong motion portfolio that makes your personal contribution clear&lt;/li&gt;\n&lt;li&gt;Strong animation fundamentals and editorial judgment, including rhythm, pacing, and visual storytelling&lt;/li&gt;\n&lt;li&gt;The ability to develop ideas with others and own your production work&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h4&gt;&lt;strong&gt;While it’s not required, it’s an added plus if you also have:&lt;/strong&gt;&lt;/h4&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience using Figma or working with design and collaboration tools&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;At Figma, one of our values is Grow as you go. We believe in hiring smart, curious people who are excited to learn and develop their skills. If you’re excited about this role but your past experience doesn’t align perfectly with the points outlined in the job description, we encourage you to apply anyways. You may be just the right candidate for this or other roles.&lt;/p&gt;\n&lt;/div&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;At Figma we celebrate and support our differences. We know employing a team rich in diverse thoughts, experiences, and opinions allows our employees, our product and our community to flourish. Figma is an &lt;a href=&quot;https://www.eeoc.gov/sites/default/files/2022-10/EEOC_KnowYourRights_screen_reader_10_20.pdf&quot;&gt;equal opportunity workplace&lt;/a&gt; - we are dedicated to equal employment opportunities regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity/expression, veteran status&lt;strong&gt;, &lt;/strong&gt;or any other characteristic protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements.&lt;/p&gt;\n&lt;p&gt;We will work to ensure individuals with disabilities are provided reasonable accommodation to apply for a role, participate in the interview process, perform es",
+      "posted_at": "2026-12-01T10:32:35+00:00",
+      "updated_at": "2026-12-01T10:32:35+00:00",
+      "source_timestamp_raw": "2026-12-01T05:32:35-05:00",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:54:55.709716+00:00",
+      "first_seen_at": "2026-12-02T09:54:55.709716+00:00",
+      "last_checked_at": "2026-12-02T09:55:29.628586+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "eligibility": "worldwide",
+      "ethiopia_eligible": true,
+      "eligibility_reason": "Fully remote worldwide — open to applicants from Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 85,
+      "match_reasons": [
+        "Title matches design role: 'motion designer'",
+        "Skill: figma (+15)",
+        "Eligible from Ethiopia: Remote worldwide (+10)"
+      ],
+      "match_category": "design",
+      "age_hours": 23.38,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "devto_hiring::hire-a-freelance-frontend-developer-what-to-check-before-you-sig": {
+      "fingerprint": "devto_hiring::hire-a-freelance-frontend-developer-what-to-check-before-you-sig",
+      "source": "devto_hiring",
+      "source_name": "RSS Job Feeds",
+      "source_id": "hire-a-freelance-frontend-developer-what-to-check-before-you-sig",
+      "url": "https://dev.to/nayankyada/hire-a-freelance-frontend-developer-what-to-check-before-you-sign-jkj",
+      "source_job_url": "https://dev.to/nayankyada/hire-a-freelance-frontend-developer-what-to-check-before-you-sign-jkj",
+      "apply_url": "",
+      "title": "Hire a freelance frontend developer: what to check before you sign",
+      "company": "",
+      "location": "Remote",
+      "work_location": "Remote",
+      "description": "<p>If you want to hire a freelance frontend developer, the hard part is not finding candidates. It is telling the person who can ship a fast, accessible Next.js site from the person who can only assemble a convincing portfolio. This guide is what I would check if I were on your side of the table.</p>\n\n<p>It is about the frontend role specifically: the layer your users and Google actually touch. If you need broader coverage, see <a href=\"https://nayankyada.com/blog/hire-a-web-developer-in-2026-freelance-agency-or-in-house\" rel=\"noopener noreferrer\">hiring a web developer: freelance, agency or in-house</a>. For stack-specific screening, see <a href=\"https://nayankyada.com/blog/hire-react-developers-without-costly-mistakes-a-practical-buyers-guide\" rel=\"noopener noreferrer\">hiring React developers</a> and <a href=\"https://nayankyada.com/blog/hire-a-nextjs-developer-who-can-actually-ship-production\" rel=\"noopener noreferrer\">hiring a Next.js developer who can ship production</a>.</p>\n\n<h2>\n  \n  \n  What does a frontend developer actually own?\n</h2>\n\n<p><strong>Short answer:</strong> everything that runs in the browser or renders the page: layout, components, interactions, performance, accessibility, and how the site talks to your CMS or API.</p>\n\n<p>In a modern Next.js build that includes:</p>\n\n<ul>\n<li>Page structure and routing in the App Router</li>\n<li>Server and client component boundaries</li>\n<li>Data fetching from your CMS (for example Sanity) and caching behaviour</li>\n<li>Image, font, and script loading</li>\n<li>Core Web Vitals: LCP, INP, CLS</li>\n<li>Keyboard and screen-reader behaviour</li>\n<li>Metadata, structured data, and sitemaps that affect search</li>\n</ul>\n\n<p>A developer who only talks about visual polish is covering maybe a third of the job.</p>\n\n<h2>\n  \n  \n  How deep should the portfolio go?\n</h2>\n\n<p><strong>Short answer:</strong> deep enough that you can verify it yourself on a live URL.</p>\n\n<p>Screenshots prove nothing. Ask for three things:</p>\n\n<ol>\n<li>\n<strong>Live production sites</strong>, not demos or Dribbble shots.</li>\n<li>\n<strong>Their specific role.</strong> Did they build the whole frontend, or tweak a theme?</li>\n<li>\n<strong>One thing that went wrong</strong> and how they fixed it.</li>\n</ol>\n\n<p>Then do your own checks in five minutes: run the URL through PageSpeed Insights, tab through the page with your keyboard, and view it on a mid-range phone over a throttled connection. If the portfolio sites fail all three, the developer's claims about quality deserve a second look.</p>\n\n<p>Be careful with agency work, where several people contributed. Ask exactly which parts were theirs.</p>\n\n<h2>\n  \n  \n  What counts as production experience?\n</h2>\n\n<p><strong>Short answer:</strong> having kept a site running after launch, with real content editors, real traffic, and real deploys.</p>\n\n<p>Tutorial-level developers can build a page. Production developers have lived with the consequences: a cache that served stale content, a deploy that broke a form, an image pipeline that wrecked LCP. Ask questions that only come from that experience:</p>\n\n<ul>\n<li>How do editors preview unpublished content before it goes live?</li>\n<li>What happens to your pages if the CMS is slow or down?</li>\n<li>How do you set up redirects when a slug changes?</li>\n<li>What did you monitor after the last launch?</li>\n</ul>\n\n<p>Vague answers are a warning. Specific answers, even imperfect ones, are a good sign. If your site is on Sanity, it helps if they already know the failure modes covered in <a href=\"https://nayankyada.com/blog/nextjs-site-breaking-when-sanity-is-down-or-slow-the-fix\" rel=\"noopener noreferrer\">what happens when Sanity is down or slow</a>.</p>\n\n<h2>\n  \n  \n  How do you vet Core Web Vitals skills?\n</h2>\n\n<p><strong>Short answer:</strong> ask them to explain how they would diagnose a slow LCP, and listen for a process rather than a list of plugins.</p>\n\n<p>A good answer sounds like: find the LCP element, check whether it is an image and whether it is prioritised, check server response time, look at render-blocking scripts, then verify with field data rather than a single lab run. A weak answer is \"I would install an optimisation plugin\" or \"I would add lazy loading everywhere\" (lazy-loading the hero image makes LCP worse).</p>\n\n<p>The three metrics map to concrete skills:</p>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>Metric</th>\n<th>What it measures</th>\n<th>Skill to look for</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>LCP</td>\n<td>How fast the main content appears</td>\n<td>Image priority, server response, font loading</td>\n</tr>\n<tr>\n<td>INP</td>\n<td>How quickly the page reacts to input</td>\n<td>Splitting long tasks, limiting client JavaScript</td>\n</tr>\n<tr>\n<td>CLS</td>\n<td>How much the layout jumps</td>\n<td>Reserved image dimensions, stable embeds</td>\n</tr>\n</tbody>\n</table></div>\n\n<p>A useful screening question: \"Which of your sites do you monitor, and where can I see the n",
+      "posted_at": "2026-12-01T22:56:11+00:00",
+      "updated_at": "2026-12-01T22:56:11+00:00",
+      "source_timestamp_raw": "Tue, 01 Dec 2026 22:56:11 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:56:13.150916+00:00",
+      "first_seen_at": "2026-12-02T09:56:13.150916+00:00",
+      "last_checked_at": "2026-12-02T09:56:14.216016+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "unknown",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Eligibility unverified for applicants residing in Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 90,
+      "match_reasons": [
+        "Title matches frontend role: 'frontend'",
+        "Skill: accessibility (+8)",
+        "Skill: react (+12)",
+        "Skill: javascript (+8)",
+        "Skill: next.js (+10)",
+        "Skill: nextjs (+10)",
+        "Eligibility unverified for Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 11.0,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "devto_hiring::how-to-hire-dedicated-javascript-developers-4jp5": {
+      "fingerprint": "devto_hiring::how-to-hire-dedicated-javascript-developers-4jp5",
+      "source": "devto_hiring",
+      "source_name": "RSS Job Feeds",
+      "source_id": "how-to-hire-dedicated-javascript-developers-4jp5",
+      "url": "https://dev.to/roman_oliinychenko/how-to-hire-dedicated-javascript-developers-4jp5",
+      "source_job_url": "https://dev.to/roman_oliinychenko/how-to-hire-dedicated-javascript-developers-4jp5",
+      "apply_url": "",
+      "title": "How to Hire Dedicated JavaScript Developers",
+      "company": "",
+      "location": "Remote",
+      "work_location": "Remote",
+      "description": "<p><em>Originally published on <a href=\"https://newwavedevs.com/blog/how-to-hire-dedicated-javascript-developers/\" rel=\"noopener noreferrer\">New Wave Devs</a>.</em></p>\n\n<p>JavaScript shows up in nearly every product stack. In the <a href=\"https://survey.stackoverflow.co/2025/technology\" rel=\"noopener noreferrer\">2025 Stack Overflow Developer Survey</a>, 66% of respondents said they had done extensive work in it over the past year, more than any other language. That reach makes the title vague: a \"JavaScript developer\" might work on React, Node.js, tooling or all three. This guide covers how to hire dedicated JavaScript developers who match the work you actually have: when the model fits, which skills to check, what to ask in interviews, what it costs and how to onboard. If you already know the profile you need, you can <a href=\"https://newwavedevs.com/hire-javascript-developers/\" rel=\"noopener noreferrer\">hire dedicated JavaScript developers</a> through New Wave Devs with no search fee.</p>\n\n<h2>\n  \n  \n  When a dedicated JavaScript developer is the right fit\n</h2>\n\n<p>A dedicated developer works full-time on one client's product for months rather than weeks. That suits some situations better than others.</p>\n\n<ul>\n<li>A freelancer is often the quickest route for a defined, short piece of work: a landing page, a migration script or a one-off integration.</li>\n<li>An agency fits when you want a whole project scoped, built and handed over.</li>\n<li>An in-house hire makes sense when the role is permanent and you can wait out a full recruiting cycle.</li>\n<li>A dedicated engineer through staff augmentation fits ongoing product work, where you want someone who learns the codebase and stays with it, without a long search.</li>\n</ul>\n\n<p>With a dedicated engineer from New Wave Devs, your team sets priorities and technical requirements; the engineer stays contracted and paid through us for the length of the engagement. For a longer look at the models, see our post on <a href=\"https://newwavedevs.com/blog/staff-augmentation-vs-outsourcing-vs-dedicated-team/\" rel=\"noopener noreferrer\">staff augmentation vs outsourcing vs a dedicated team</a>. If your backend runs on Rails, our guide on <a href=\"https://newwavedevs.com/blog/how-to-hire-dedicated-ruby-on-rails-developers/\" rel=\"noopener noreferrer\">how to hire dedicated Ruby on Rails developers</a> covers that side of the stack.</p>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>Criteria</th>\n<th>New Wave Devs</th>\n<th>Freelance marketplace</th>\n<th>In-house hire</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Commitment</td>\n<td>Full-time on your product, month-to-month with 30 days' notice</td>\n<td>Set per contract, often per project or per hour</td>\n<td>Permanent role</td>\n</tr>\n<tr>\n<td>First candidates</td>\n<td>Developer profiles in days, not months</td>\n<td>Depends on the platform and your filters</td>\n<td>Depends on your recruiting pipeline</td>\n</tr>\n<tr>\n<td>Interview</td>\n<td>You interview the engineer before anything is signed</td>\n<td>You review and interview candidates yourself</td>\n<td>Your hiring team runs the process</td>\n</tr>\n<tr>\n<td>Fees to find someone</td>\n<td>No search fee</td>\n<td>Platform fees vary by marketplace</td>\n<td>Recruiter fees if you use an external recruiter</td>\n</tr>\n<tr>\n<td>Early mismatch</td>\n<td>Free replacement within the first 7 days</td>\n<td>Depends on the platform's terms</td>\n<td>Restart the search</td>\n</tr>\n</tbody>\n</table></div>\n\n<h2>\n  \n  \n  Define the JavaScript role before you search\n</h2>\n\n<p>Write down three things before the first call.</p>\n\n<ul>\n<li>Where the code runs. Browser only, Node.js on the server, or both. Full-stack JavaScript is common, but real depth on both sides is less common.</li>\n<li>The framework you already use. React, Vue, Angular, Svelte, Express or NestJS. Prior experience with yours shortens the first months.</li>\n<li>Seniority. Middle+ engineers ship well-defined features, senior engineers own complex parts of the system, and a team lead shapes architecture and reviews other people's code.</li>\n</ul>\n\n<p>If most of the work is in React, our guide on <a href=\"https://newwavedevs.com/blog/how-to-hire-dedicated-react-developers/\" rel=\"noopener noreferrer\">how to hire dedicated React developers</a> goes deeper on that side of the stack.</p>\n\n<h2>\n  \n  \n  JavaScript skills worth checking\n</h2>\n\n<p>Frameworks change. These skills carry over, so they deserve most of your interview time.</p>\n\n<ul>\n<li>Core language: closures, scope, prototypes, how this is bound, and modern syntax such as modules, destructuring and optional chaining.</li>\n<li>Asynchronous code: promises, async and await, error handling across async boundaries, and how the event loop orders work.</li>\n<li>TypeScript: in the same Stack Overflow survey, 43.6% of respondents reported extensive TypeScript work, so many JavaScript roles are really TypeScript roles.</li>\n<li>Node.js on the server: streams, keeping CPU-heavy work of",
+      "posted_at": "2026-12-01T12:22:47+00:00",
+      "updated_at": "2026-12-01T12:22:47+00:00",
+      "source_timestamp_raw": "Tue, 01 Dec 2026 12:22:47 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-02T09:56:13.151551+00:00",
+      "first_seen_at": "2026-12-02T09:56:13.151551+00:00",
+      "last_checked_at": "2026-12-02T09:56:14.216016+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "unknown",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Eligibility unverified for applicants residing in Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 90,
+      "match_reasons": [
+        "Title matches frontend role: 'javascript developer'",
+        "Skill: react (+12)",
+        "Skill: typescript (+10)",
+        "Skill: javascript (+8)",
+        "Skill: vue (+6)",
+        "Skill: svelte (+6)",
+        "Eligibility unverified for Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 21.56,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
     }
   },
   "source_runs": [
+    {
+      "source": "hays_uae",
+      "success": false,
+      "jobs_found": 0,
+      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
+      "checked_at": "2026-12-02T09:56:42.799321+00:00"
+    },
+    {
+      "source": "prism_digital",
+      "success": true,
+      "jobs_found": 12,
+      "error": "",
+      "checked_at": "2026-12-02T09:56:42.713991+00:00"
+    },
+    {
+      "source": "sawatech",
+      "success": true,
+      "jobs_found": 7,
+      "error": "",
+      "checked_at": "2026-12-02T09:56:15.484366+00:00"
+    },
+    {
+      "source": "email_alerts",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-02T09:56:14.371705+00:00"
+    },
+    {
+      "source": "rss_feeds",
+      "success": true,
+      "jobs_found": 98,
+      "error": "",
+      "checked_at": "2026-12-02T09:56:14.215992+00:00"
+    },
+    {
+      "source": "workday",
+      "success": true,
+      "jobs_found": 20,
+      "error": "",
+      "checked_at": "2026-12-02T09:56:12.856460+00:00"
+    },
+    {
+      "source": "personio",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-02T09:56:11.853215+00:00"
+    },
+    {
+      "source": "recruitee",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-02T09:56:08.674628+00:00"
+    },
+    {
+      "source": "ycombinator",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-02T09:56:05.806924+00:00"
+    },
+    {
+      "source": "dynamitejobs",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-02T09:56:05.702162+00:00"
+    },
+    {
+      "source": "wellfound",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-02T09:56:04.198227+00:00"
+    },
+    {
+      "source": "workable",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-02T09:56:03.964563+00:00"
+    },
+    {
+      "source": "smartrecruiters",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-02T09:56:03.893476+00:00"
+    },
+    {
+      "source": "ashby",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-02T09:56:03.799061+00:00"
+    },
+    {
+      "source": "lever",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-02T09:56:03.736207+00:00"
+    },
+    {
+      "source": "greenhouse",
+      "success": true,
+      "jobs_found": 611,
+      "error": "",
+      "checked_at": "2026-12-02T09:55:29.628561+00:00"
+    },
+    {
+      "source": "linkedin",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-02T09:54:55.409842+00:00"
+    },
+    {
+      "source": "jooble",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-02T09:54:55.409738+00:00"
+    },
+    {
+      "source": "mmcy_tech",
+      "success": true,
+      "jobs_found": 19,
+      "error": "",
+      "checked_at": "2026-12-02T09:54:55.401483+00:00"
+    },
+    {
+      "source": "himalayas",
+      "success": true,
+      "jobs_found": 180,
+      "error": "",
+      "checked_at": "2026-12-02T09:54:16.221765+00:00"
+    },
+    {
+      "source": "workingnomads",
+      "success": true,
+      "jobs_found": 1,
+      "error": "",
+      "checked_at": "2026-12-02T09:53:59.839529+00:00"
+    },
+    {
+      "source": "jobicy",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-02T09:53:55.627074+00:00"
+    },
+    {
+      "source": "weworkremotely",
+      "success": true,
+      "jobs_found": 398,
+      "error": "",
+      "checked_at": "2026-12-02T09:53:55.174611+00:00"
+    },
+    {
+      "source": "remotive",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-02T09:53:49.851048+00:00"
+    },
+    {
+      "source": "remoteok",
+      "success": true,
+      "jobs_found": 100,
+      "error": "",
+      "checked_at": "2026-12-02T09:53:49.763559+00:00"
+    },
     {
       "source": "hays_uae",
       "success": false,
@@ -21806,181 +22747,6 @@
       "jobs_found": 0,
       "error": "",
       "checked_at": "2026-11-22T04:25:14.308765+00:00"
-    },
-    {
-      "source": "ashby",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-22T04:25:14.163748+00:00"
-    },
-    {
-      "source": "lever",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-22T04:25:14.118135+00:00"
-    },
-    {
-      "source": "greenhouse",
-      "success": true,
-      "jobs_found": 620,
-      "error": "",
-      "checked_at": "2026-11-22T04:24:38.281854+00:00"
-    },
-    {
-      "source": "himalayas",
-      "success": true,
-      "jobs_found": 180,
-      "error": "",
-      "checked_at": "2026-11-22T04:24:03.403020+00:00"
-    },
-    {
-      "source": "workingnomads",
-      "success": true,
-      "jobs_found": 1,
-      "error": "",
-      "checked_at": "2026-11-22T04:23:46.864875+00:00"
-    },
-    {
-      "source": "jobicy",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-22T04:23:42.076955+00:00"
-    },
-    {
-      "source": "weworkremotely",
-      "success": true,
-      "jobs_found": 189,
-      "error": "",
-      "checked_at": "2026-11-22T04:23:41.642120+00:00"
-    },
-    {
-      "source": "remotive",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-22T04:23:39.554411+00:00"
-    },
-    {
-      "source": "remoteok",
-      "success": true,
-      "jobs_found": 100,
-      "error": "",
-      "checked_at": "2026-11-22T04:23:39.453328+00:00"
-    },
-    {
-      "source": "hays_uae",
-      "success": false,
-      "jobs_found": 0,
-      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
-      "checked_at": "2026-11-21T22:41:29.402479+00:00"
-    },
-    {
-      "source": "prism_digital",
-      "success": true,
-      "jobs_found": 12,
-      "error": "",
-      "checked_at": "2026-11-21T22:41:29.258872+00:00"
-    },
-    {
-      "source": "sawatech",
-      "success": true,
-      "jobs_found": 7,
-      "error": "",
-      "checked_at": "2026-11-21T22:41:02.016347+00:00"
-    },
-    {
-      "source": "email_alerts",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T22:40:58.746819+00:00"
-    },
-    {
-      "source": "rss_feeds",
-      "success": true,
-      "jobs_found": 52,
-      "error": "",
-      "checked_at": "2026-11-21T22:40:58.595241+00:00"
-    },
-    {
-      "source": "workday",
-      "success": true,
-      "jobs_found": 24,
-      "error": "",
-      "checked_at": "2026-11-21T22:40:56.671137+00:00"
-    },
-    {
-      "source": "personio",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T22:40:54.211822+00:00"
-    },
-    {
-      "source": "recruitee",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T22:40:50.112195+00:00"
-    },
-    {
-      "source": "ycombinator",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T22:40:47.248864+00:00"
-    },
-    {
-      "source": "dynamitejobs",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T22:40:47.095228+00:00"
-    },
-    {
-      "source": "wellfound",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T22:40:46.349261+00:00"
-    },
-    {
-      "source": "workable",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T22:40:45.931099+00:00"
-    },
-    {
-      "source": "smartrecruiters",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T22:40:45.799670+00:00"
-    },
-    {
-      "source": "ashby",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T22:40:45.622761+00:00"
-    },
-    {
-      "source": "lever",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-21T22:40:45.530603+00:00"
-    },
-    {
-      "source": "greenhouse",
-      "success": true,
-      "jobs_found": 620,
-      "error": "",
-      "checked_at": "2026-11-21T22:40:19.002327+00:00"
     }
   ],
   "recent_exclusions": [
@@ -21991,8 +22757,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T13:33:09.579Z",
       "posted_at": "2025-07-13T13:33:09.579000+00:00",
-      "detected_at": "2026-12-01T08:21:52.794762+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12138.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:42.713839+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12164.4h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -22001,8 +22767,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:24:34.456Z",
       "posted_at": "2025-07-13T14:24:34.456000+00:00",
-      "detected_at": "2026-12-01T08:21:50.897627+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12138.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:40.718083+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12163.5h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -22011,8 +22777,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:28:30.976Z",
       "posted_at": "2025-07-13T14:28:30.976000+00:00",
-      "detected_at": "2026-12-01T08:21:48.842322+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12137.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:38.622403+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12163.5h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -22021,8 +22787,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:43:38.360Z",
       "posted_at": "2025-07-14T12:43:38.360000+00:00",
-      "detected_at": "2026-12-01T08:21:47.094890+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12115.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:36.564061+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12141.2h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -22031,8 +22797,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:52:59.737Z",
       "posted_at": "2025-07-14T12:52:59.737000+00:00",
-      "detected_at": "2026-12-01T08:21:44.890128+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12115.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:34.596217+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12141.1h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -22041,8 +22807,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:16:19.904Z",
       "posted_at": "2025-07-14T13:16:19.904000+00:00",
-      "detected_at": "2026-12-01T08:21:42.842845+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12115.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:32.640914+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12140.7h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -22051,8 +22817,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:19:08.728Z",
       "posted_at": "2025-07-14T13:19:08.728000+00:00",
-      "detected_at": "2026-12-01T08:21:40.758926+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12115.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:30.566473+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12140.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -22061,8 +22827,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:38:12.008Z",
       "posted_at": "2025-07-14T13:38:12.008000+00:00",
-      "detected_at": "2026-12-01T08:21:38.877920+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12114.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:28.698845+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12140.3h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -22071,8 +22837,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:46:19.605Z",
       "posted_at": "2025-07-14T13:46:19.605000+00:00",
-      "detected_at": "2026-12-01T08:21:37.079795+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12114.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:26.500620+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12140.2h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -22081,8 +22847,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:53:23.456Z",
       "posted_at": "2025-07-14T13:53:23.456000+00:00",
-      "detected_at": "2026-12-01T08:21:34.876241+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12114.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:24.667098+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12140.1h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -22091,8 +22857,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:56:35.352Z",
       "posted_at": "2025-07-14T13:56:35.352000+00:00",
-      "detected_at": "2026-12-01T08:21:33.383392+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12114.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:22.788737+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12140.0h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -22101,8 +22867,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-09-16T05:43:39.124Z",
       "posted_at": "2025-09-16T05:43:39.124000+00:00",
-      "detected_at": "2026-12-01T08:21:30.962974+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 10586.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:21.000047+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 10612.2h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -22111,8 +22877,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 07:56:08 +0000",
       "posted_at": "2024-07-18T07:56:08+00:00",
-      "detected_at": "2026-12-01T08:21:26.430273+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20784.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:15.484246+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20810.0h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -22121,8 +22887,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:01:01 +0000",
       "posted_at": "2024-07-18T08:01:01+00:00",
-      "detected_at": "2026-12-01T08:21:26.430075+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20784.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:15.484049+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20809.9h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -22131,8 +22897,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:02:25 +0000",
       "posted_at": "2024-07-18T08:02:25+00:00",
-      "detected_at": "2026-12-01T08:21:26.429887+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20784.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:15.483849+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20809.9h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -22141,8 +22907,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:03:54 +0000",
       "posted_at": "2024-07-18T08:03:54+00:00",
-      "detected_at": "2026-12-01T08:21:26.429688+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20784.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:15.483627+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20809.9h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -22151,8 +22917,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:05:16 +0000",
       "posted_at": "2024-07-18T08:05:16+00:00",
-      "detected_at": "2026-12-01T08:21:26.429481+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20784.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:15.483423+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20809.8h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -22161,8 +22927,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:07:16 +0000",
       "posted_at": "2024-07-18T08:07:16+00:00",
-      "detected_at": "2026-12-01T08:21:26.429278+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20784.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:15.483213+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20809.8h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -22171,8 +22937,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Sat, 12 Apr 2025 20:10:05 +0000",
       "posted_at": "2025-04-12T20:10:05+00:00",
-      "detected_at": "2026-12-01T08:21:26.429029+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 14340.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:15.482969+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 14365.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22181,8 +22947,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 28 Oct 2026 21:42:43 +0000",
       "posted_at": "2026-10-28T21:42:43+00:00",
-      "detected_at": "2026-12-01T08:21:24.852654+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 802.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.880621+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 828.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22191,8 +22957,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 06:00:50 +0000",
       "posted_at": "2026-11-20T06:00:50+00:00",
-      "detected_at": "2026-12-01T08:21:24.852540+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 266.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.880508+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 291.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22201,8 +22967,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 18:32:19 +0000",
       "posted_at": "2026-11-20T18:32:19+00:00",
-      "detected_at": "2026-12-01T08:21:24.852423+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 253.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.880393+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 279.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22211,8 +22977,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 18:32:29 +0000",
       "posted_at": "2026-11-20T18:32:29+00:00",
-      "detected_at": "2026-12-01T08:21:24.852306+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 253.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.880271+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 279.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22221,8 +22987,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 21 Nov 2026 06:03:00 +0000",
       "posted_at": "2026-11-21T06:03:00+00:00",
-      "detected_at": "2026-12-01T08:21:24.852175+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 242.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.880136+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 267.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22231,8 +22997,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 06:02:29 +0000",
       "posted_at": "2026-11-22T06:02:29+00:00",
-      "detected_at": "2026-12-01T08:21:24.852063+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 218.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.880012+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 243.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22241,8 +23007,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 06:02:33 +0000",
       "posted_at": "2026-11-22T06:02:33+00:00",
-      "detected_at": "2026-12-01T08:21:24.851948+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 218.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.879895+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 243.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22251,8 +23017,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:31:25 +0000",
       "posted_at": "2026-11-22T18:31:25+00:00",
-      "detected_at": "2026-12-01T08:21:24.851834+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 205.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.879776+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 231.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22261,8 +23027,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:31:25 +0000",
       "posted_at": "2026-11-22T18:31:25+00:00",
-      "detected_at": "2026-12-01T08:21:24.851718+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 205.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.879651+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 231.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22271,8 +23037,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:31:57 +0000",
       "posted_at": "2026-11-22T18:31:57+00:00",
-      "detected_at": "2026-12-01T08:21:24.851600+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 205.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.879542+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 231.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22281,8 +23047,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:32:04 +0000",
       "posted_at": "2026-11-22T18:32:04+00:00",
-      "detected_at": "2026-12-01T08:21:24.851485+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 205.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.879435+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 231.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22291,8 +23057,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 06:00:57 +0000",
       "posted_at": "2026-11-23T06:00:57+00:00",
-      "detected_at": "2026-12-01T08:21:24.851369+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 194.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.879327+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 219.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22301,8 +23067,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 18:30:56 +0000",
       "posted_at": "2026-11-23T18:30:56+00:00",
-      "detected_at": "2026-12-01T08:21:24.851252+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 181.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.879218+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 207.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22311,8 +23077,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 18:32:28 +0000",
       "posted_at": "2026-11-23T18:32:28+00:00",
-      "detected_at": "2026-12-01T08:21:24.851121+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 181.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.879105+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 207.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22321,8 +23087,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-12-01T08:21:24.851004+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 146.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.878988+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 171.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22331,8 +23097,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-12-01T08:21:24.850890+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 146.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.878877+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 171.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22341,8 +23107,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:45 +0000",
       "posted_at": "2026-11-25T06:02:45+00:00",
-      "detected_at": "2026-12-01T08:21:24.850772+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 146.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.878763+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 171.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22351,8 +23117,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 18:31:45 +0000",
       "posted_at": "2026-11-25T18:31:45+00:00",
-      "detected_at": "2026-12-01T08:21:24.850653+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 133.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.878633+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 159.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22361,8 +23127,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 18:32:43 +0000",
       "posted_at": "2026-11-25T18:32:43+00:00",
-      "detected_at": "2026-12-01T08:21:24.850540+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 133.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.878514+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 159.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22371,8 +23137,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-12-01T08:21:24.850423+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 109.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.878403+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 135.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22381,8 +23147,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-12-01T08:21:24.850305+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 109.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.878292+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 135.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22391,8 +23157,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:33:07 +0000",
       "posted_at": "2026-11-26T18:33:07+00:00",
-      "detected_at": "2026-12-01T08:21:24.850171+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 109.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.878182+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 135.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22401,8 +23167,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:31:59 +0000",
       "posted_at": "2026-11-27T18:31:59+00:00",
-      "detected_at": "2026-12-01T08:21:24.850055+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 85.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.878070+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 111.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22411,8 +23177,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:32:08 +0000",
       "posted_at": "2026-11-27T18:32:08+00:00",
-      "detected_at": "2026-12-01T08:21:24.849941+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 85.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.877962+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 111.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22421,8 +23187,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:46 +0000",
       "posted_at": "2026-11-28T06:00:46+00:00",
-      "detected_at": "2026-12-01T08:21:24.849827+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 74.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.877851+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 99.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22431,8 +23197,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
       "posted_at": "2026-11-28T06:00:59+00:00",
-      "detected_at": "2026-12-01T08:21:24.849712+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 74.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.877740+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 99.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22441,8 +23207,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
       "posted_at": "2026-11-28T06:00:59+00:00",
-      "detected_at": "2026-12-01T08:21:24.849597+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 74.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.877613+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 99.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22451,8 +23217,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:02:40 +0000",
       "posted_at": "2026-11-28T06:02:40+00:00",
-      "detected_at": "2026-12-01T08:21:24.849480+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 74.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.877498+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 99.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22461,8 +23227,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:02:40 +0000",
       "posted_at": "2026-11-28T06:02:40+00:00",
-      "detected_at": "2026-12-01T08:21:24.849363+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 74.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.877386+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 99.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22471,8 +23237,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 18:31:13 +0000",
       "posted_at": "2026-11-28T18:31:13+00:00",
-      "detected_at": "2026-12-01T08:21:24.849245+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 61.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.877273+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 87.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -22481,8 +23247,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 06:01:44 +0000",
       "posted_at": "2026-11-29T06:01:44+00:00",
-      "detected_at": "2026-12-01T08:21:24.849103+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 50.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-02T09:56:13.877161+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 75.9h ago (exceeds 24h limit)"
     }
   ],
   "uae_sources": [
@@ -22507,7 +23273,7 @@
       "search_url": "https://ae.indeed.com/jobs?q={query}&l={location}&fromage=1",
       "mode": "email_or_manual",
       "reason": "Cloudflare 403 protection on web search; supported via Gmail Indeed job alert parser or manual search.",
-      "last_checked_at": "2026-12-01T08:21:25.153263+00:00",
+      "last_checked_at": "2026-12-02T09:56:14.371705+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -22559,7 +23325,7 @@
       "search_url": "https://www.linkedin.com/jobs/search/?keywords={query}&location={location}%2C%20United%20Arab%20Emirates&f_TPR=r86400",
       "mode": "email_or_manual",
       "reason": "robots.txt prohibits automated scraping; supported via Gmail LinkedIn alerts or 24h manual search.",
-      "last_checked_at": "2026-12-01T08:21:25.153263+00:00",
+      "last_checked_at": "2026-12-02T09:56:14.371705+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -22689,7 +23455,7 @@
       "search_url": "https://www.hays.ae/job-search?q={query}&location={location}",
       "mode": "automated",
       "reason": "Public job search + JSON-LD parser (strictly excludes date-only listings under 24h rule).",
-      "last_checked_at": "2026-12-01T08:21:52.854332+00:00",
+      "last_checked_at": "2026-12-02T09:56:42.799321+00:00",
       "last_success": false,
       "last_jobs_found": 0,
       "last_error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search"
@@ -22715,7 +23481,7 @@
       "search_url": "https://www.sawatech.com/careers/",
       "mode": "automated",
       "reason": "Permitted public RSS feed (/jobs/feed/) + JSON-LD JobPosting with verified UAE offset timestamp.",
-      "last_checked_at": "2026-12-01T08:21:26.430397+00:00",
+      "last_checked_at": "2026-12-02T09:56:15.484366+00:00",
       "last_success": true,
       "last_jobs_found": 7,
       "last_error": ""
@@ -22728,7 +23494,7 @@
       "search_url": "https://www.prism-me.com/careers",
       "mode": "automated",
       "reason": "Permitted Next.js __NEXT_DATA__ careers feed with verified UTC createdAt timestamps.",
-      "last_checked_at": "2026-12-01T08:21:52.794904+00:00",
+      "last_checked_at": "2026-12-02T09:56:42.713991+00:00",
       "last_success": true,
       "last_jobs_found": 12,
       "last_error": ""
