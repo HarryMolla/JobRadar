@@ -464,3 +464,56 @@ export function filterUaeJobs(
   return jobs;
 }
 
+export function deduplicateJobs(allJobs = []) {
+  if (!Array.isArray(allJobs)) return [];
+  const seen = new Set();
+  const unique = [];
+  for (const job of allJobs) {
+    if (!job || typeof job !== 'object' || !job.title) continue;
+    const key =
+      job.fingerprint ||
+      (job.source && job.source_id ? `${job.source}::${job.source_id}` : '') ||
+      `${String(job.title).toLowerCase()}::${String(job.company || '').toLowerCase()}::${job.url || ''}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    unique.push(job);
+  }
+  return unique;
+}
+
+export function getAvailableJobsCount(allJobs, filterState = {}) {
+  const uniqueJobs = deduplicateJobs(allJobs);
+  const resolvedState = {
+    tab: 'new',
+    eligibility: 'eligible',
+    maxAgeHours: 24,
+    ...filterState,
+  };
+  if (resolvedState.tab === 'uae_sources') {
+    return filterUaeJobs(uniqueJobs, resolvedState).length;
+  }
+  return applyCommonJobFilters(uniqueJobs, resolvedState).length;
+}
+
+export function getTabCounts(allJobs, filterState = {}) {
+  const uniqueJobs = deduplicateJobs(allJobs);
+  const baseState = {
+    eligibility: 'eligible',
+    maxAgeHours: 24,
+    ...filterState,
+  };
+  return {
+    all: applyCommonJobFilters(uniqueJobs, { ...baseState, tab: 'all' }).length,
+    new: applyCommonJobFilters(uniqueJobs, { ...baseState, tab: 'new' }).length,
+    saved: applyCommonJobFilters(uniqueJobs, { ...baseState, tab: 'saved' }).length,
+    applied: applyCommonJobFilters(uniqueJobs, { ...baseState, tab: 'applied' }).length,
+    uae: filterUaeJobs(uniqueJobs, { ...baseState, tab: 'uae_sources' }).length,
+  };
+}
+
+export function formatBadgeText(count) {
+  const num = Number.isFinite(Number(count)) ? Math.max(0, Math.floor(Number(count))) : 0;
+  if (num > 99) return '99+';
+  return String(num);
+}
+

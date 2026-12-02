@@ -4,6 +4,7 @@
  */
 
 import { isWithinPostingAge } from './api.js';
+import { getAvailableJobsCount } from './filters.js';
 
 const JOBS_KEY = 'jobradar_jobs';
 const SETTINGS_KEY = 'jobradar_settings';
@@ -96,9 +97,14 @@ export const storage = {
     }
   },
 
-  async getNewJobCount() {
+  async getNewJobCount(filterState = {}) {
     const jobs = await this.getJobs();
-    return jobs.filter((j) => j.application_status === 'new').length;
+    return getAvailableJobsCount(jobs, {
+      tab: 'new',
+      eligibility: 'eligible',
+      maxAgeHours: 24,
+      ...filterState,
+    });
   },
 
   async setLastSync(data) {

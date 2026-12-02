@@ -12,11 +12,13 @@ import {
 import {
   applyCommonJobFilters,
   buildUaeDropdownOptions,
+  deduplicateJobs,
   filterUaeJobs,
   formatDescriptionPreview,
   getJobApplyUrl,
   getJobDetailUrl,
   getRelocationStatus,
+  getTabCounts,
   getVisaStatus,
   getEligibilityStatus,
   isEthiopiaEligible,
@@ -68,17 +70,27 @@ const countUae = document.getElementById('countUae');
 // Initialize
 (async () => {
   settings = await storage.getSettings();
-  allJobs = await storage.pruneExpiredJobs(24);
+  allJobs = deduplicateJobs(await storage.pruneExpiredJobs(24));
   const storedUae = await storage.getUaeSources();
   if (Array.isArray(storedUae) && storedUae.length > 0) {
     uaeSources = storedUae;
   }
   populateSourceFilter();
   populateUaeFilters();
-  updateCounts();
   renderCurrentView();
   updateSyncStatus();
 })();
+
+if (chrome?.storage?.onChanged) {
+  chrome.storage.onChanged.addListener(async (changes, areaName) => {
+    if (areaName === 'local' && changes.jobradar_jobs) {
+      allJobs = deduplicateJobs(changes.jobradar_jobs.newValue || []);
+      populateSourceFilter();
+      populateUaeFilters();
+      renderCurrentView();
+    }
+  });
+}
 
 // Sync button
 syncBtn.addEventListener('click', async () => {
@@ -270,19 +282,25 @@ function populateUaeFilters() {
 }
 
 function updateCounts() {
-  const all = allJobs.filter((j) => isWithinPostingAge(j, 24)).length;
-  const newC = allJobs.filter(
-    (j) => (j.application_status || 'new') === 'new' && isWithinPostingAge(j, 24)
-  ).length;
-  const saved = allJobs.filter((j) => j.application_status === 'saved').length;
-  const applied = allJobs.filter((j) => j.application_status === 'applied').length;
-  const uaeCount = allJobs.filter((j) => isUaeJob(j) && isWithinPostingAge(j, 24)).length;
+  const counts = getTabCounts(allJobs, {
+    ...getCommonFilterState(),
+    uaeKeyword: selectedUaeKeyword,
+    uaeLocation: selectedUaeLocation,
+  });
 
-  countAll.textContent = all;
-  countNew.textContent = newC;
-  countSaved.textContent = saved;
-  countApplied.textContent = applied;
-  if (countUae) countUae.textContent = uaeCount;
+  countAll.textContent = counts.all;
+  countNew.textContent = counts.new;
+  countSaved.textContent = counts.saved;
+  countApplied.textContent = counts.applied;
+  if (countUae) countUae.textContent = counts.uae;
+
+  return counts;
+}
+
+function syncExtensionBadge(count) {
+  if (chrome?.runtime?.sendMessage) {
+    chrome.runtime.sendMessage({ type: 'UPDATE_BADGE', count }).catch(() => {});
+  }
 }
 
 function getCommonFilterState() {
@@ -299,10 +317,11 @@ function getCommonFilterState() {
 }
 
 function getFilteredJobs() {
-  return applyCommonJobFilters(allJobs, getCommonFilterState());
+  return applyCommonJobFilters(deduplicateJobs(allJobs), getCommonFilterState());
 }
 
 function renderCurrentView() {
+  const counts = updateCounts();
   if (filterBar) filterBar.style.display = 'flex';
   if (uaeToolbar) {
     uaeToolbar.style.display = currentFilter === 'uae_sources' ? 'flex' : 'none';
@@ -312,6 +331,8 @@ function renderCurrentView() {
   } else {
     renderJobs();
   }
+  const badgeCount = currentFilter === 'uae_sources' ? counts.uae : counts.new;
+  syncExtensionBadge(badgeCount);
 }
 
 function renderUaeView() {

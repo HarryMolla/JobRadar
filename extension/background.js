@@ -5,6 +5,7 @@
 
 import { storage } from './lib/storage.js';
 import { api, isWithinPostingAge } from './lib/api.js';
+import { formatBadgeText, isEthiopiaEligible } from './lib/filters.js';
 import { showJobNotification } from './lib/notifications.js';
 
 const ALARM_NAME = 'jobradar-sync';
@@ -33,9 +34,19 @@ chrome.runtime.onInstalled.addListener(async (details) => {
 
   // Create alarm
   await setupAlarm();
+  await refreshBadgeFromStorage();
 });
 
-chrome.runtime.onStartup.addListener(setupAlarm);
+chrome.runtime.onStartup.addListener(async () => {
+  await setupAlarm();
+  await refreshBadgeFromStorage();
+});
+
+chrome.storage.onChanged.addListener((changes, areaName) => {
+  if (areaName === 'local' && changes.jobradar_jobs) {
+    refreshBadgeFromStorage();
+  }
+});
 
 async function setupAlarm() {
   const existing = await chrome.alarms.get(ALARM_NAME);
@@ -61,14 +72,36 @@ chrome.alarms.onAlarm.addListener(async (alarm) => {
 // ----- Manual sync via message -----
 chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   if (message.type === 'SYNC_NOW') {
-    syncJobs().then((result) => sendResponse({ ok: true, ...result }));
+    syncJobs().then((result) => sendResponse({ ok: !result?.error, ...result }));
     return true; // keep channel open for async
   }
   if (message.type === 'GET_BADGE') {
-    storage.getNewJobCount().then((count) => sendResponse({ count }));
+    refreshBadgeFromStorage().then((count) => sendResponse({ count }));
+    return true;
+  }
+  if (message.type === 'UPDATE_BADGE') {
+    if (typeof message.count === 'number') {
+      updateBadge(message.count);
+      sendResponse({ count: message.count });
+      return false;
+    }
+    refreshBadgeFromStorage().then((count) => sendResponse({ count }));
     return true;
   }
 });
+
+async function refreshBadgeFromStorage() {
+  try {
+    await storage.pruneExpiredJobs(24);
+    const count = await storage.getNewJobCount();
+    updateBadge(count);
+    return count;
+  } catch (err) {
+    console.warn('[JobRadar] Failed to refresh badge from storage:', err);
+    updateBadge(0);
+    return 0;
+  }
+}
 
 // ----- Core sync function -----
 async function syncJobs() {
@@ -116,7 +149,8 @@ async function syncJobs() {
     if (!result?.jobs || !Array.isArray(result.jobs)) {
       console.warn('[JobRadar] Invalid jobs response:', result);
       await storage.setLastSync({ status: 'error', error: 'Invalid response', at: new Date().toISOString() });
-      return { newJobs: 0 };
+      await refreshBadgeFromStorage();
+      return { newJobs: 0, error: 'Invalid response' };
     }
 
     // Filter by category and strict 24-hour posting age
@@ -126,11 +160,13 @@ async function syncJobs() {
       return categories.includes(job.match_category);
     });
 
-    // Find truly new jobs (not seen by extension before)
+    // Find truly new, Ethiopia-eligible jobs (not seen by extension before)
     const knownFingerprints = await storage.getKnownFingerprints();
-    const newJobs = filtered.filter((job) => !knownFingerprints.has(job.fingerprint));
+    const newJobs = filtered.filter(
+      (job) => !knownFingerprints.has(job.fingerprint) && isEthiopiaEligible(job)
+    );
 
-    // Store all filtered jobs locally
+    // Store all filtered jobs locally (storage.saveJobs also prunes expired jobs)
     await storage.saveJobs(filtered);
 
     // Show notification for new ones
@@ -150,19 +186,18 @@ async function syncJobs() {
       }
     }
 
-    // Update badge
-    const badgeCount = await storage.getNewJobCount();
-    updateBadge(badgeCount);
+    // Update badge from actual eligible 24h jobs in storage
+    const badgeCount = await refreshBadgeFromStorage();
 
     await storage.setLastSync({
       status: 'ok',
       at: new Date().toISOString(),
       newJobs: newJobCount,
-      totalJobs: filtered.length,
+      totalJobs: badgeCount,
     });
 
-    console.log(`[JobRadar] Sync complete: ${newJobs.length} new, ${filtered.length} total`);
-    return { newJobs: newJobCount };
+    console.log(`[JobRadar] Sync complete: ${newJobs.length} new eligible, ${badgeCount} available`);
+    return { newJobs: newJobCount, badgeCount };
 
   } catch (err) {
     console.error('[JobRadar] Sync error:', err.message);
@@ -171,17 +206,15 @@ async function syncJobs() {
       error: err.message,
       at: new Date().toISOString(),
     });
+    await refreshBadgeFromStorage();
     return { newJobs: 0, error: err.message };
   }
 }
 
 function updateBadge(count) {
-  if (count > 0) {
-    chrome.action.setBadgeText({ text: count > 99 ? '99+' : String(count) });
-    chrome.action.setBadgeBackgroundColor({ color: '#e74c3c' });
-  } else {
-    chrome.action.setBadgeText({ text: '' });
-  }
+  const safeCount = Number.isFinite(Number(count)) ? Math.max(0, Math.floor(Number(count))) : 0;
+  chrome.action.setBadgeText({ text: formatBadgeText(safeCount) });
+  chrome.action.setBadgeBackgroundColor({ color: safeCount > 0 ? '#e74c3c' : '#6b7280' });
 }
 
 // Handle notification clicks → open apply URL
