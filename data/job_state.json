@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T20:12:48.539078+00:00",
+  "last_updated": "2026-12-05T05:32:02.638556+00:00",
   "stats": {
-    "total_jobs": 439,
+    "total_jobs": 441,
     "total_notified": 0
   },
   "jobs": {
@@ -21312,9 +21312,288 @@
       "exclusion_reason": "",
       "notified": false,
       "application_status": "new"
+    },
+    "himalayas::hm_fanfixapp-llc_senior-full-stack-engineer": {
+      "fingerprint": "himalayas::hm_fanfixapp-llc_senior-full-stack-engineer",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_fanfixapp-llc_senior-full-stack-engineer",
+      "url": "https://himalayas.app/companies/fanfixapp-llc/jobs/senior-full-stack-engineer",
+      "source_job_url": "https://himalayas.app/companies/fanfixapp-llc/jobs/senior-full-stack-engineer",
+      "apply_url": "https://himalayas.app/companies/fanfixapp-llc/jobs/senior-full-stack-engineer",
+      "title": "Senior Full-Stack Engineer",
+      "company": "FanFixApp, LLC",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Developer, Full Stack Engineer, Backend Engineer, Frontend Engineer, Software Engineer\n\nAbout Us Fanfix is a creator monetization platform.\n\nAbout Us Fanfix is a creator monetization platform. Creators use Fanfix to earn from their fans through subscriptions, messaging, exclusive content and livestreams. We are profitable, process over $100M a year in revenue, and are part of SuperOrdinary. Our engineering team is small and senior. We work in a single-owner model: one engineer owns a feature from database to UI to tests to production, paired with a designer. No handoff chains. We build with AI tools every day, inside guardrails we take seriously. This role is roughly 80% backend and 20% frontend. Fully Remote (US). What you will do Own features end-to-end across our Next.js frontend and NestJS backend, from API and data model through UI, tests, release and monitoring. Work on the systems that move creators' money and keep fans engaged: payouts, subscriptions, messaging, content and video. Make the frontend more reliable as you go, paying down tech debt in a live, high-traffic product. Help shape how we build with AI: the conventions, review habits and guardrails the team uses. What we are looking for 5+ years building production web applications, with deep experience in a typed Node backend (NestJS or similar) on Postgres, and enough React/Next.js to ship the frontend of your own features. A track record of owning features end-to-end, including what happens after launch. Automated testing as a habit, not an afterthought. Daily use of AI coding tools, and clear opinions on how to review their output and where not to trust it. Strong written communication on a remote team. Bonus points Payments or payouts experience (Stripe, Airwallex). Creator economy, social, messaging or streaming products. React Native, Kubernetes/GCP, Terraform. Our Stack Next.js, React, React Native, NestJS, TypeScript, Postgres, Redis, GCP, GKE, Terraform, ArgoCD, Stripe, Airwallex, PostHog, Claude Code, Cursor. Benefits Compensation: Base salary ($160K - $200K) + Annual Bonus + Equity 100% Employer sponsored medical, dental and vision insurance, including all dependents! 401k Generous PTO / paid holidays Parental leave Fun working environment at a high growth tech startup! Originally posted on Himalayas",
+      "posted_at": "2026-12-05T04:04:52+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1796443492",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-05T05:29:18.518912+00:00",
+      "first_seen_at": "2026-12-05T05:29:18.518912+00:00",
+      "last_checked_at": "2026-12-05T05:29:34.617666+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "worldwide",
+      "ethiopia_eligible": true,
+      "eligibility_reason": "Fully remote worldwide — open to applicants from Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "senior",
+      "salary_min": 160000,
+      "salary_max": 200000,
+      "salary_currency": "USD",
+      "match_score": 42,
+      "match_reasons": [
+        "Skill: react (+12)",
+        "Skill: typescript (+10)",
+        "Skill: next.js (+10)",
+        "Eligible from Ethiopia: Remote worldwide (+10)"
+      ],
+      "match_category": "irrelevant",
+      "age_hours": 1.41,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_thehivecareers_front-end-developer-360856494": {
+      "fingerprint": "himalayas::hm_thehivecareers_front-end-developer-360856494",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_thehivecareers_front-end-developer-360856494",
+      "url": "https://himalayas.app/companies/thehivecareers/jobs/front-end-developer-360856494",
+      "source_job_url": "https://himalayas.app/companies/thehivecareers/jobs/front-end-developer-360856494",
+      "apply_url": "https://himalayas.app/companies/thehivecareers/jobs/front-end-developer-360856494",
+      "title": "Front End Developer",
+      "company": "TheHiveCareers",
+      "location": "Jamaica",
+      "work_location": "Jamaica",
+      "description": "Categories: Developer, Front End Developer, Frontend Engineer, Web Developer, UI Engineer\n\nJob Summary: The Frontend developer is responsible for ensuring the alignment of the design and user experience requirements, optimizing platforms and pages for maximum efficiency, and maintaining brand consistency across all web pages, among other duties.\n\nJob Summary: The Frontend developer is responsible for ensuring the alignment of the design and user experience requirements, optimizing platforms and pages for maximum efficiency, and maintaining brand consistency across all web pages, among other duties. Responsible for transforming the design and product vision into a working product. Her/his work directly influences how users interact with the system. She/he works hard to stay on top of a constantly changing technology, investing a significant amount of energy in learning new tools. Not only knows the industry trends in frameworks for development, but also what will be available in the short term. Interested in new interfaces and with passion for developing new user experiences. Has a basic understanding of back-end programming and is willing to learn to help back-end developers write APIs that deliver great products. RESPONSIBILITIES AND DUTIES Develop applications as designed and provide feedback to designers, suggesting solutions when needed Ensure code follows latest coding practices and industry standards Works closely with back-end developers to properly understand and use API systems Writes both unit and integration tests, developing automation tools for daily tasks Challenges ideas and opinions, avoiding errors or inefficient solutions Determining the structure and design of web pages. Ensuring user experience determines design choices. Developing features to enhance the user experience. Striking a balance between functional and aesthetic design. Ensuring web design is optimized for smartphones. Building reusable code for future use. Optimizing web pages for maximum speed and scalability. Utilizing a variety of markup languages to write web pages. Maintaining brand consistency throughout the design. KNOWLEDGE AND SKILLS Understanding of APIs , with practical knowledge Ability to write effective unit test and integration Understanding of Agile methodologies Understanding of SEO principles. Understanding of key design principles. Proficiency in HTML, CSS, JavaScript, and jQuery. Understanding of server-side CSS. Good problem-solving skills. Excellent verbal communication skills. Good interpersonal skills. Excellent analytical and multitasking skills QUALIFICATIONS AND EXPERIENCE Bachelors degree in Computer Science Minimum four (4) years overall working experience as a Front-End Developer Previous experience as a front-end developer Expert experience with HTML, cross browser CSS, JavaScript and AJAX & response design Mobile development experience Experience in using JavaScript, frameworks MVC, such as Angular JS, or Backbone Experience as a developer in an Agile team (preferred) Experience with responsive and adaptive design. DESIRED ATTRIBUTES AND BEHAVIOURAL COMPETENCIES Strong communication skills, with the ability to communicate complex technical concepts and align the organization based on decisions made Deep problem solving skills, with the ability to quickly process complex information and present it clearly and simply Uses team collaboration to create innovative solutions efficiently SPECIAL CONDITIONS Responsibility: This position carries high-impact responsibilities Workload: intense and may require long working hours FUNCTIONAL RELATIONSHIPS External: N/A Internal: Product Lead, Development team, DevOps team, occasionally Customer Experience Lead, Architect, CPO, CTO PERFORMANCE CRITERIA Ensure code follows latest coding practices and industry standards Maintain and improve website/platform effectively and efficiently Ensure high quality graphic standards and brand consistency Originally posted on Himalayas",
+      "posted_at": "2026-12-05T03:59:44+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1796443184",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-05T05:29:18.535669+00:00",
+      "first_seen_at": "2026-12-05T05:29:18.535669+00:00",
+      "last_checked_at": "2026-12-05T05:29:34.617666+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 70,
+      "match_reasons": [
+        "Title matches frontend role: 'front end'",
+        "Skill: javascript (+8)",
+        "Skill: html (+6)",
+        "Skill: css (+6)",
+        "Skill: seo (+10)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.5,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
     }
   },
   "source_runs": [
+    {
+      "source": "hays_uae",
+      "success": false,
+      "jobs_found": 0,
+      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
+      "checked_at": "2026-12-05T05:32:02.638228+00:00"
+    },
+    {
+      "source": "prism_digital",
+      "success": true,
+      "jobs_found": 12,
+      "error": "",
+      "checked_at": "2026-12-05T05:32:02.579636+00:00"
+    },
+    {
+      "source": "sawatech",
+      "success": true,
+      "jobs_found": 7,
+      "error": "",
+      "checked_at": "2026-12-05T05:31:35.544874+00:00"
+    },
+    {
+      "source": "email_alerts",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-05T05:31:34.444130+00:00"
+    },
+    {
+      "source": "rss_feeds",
+      "success": true,
+      "jobs_found": 102,
+      "error": "",
+      "checked_at": "2026-12-05T05:31:34.348147+00:00"
+    },
+    {
+      "source": "workday",
+      "success": true,
+      "jobs_found": 24,
+      "error": "",
+      "checked_at": "2026-12-05T05:31:30.633956+00:00"
+    },
+    {
+      "source": "personio",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-05T05:31:28.834096+00:00"
+    },
+    {
+      "source": "recruitee",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-05T05:31:25.342526+00:00"
+    },
+    {
+      "source": "ycombinator",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-05T05:31:20.524790+00:00"
+    },
+    {
+      "source": "dynamitejobs",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-05T05:31:20.404296+00:00"
+    },
+    {
+      "source": "wellfound",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-05T05:31:19.967240+00:00"
+    },
+    {
+      "source": "workable",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-05T05:31:19.714675+00:00"
+    },
+    {
+      "source": "smartrecruiters",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-05T05:31:19.646059+00:00"
+    },
+    {
+      "source": "ashby",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-05T05:31:19.435262+00:00"
+    },
+    {
+      "source": "lever",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-05T05:31:19.358225+00:00"
+    },
+    {
+      "source": "greenhouse",
+      "success": true,
+      "jobs_found": 591,
+      "error": "",
+      "checked_at": "2026-12-05T05:30:40.202583+00:00"
+    },
+    {
+      "source": "linkedin",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-05T05:30:05.933644+00:00"
+    },
+    {
+      "source": "jooble",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-05T05:30:05.933545+00:00"
+    },
+    {
+      "source": "mmcy_tech",
+      "success": true,
+      "jobs_found": 15,
+      "error": "",
+      "checked_at": "2026-12-05T05:30:05.929009+00:00"
+    },
+    {
+      "source": "himalayas",
+      "success": true,
+      "jobs_found": 180,
+      "error": "",
+      "checked_at": "2026-12-05T05:29:34.617642+00:00"
+    },
+    {
+      "source": "workingnomads",
+      "success": true,
+      "jobs_found": 1,
+      "error": "",
+      "checked_at": "2026-12-05T05:29:18.288217+00:00"
+    },
+    {
+      "source": "jobicy",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-05T05:29:13.446116+00:00"
+    },
+    {
+      "source": "weworkremotely",
+      "success": true,
+      "jobs_found": 447,
+      "error": "",
+      "checked_at": "2026-12-05T05:29:13.036524+00:00"
+    },
+    {
+      "source": "remotive",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-05T05:29:08.533826+00:00"
+    },
+    {
+      "source": "remoteok",
+      "success": true,
+      "jobs_found": 99,
+      "error": "",
+      "checked_at": "2026-12-05T05:29:08.437390+00:00"
+    },
     {
       "source": "hays_uae",
       "success": false,
@@ -24639,181 +24918,6 @@
       "jobs_found": 0,
       "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
       "checked_at": "2026-11-23T17:01:14.219915+00:00"
-    },
-    {
-      "source": "prism_digital",
-      "success": true,
-      "jobs_found": 12,
-      "error": "",
-      "checked_at": "2026-11-23T17:01:14.163384+00:00"
-    },
-    {
-      "source": "sawatech",
-      "success": true,
-      "jobs_found": 7,
-      "error": "",
-      "checked_at": "2026-11-23T17:00:47.565082+00:00"
-    },
-    {
-      "source": "email_alerts",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-23T17:00:45.517766+00:00"
-    },
-    {
-      "source": "rss_feeds",
-      "success": true,
-      "jobs_found": 65,
-      "error": "",
-      "checked_at": "2026-11-23T17:00:45.328617+00:00"
-    },
-    {
-      "source": "workday",
-      "success": true,
-      "jobs_found": 20,
-      "error": "",
-      "checked_at": "2026-11-23T17:00:42.810395+00:00"
-    },
-    {
-      "source": "personio",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-23T17:00:41.902510+00:00"
-    },
-    {
-      "source": "recruitee",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-23T17:00:38.804124+00:00"
-    },
-    {
-      "source": "ycombinator",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-23T17:00:36.718500+00:00"
-    },
-    {
-      "source": "dynamitejobs",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-23T17:00:36.594647+00:00"
-    },
-    {
-      "source": "wellfound",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-23T17:00:30.339203+00:00"
-    },
-    {
-      "source": "workable",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-23T17:00:30.131350+00:00"
-    },
-    {
-      "source": "smartrecruiters",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-23T17:00:30.062368+00:00"
-    },
-    {
-      "source": "ashby",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-23T17:00:29.948865+00:00"
-    },
-    {
-      "source": "lever",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-23T17:00:29.918329+00:00"
-    },
-    {
-      "source": "greenhouse",
-      "success": true,
-      "jobs_found": 618,
-      "error": "",
-      "checked_at": "2026-11-23T16:59:45.002402+00:00"
-    },
-    {
-      "source": "himalayas",
-      "success": true,
-      "jobs_found": 180,
-      "error": "",
-      "checked_at": "2026-11-23T16:59:10.305065+00:00"
-    },
-    {
-      "source": "workingnomads",
-      "success": true,
-      "jobs_found": 1,
-      "error": "",
-      "checked_at": "2026-11-23T16:58:53.905328+00:00"
-    },
-    {
-      "source": "jobicy",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-23T16:58:49.713209+00:00"
-    },
-    {
-      "source": "weworkremotely",
-      "success": true,
-      "jobs_found": 221,
-      "error": "",
-      "checked_at": "2026-11-23T16:58:49.264581+00:00"
-    },
-    {
-      "source": "remotive",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-23T16:58:35.796062+00:00"
-    },
-    {
-      "source": "remoteok",
-      "success": true,
-      "jobs_found": 100,
-      "error": "",
-      "checked_at": "2026-11-23T16:58:35.762668+00:00"
-    },
-    {
-      "source": "hays_uae",
-      "success": false,
-      "jobs_found": 0,
-      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
-      "checked_at": "2026-11-23T05:01:31.325910+00:00"
-    },
-    {
-      "source": "prism_digital",
-      "success": true,
-      "jobs_found": 12,
-      "error": "",
-      "checked_at": "2026-11-23T05:01:31.235199+00:00"
-    },
-    {
-      "source": "sawatech",
-      "success": true,
-      "jobs_found": 7,
-      "error": "",
-      "checked_at": "2026-11-23T05:00:55.333191+00:00"
-    },
-    {
-      "source": "email_alerts",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-11-23T05:00:54.238205+00:00"
     }
   ],
   "recent_exclusions": [
@@ -24824,8 +24928,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T13:33:09.579Z",
       "posted_at": "2025-07-13T13:33:09.579000+00:00",
-      "detected_at": "2026-12-04T20:12:48.442941+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12222.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:32:02.579480+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12232.0h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -24834,8 +24938,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:24:34.456Z",
       "posted_at": "2025-07-13T14:24:34.456000+00:00",
-      "detected_at": "2026-12-04T20:12:46.468036+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12221.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:32:00.414330+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12231.1h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -24844,8 +24948,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:28:30.976Z",
       "posted_at": "2025-07-13T14:28:30.976000+00:00",
-      "detected_at": "2026-12-04T20:12:44.394249+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12221.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:58.391007+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12231.1h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -24854,8 +24958,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:43:38.360Z",
       "posted_at": "2025-07-14T12:43:38.360000+00:00",
-      "detected_at": "2026-12-04T20:12:42.382565+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12199.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:56.403994+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12208.8h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -24864,8 +24968,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:52:59.737Z",
       "posted_at": "2025-07-14T12:52:59.737000+00:00",
-      "detected_at": "2026-12-04T20:12:40.463806+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12199.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:54.297204+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12208.7h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -24874,8 +24978,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:16:19.904Z",
       "posted_at": "2025-07-14T13:16:19.904000+00:00",
-      "detected_at": "2026-12-04T20:12:38.468294+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12198.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:52.338036+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12208.3h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -24884,8 +24988,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:19:08.728Z",
       "posted_at": "2025-07-14T13:19:08.728000+00:00",
-      "detected_at": "2026-12-04T20:12:36.496574+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12198.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:50.275945+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12208.2h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -24894,8 +24998,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:38:12.008Z",
       "posted_at": "2025-07-14T13:38:12.008000+00:00",
-      "detected_at": "2026-12-04T20:12:34.426707+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12198.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:48.313670+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12207.9h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -24904,8 +25008,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:46:19.605Z",
       "posted_at": "2025-07-14T13:46:19.605000+00:00",
-      "detected_at": "2026-12-04T20:12:32.415496+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12198.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:46.295045+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12207.8h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -24914,8 +25018,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:53:23.456Z",
       "posted_at": "2025-07-14T13:53:23.456000+00:00",
-      "detected_at": "2026-12-04T20:12:30.457504+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12198.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:44.383352+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12207.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -24924,8 +25028,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:56:35.352Z",
       "posted_at": "2025-07-14T13:56:35.352000+00:00",
-      "detected_at": "2026-12-04T20:12:28.507793+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12198.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:42.505971+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12207.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -24934,8 +25038,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-09-16T05:43:39.124Z",
       "posted_at": "2025-09-16T05:43:39.124000+00:00",
-      "detected_at": "2026-12-04T20:12:26.509885+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 10670.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:40.457903+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 10679.8h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -24944,8 +25048,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 07:56:08 +0000",
       "posted_at": "2024-07-18T07:56:08+00:00",
-      "detected_at": "2026-12-04T20:12:21.712219+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20868.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:35.544758+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20877.6h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -24954,8 +25058,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:01:01 +0000",
       "posted_at": "2024-07-18T08:01:01+00:00",
-      "detected_at": "2026-12-04T20:12:21.712025+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20868.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:35.544563+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20877.5h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -24964,8 +25068,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:02:25 +0000",
       "posted_at": "2024-07-18T08:02:25+00:00",
-      "detected_at": "2026-12-04T20:12:21.711813+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20868.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:35.544344+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20877.5h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -24974,8 +25078,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:03:54 +0000",
       "posted_at": "2024-07-18T08:03:54+00:00",
-      "detected_at": "2026-12-04T20:12:21.711613+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20868.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:35.544092+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20877.5h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -24984,8 +25088,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:05:16 +0000",
       "posted_at": "2024-07-18T08:05:16+00:00",
-      "detected_at": "2026-12-04T20:12:21.711407+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20868.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:35.543888+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20877.4h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -24994,8 +25098,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:07:16 +0000",
       "posted_at": "2024-07-18T08:07:16+00:00",
-      "detected_at": "2026-12-04T20:12:21.711194+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 20868.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:35.543679+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 20877.4h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -25004,78 +25108,78 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Sat, 12 Apr 2025 20:10:05 +0000",
       "posted_at": "2025-04-12T20:10:05+00:00",
-      "detected_at": "2026-12-04T20:12:21.710949+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 14424.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:35.543434+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 14433.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "cambridge-information-group-inc-front-end-developer",
+      "source_id": "cambridge-information-group-inc-front-end-developer?utm_source=r",
       "title": "Cambridge Information Group Inc: Front-End Developer",
       "company": "",
       "source_timestamp_raw": "Wed, 28 Oct 2026 21:42:43 +0000",
       "posted_at": "2026-10-28T21:42:43+00:00",
-      "detected_at": "2026-12-04T20:12:20.218570+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 886.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.491062+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 895.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "bybit-client-services-analyst-swedish",
+      "source_id": "bybit-client-services-analyst-swedish?utm_source=rss&utm_medium=",
       "title": "Bybit: Client Services Analyst - Swedish",
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 06:00:50 +0000",
       "posted_at": "2026-11-20T06:00:50+00:00",
-      "detected_at": "2026-12-04T20:12:20.218462+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 350.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.490935+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 359.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "bybit-compliance-officer-mlro",
+      "source_id": "bybit-compliance-officer-mlro?utm_source=rss&utm_medium=feed&utm",
       "title": "Bybit: Compliance Officer/MLRO",
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 18:32:19 +0000",
       "posted_at": "2026-11-20T18:32:19+00:00",
-      "detected_at": "2026-12-04T20:12:20.218354+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 337.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.490815+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 347.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "bybit-country-manager",
+      "source_id": "bybit-country-manager?utm_source=rss&utm_medium=feed&utm_campaig",
       "title": "Bybit: Country Manager",
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 18:32:29 +0000",
       "posted_at": "2026-11-20T18:32:29+00:00",
-      "detected_at": "2026-12-04T20:12:20.218245+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 337.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.490691+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 347.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "wrike-senior-product-builder-talent-pool",
+      "source_id": "wrike-senior-product-builder-talent-pool?utm_source=rss&utm_medi",
       "title": "Wrike: Senior Product Builder - Talent Pool",
       "company": "",
       "source_timestamp_raw": "Sat, 21 Nov 2026 06:03:00 +0000",
       "posted_at": "2026-11-21T06:03:00+00:00",
-      "detected_at": "2026-12-04T20:12:20.218138+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 326.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.490567+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 335.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "okx-affiliate-manager",
+      "source_id": "okx-affiliate-manager?utm_source=rss&utm_medium=feed&utm_campaig",
       "title": "OKX: Affiliate Manager",
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 06:02:29 +0000",
       "posted_at": "2026-11-22T06:02:29+00:00",
-      "detected_at": "2026-12-04T20:12:20.218027+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 302.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.490445+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 311.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "okx-associate-general-counsel",
+      "source_id": "okx-associate-general-counsel?utm_source=rss&utm_medium=feed&utm",
       "title": "OKX: Associate General Counsel",
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 06:02:33 +0000",
       "posted_at": "2026-11-22T06:02:33+00:00",
-      "detected_at": "2026-12-04T20:12:20.217918+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 302.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.490319+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 311.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -25084,238 +25188,238 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:31:25 +0000",
       "posted_at": "2026-11-22T18:31:25+00:00",
-      "detected_at": "2026-12-04T20:12:20.217794+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 289.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.490183+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 299.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "okx-compliance-manager-mlro-el-salvador",
+      "source_id": "okx-compliance-manager-mlro-el-salvador?utm_source=rss&utm_mediu",
       "title": "OKX: Compliance Manager (MLRO), El Salvador",
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:31:25 +0000",
       "posted_at": "2026-11-22T18:31:25+00:00",
-      "detected_at": "2026-12-04T20:12:20.217682+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 289.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.490057+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 299.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "smartsheet-sr-software-engineer-i-remote-eligible",
+      "source_id": "smartsheet-sr-software-engineer-i-remote-eligible?utm_source=rss",
       "title": "Smartsheet: Sr. Software Engineer I (Remote Eligible)",
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:32:04 +0000",
       "posted_at": "2026-11-22T18:32:04+00:00",
-      "detected_at": "2026-12-04T20:12:20.217573+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 289.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.489935+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 299.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "upstart-frontend-software-engineer-personal-loans",
+      "source_id": "upstart-frontend-software-engineer-personal-loans?utm_source=rss",
       "title": "Upstart: Frontend Software Engineer, Personal Loans",
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 06:00:57 +0000",
       "posted_at": "2026-11-23T06:00:57+00:00",
-      "detected_at": "2026-12-04T20:12:20.217460+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 278.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.489817+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 287.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "elation-health-staff-software-engineer",
+      "source_id": "elation-health-staff-software-engineer?utm_source=rss&utm_medium",
       "title": "Elation Health: Staff Software Engineer",
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 18:30:56 +0000",
       "posted_at": "2026-11-23T18:30:56+00:00",
-      "detected_at": "2026-12-04T20:12:20.217347+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 265.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.489699+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 275.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "reddit-frontend-engineer-ads-campaign-manager",
+      "source_id": "reddit-frontend-engineer-ads-campaign-manager?utm_source=rss&utm",
       "title": "Reddit: Frontend Engineer, Ads Campaign Manager",
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 18:32:28 +0000",
       "posted_at": "2026-11-23T18:32:28+00:00",
-      "detected_at": "2026-12-04T20:12:20.217235+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 265.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.489579+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 275.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "okx-head-of-compliance-mlro-nigeria",
+      "source_id": "okx-head-of-compliance-mlro-nigeria?utm_source=rss&utm_medium=fe",
       "title": "OKX: Head of Compliance & MLRO - Nigeria",
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-12-04T20:12:20.217122+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 230.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.489458+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 239.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "okx-head-of-eea-legal-deputy-general-counsel",
+      "source_id": "okx-head-of-eea-legal-deputy-general-counsel?utm_source=rss&utm_",
       "title": "OKX: Head of EEA Legal, Deputy General Counsel",
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-12-04T20:12:20.217011+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 230.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.489334+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 239.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "modern-health-consultant-relations-manager",
+      "source_id": "modern-health-consultant-relations-manager?utm_source=rss&utm_me",
       "title": "Modern Health: Consultant Relations Manager",
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:45 +0000",
       "posted_at": "2026-11-25T06:02:45+00:00",
-      "detected_at": "2026-12-04T20:12:20.216895+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 230.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.489199+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 239.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "metamask-senior-software-engineer-assets",
+      "source_id": "metamask-senior-software-engineer-assets?utm_source=rss&utm_medi",
       "title": "MetaMask: Senior Software Engineer: Assets",
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 18:31:45 +0000",
       "posted_at": "2026-11-25T18:31:45+00:00",
-      "detected_at": "2026-12-04T20:12:20.216763+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 217.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.489074+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 227.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "bybit-country-manager-germany",
+      "source_id": "bybit-country-manager-germany?utm_source=rss&utm_medium=feed&utm",
       "title": "Bybit: Country Manager, Germany",
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 18:32:43 +0000",
       "posted_at": "2026-11-25T18:32:43+00:00",
-      "detected_at": "2026-12-04T20:12:20.216649+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 217.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.488948+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 227.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "okx-head-of-marketing-compliance",
+      "source_id": "okx-head-of-marketing-compliance?utm_source=rss&utm_medium=feed&",
       "title": "OKX: Head of Marketing Compliance",
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-12-04T20:12:20.216540+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 193.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.488819+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 203.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "okx-community-manager",
+      "source_id": "okx-community-manager?utm_source=rss&utm_medium=feed&utm_campaig",
       "title": "OKX: Community Manager",
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-12-04T20:12:20.216433+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 193.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.488693+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 203.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "bybit-employee-experience-director",
+      "source_id": "bybit-employee-experience-director?utm_source=rss&utm_medium=fee",
       "title": "Bybit: Employee Experience Director",
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:33:07 +0000",
       "posted_at": "2026-11-26T18:33:07+00:00",
-      "detected_at": "2026-12-04T20:12:20.216326+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 193.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.488567+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 203.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "okx-head-of-tax-information-reporting",
+      "source_id": "okx-head-of-tax-information-reporting?utm_source=rss&utm_medium=",
       "title": "OKX: Head of Tax Information Reporting",
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:31:59 +0000",
       "posted_at": "2026-11-27T18:31:59+00:00",
-      "detected_at": "2026-12-04T20:12:20.216218+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 169.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.488440+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 179.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "okx-head-of-tax-information-reporting-1",
+      "source_id": "okx-head-of-tax-information-reporting-1?utm_source=rss&utm_mediu",
       "title": "OKX: Head of Tax Information Reporting",
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:32:08 +0000",
       "posted_at": "2026-11-27T18:32:08+00:00",
-      "detected_at": "2026-12-04T20:12:20.216110+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 169.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.488316+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 179.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "okx-institutional-relationship-management",
+      "source_id": "okx-institutional-relationship-management?utm_source=rss&utm_med",
       "title": "OKX: Institutional Relationship Management",
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:46 +0000",
       "posted_at": "2026-11-28T06:00:46+00:00",
-      "detected_at": "2026-12-04T20:12:20.215998+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 158.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.488182+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 167.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "okx-mlro-indonesia",
+      "source_id": "okx-mlro-indonesia?utm_source=rss&utm_medium=feed&utm_campaign=r",
       "title": "OKX: MLRO, Indonesia",
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
       "posted_at": "2026-11-28T06:00:59+00:00",
-      "detected_at": "2026-12-04T20:12:20.215885+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 158.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.488059+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 167.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "smartsheet-software-engineer-ii-ai-experience-remote-eligible",
+      "source_id": "smartsheet-software-engineer-ii-ai-experience-remote-eligible?ut",
       "title": "Smartsheet: Software Engineer II, AI Experience (Remote Eligible)",
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
       "posted_at": "2026-11-28T06:00:59+00:00",
-      "detected_at": "2026-12-04T20:12:20.215761+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 158.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.487933+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 167.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "bybit-fiat-payment-operations-specialist-brazil",
+      "source_id": "bybit-fiat-payment-operations-specialist-brazil?utm_source=rss&u",
       "title": "Bybit: [Fiat] Payment Operations Specialist - Brazil",
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 18:31:13 +0000",
       "posted_at": "2026-11-28T18:31:13+00:00",
-      "detected_at": "2026-12-04T20:12:20.215648+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 145.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.487801+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 155.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "okx-senior-ai-creative-innovator-paid-ads",
+      "source_id": "okx-senior-ai-creative-innovator-paid-ads?utm_source=rss&utm_med",
       "title": "OKX: Senior AI Creative Innovator (Paid Ads)",
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 06:01:44 +0000",
       "posted_at": "2026-11-29T06:01:44+00:00",
-      "detected_at": "2026-12-04T20:12:20.215538+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 134.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.487680+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 143.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "okx-senior-compliance-analyst",
+      "source_id": "okx-senior-compliance-analyst?utm_source=rss&utm_medium=feed&utm",
       "title": "OKX: Senior Compliance Analyst",
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:31:47 +0000",
       "posted_at": "2026-11-29T18:31:47+00:00",
-      "detected_at": "2026-12-04T20:12:20.215424+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 121.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.487555+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 131.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "okx-senior-compliance-manager-derivatives-trade-reporting",
+      "source_id": "okx-senior-compliance-manager-derivatives-trade-reporting?utm_so",
       "title": "OKX: Senior Compliance Manager, Derivatives Trade Reporting",
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:31:55 +0000",
       "posted_at": "2026-11-29T18:31:55+00:00",
-      "detected_at": "2026-12-04T20:12:20.215315+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 121.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.487430+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 131.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
-      "source_id": "bybit-governance-intern-business-manager",
+      "source_id": "bybit-governance-intern-business-manager?utm_source=rss&utm_medi",
       "title": "Bybit: Governance Intern / Business Manager",
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:33:08 +0000",
       "posted_at": "2026-11-29T18:33:08+00:00",
-      "detected_at": "2026-12-04T20:12:20.215202+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 121.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-05T05:31:33.487302+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 131.0h ago (exceeds 24h limit)"
     }
   ],
   "uae_sources": [
@@ -25340,7 +25444,7 @@
       "search_url": "https://ae.indeed.com/jobs?q={query}&l={location}&fromage=1",
       "mode": "email_or_manual",
       "reason": "Cloudflare 403 protection on web search; supported via Gmail Indeed job alert parser or manual search.",
-      "last_checked_at": "2026-12-04T20:12:20.650185+00:00",
+      "last_checked_at": "2026-12-05T05:31:34.444130+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -25392,7 +25496,7 @@
       "search_url": "https://www.linkedin.com/jobs/search/?keywords={query}&location={location}%2C%20United%20Arab%20Emirates&f_TPR=r86400",
       "mode": "email_or_manual",
       "reason": "robots.txt prohibits automated scraping; supported via Gmail LinkedIn alerts or 24h manual search.",
-      "last_checked_at": "2026-12-04T20:12:20.650185+00:00",
+      "last_checked_at": "2026-12-05T05:31:34.444130+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -25522,7 +25626,7 @@
       "search_url": "https://www.hays.ae/job-search?q={query}&location={location}",
       "mode": "automated",
       "reason": "Public job search + JSON-LD parser (strictly excludes date-only listings under 24h rule).",
-      "last_checked_at": "2026-12-04T20:12:48.538553+00:00",
+      "last_checked_at": "2026-12-05T05:32:02.638228+00:00",
       "last_success": false,
       "last_jobs_found": 0,
       "last_error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search"
@@ -25548,7 +25652,7 @@
       "search_url": "https://www.sawatech.com/careers/",
       "mode": "automated",
       "reason": "Permitted public RSS feed (/jobs/feed/) + JSON-LD JobPosting with verified UAE offset timestamp.",
-      "last_checked_at": "2026-12-04T20:12:21.712334+00:00",
+      "last_checked_at": "2026-12-05T05:31:35.544874+00:00",
       "last_success": true,
       "last_jobs_found": 7,
       "last_error": ""
@@ -25561,7 +25665,7 @@
       "search_url": "https://www.prism-me.com/careers",
       "mode": "automated",
       "reason": "Permitted Next.js __NEXT_DATA__ careers feed with verified UTC createdAt timestamps.",
-      "last_checked_at": "2026-12-04T20:12:48.443094+00:00",
+      "last_checked_at": "2026-12-05T05:32:02.579636+00:00",
       "last_success": true,
       "last_jobs_found": 12,
       "last_error": ""
