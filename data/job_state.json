@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T04:08:01.329009+00:00",
+  "last_updated": "2026-12-17T12:13:09.301070+00:00",
   "stats": {
-    "total_jobs": 597,
+    "total_jobs": 601,
     "total_notified": 0
   },
   "jobs": {
@@ -29424,9 +29424,385 @@
       "exclusion_reason": "",
       "notified": false,
       "application_status": "new"
+    },
+    "himalayas::hm_geico_senior-software-engineer": {
+      "fingerprint": "himalayas::hm_geico_senior-software-engineer",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_geico_senior-software-engineer",
+      "url": "https://himalayas.app/companies/geico/jobs/senior-software-engineer",
+      "source_job_url": "https://himalayas.app/companies/geico/jobs/senior-software-engineer",
+      "apply_url": "https://himalayas.app/companies/geico/jobs/senior-software-engineer",
+      "title": "Senior Software Engineer",
+      "company": "GEICO",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Developer, Software Engineer, Full Stack Engineer, Backend Engineer, Platform Engineer\n\nWhy Join GEICO?  At GEICO, we offer a rewarding career where your ambitions are met with endless possibilities.\n\nWhy Join GEICO ? At GEICO , we offer a rewarding career where your ambitions are met with endless possibilities. Every day we honor our iconic brand by offering quality coverage to millions of customers and being there when they need us most. We thrive on relentless innovation to exceed our customers' expectations while making a real impact on local communities nationwide. Founded in 1936, GEICO is a member of the Berkshire Hathaway family of companies and one of the largest auto insurers in the United States. When you join our company, we want you to feel valued, supported, and proud to work here. That's why we offer the GEICO Pledge: Great Company, Great Culture, Great Rewards, and Great Careers. Our Senior engineers work to ship fast experiments, improve customer-facing UX, and evolve APIs and platform capabilities that other teams can build on. You will lead technical strategy and execution on initiatives that shorten the path from idea to production—including AI-assisted engineering, agents, and MCP integrations—while raising quality, reliability, and team velocity. The ideal candidate brings strong software design judgment, hands-on delivery across web and API tiers, and curiosity about how modern AI tooling changes how we build and operate software. Position Responsibilities As a Senior Engineer, you will: Drive rapid experimentation on front-end UX and API behavior: prototypes, A/B-friendly designs, incremental rollouts, and clear success metrics. Own and evolve REST/HTTP APIs (contracts, versioning, performance, observability) and partner with experience teams on integration patterns. Lead Agent AI and developer-experience initiatives: evaluate and adopt AI coding tools, design agents and MCP servers/tools that fit SDLC and production guardrails. Collaborate with product managers, designers, engineers, and stakeholders to prioritize high-impact changes and unblock delivery. Develop and execute a technical roadmap that increases delivery speed and unlocks new capabilities (feature flags, CI/CD, testing strategy). Be accountable for quality, usability, and performance of solutions you influence or deliver. Improve processes and standards within and across teams (reviews, incidents, postmortems, documentation). Contribute to cost, capacity, and operational discussions where they affect architecture and delivery. You will work with a modern stack that may include object-oriented backends (e.g. Java, .NET), React front ends, Node services, SQL/NoSQL data stores, containers (Docker/Kubernetes), and cloud services (e.g. Azure). Exact languages are less important than depth in OO design and ability to move across the stack. Qualifications Demonstrated ability to design and run experiments (hypothesis, metrics, rollout/rollback) and influence product and engineering direction. Strong track record shipping user-visible UX improvements and API/platform changes in production. Experience with Agent AI in engineering: LLM-assisted development, building or integrating agents, MCP (or similar tool/protocol) design, prompts/guardrails, and safe patterns for production adjacency. Solid foundation in CS fundamentals (data structures, algorithms, distributed systems basics). Proficiency in object-oriented languages such as Java and/or .NET (C#); comfort reading and contributing across large codebases without being tied to one language. Hands-on experience with React and Node.js (or comparable SPA + JS/TS server ecosystem). Experience with microservices, extensible REST APIs, and architecture/design patterns (reliability, scaling, evolutionary design). Familiarity with continuous delivery, infrastructure as code, and SDLC tooling (source control, build/deploy, task tracking, observability). Experience with automated testing (unit, integration, end-to-end) and production monitoring/performance analysis. Ability to thrive in a fast-paced, high-ownership environment and communicate clearly with technical and non-technical partners. Bonus: experience transferring research or spikes into production; publications or internal tech leadership are a plus, not required. Experience 5+ years professional software development, with meaningful ownership of APIs, web experiences, or platform work (not limited to a single specialty). 3+ years influencing architecture and design across teams or domains. 3+ years with modern frameworks and open-source ecosystems in production. 4+ years with cloud platforms (Azure, AWS, GCP, or equivalent). 5+ years in large-scale, mission-critical environments preferred. 2+ years with AI-assisted development, agents, or integration tooling (MCP, plugins, internal copilots, etc.) preferred. Education Bachelor's degree in Computer Science, Information Systems, or equivalent education or work expe",
+      "posted_at": "2026-12-17T11:00:15+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797505215",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-17T12:10:25.662410+00:00",
+      "first_seen_at": "2026-12-17T12:10:25.662410+00:00",
+      "last_checked_at": "2026-12-17T12:10:41.714515+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "senior",
+      "salary_min": 75000,
+      "salary_max": 230000,
+      "salary_currency": "USD",
+      "match_score": 56,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: react (+12)",
+        "Skill: rest api (+4)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.17,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_agsi_2026-7854-software-engineer-mid-shift": {
+      "fingerprint": "himalayas::hm_agsi_2026-7854-software-engineer-mid-shift",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_agsi_2026-7854-software-engineer-mid-shift",
+      "url": "https://himalayas.app/companies/agsi/jobs/2026-7854-software-engineer-mid-shift",
+      "source_job_url": "https://himalayas.app/companies/agsi/jobs/2026-7854-software-engineer-mid-shift",
+      "apply_url": "https://himalayas.app/companies/agsi/jobs/2026-7854-software-engineer-mid-shift",
+      "title": "2026-7854 Software Engineer (Mid Shift)",
+      "company": "Arch Global Services (Philippines) Inc.",
+      "location": "Philippines",
+      "work_location": "Philippines",
+      "description": "Categories: Developer, Software Engineer, Backend Engineering, Cloud Engineer, API Development, Analytics Engineering\n\nSchedule: Mid Shift The Position: The Software Engineer will play a critical role in the design, development, and operationalization of predictive analytics platforms and analytical applications supporting enterprise-wide insurance analytics initiatives.\n\nSchedule: Mid Shift The Position: The Software Engineer will play a critical role in the design, development, and operationalization of predictive analytics platforms and analytical applications supporting enterprise-wide insurance analytics initiatives. This role sits within the Strategic Analytics function and is responsible not only for hands-on engineering delivery, but also for technical leadership, solution design, code quality governance, and cross-functional collaboration with data scientists, actuaries, product owners, and business stakeholders across global teams. The position requires deep expertise in Python-based backend development, API-driven architectures, and Azure cloud services, with the ability to guide technical decisions in a fast-evolving analytics and cloud environment. The Software Engineer is expected to mentor engineers, influence architectural direction, and ensure production stability of analytics-enabled applications. Job Responsibilities: Technical Leadership & Architecture Serve as a technical lead for analytics-enabled applications, APIs, and backend services supporting predictive models and analytical tools. Contribute to solution architecture, design standards, and best practices for scalable, cloud-native analytics platforms. Evaluate, recommend, and implement new technologies and frameworks aligned with Azure and analytics modernization initiatives. Ensure adherence to secure coding standards, performance benchmarks, and enterprise engineering guidelines. Software Development & Engineering Design, develop, and maintain Python-based backend services supporting analytical models and data-driven applications. Lead the development and integration of RESTful APIs, ensuring reliability, scalability, and test coverage. Build and support applications leveraging Azure Functions, Azure Container Apps, Blob Storage, and Azure SQL. Ensure high-quality code through code reviews, unit testing, and technical documentation. DevOps, Cloud & Automation Lead and improve CI/CD pipelines using Azure DevOps to enable automated testing, deployment, and monitoring. Collaborate with DevOps and platform teams to optimize cloud resource utilization, cost efficiency, and system resilience. Support production releases, incident response, root-cause analysis, and continuous improvement initiatives. Application Support & Operations Provide Level 3 application support for analytics platforms, including issue investigation, resolution, and post-incident reviews. Proactively identify risks and performance bottlenecks and escalate critical issues when required. Partner with business and analytics stakeholders to ensure solutions meet functional and operational requirements. Collaboration & People Development Mentor and coach junior and mid-level engineers, fostering technical growth and engineering discipline. Work closely with data scientists, actuaries, product owners, and global technology teams to translate analytical requirements into production-ready solutions. Act as a technical point of contact for analytics engineering initiatives within the region. Required Skills: 8–12 years of professional experience in software engineering, backend development, or analytics platforms Strong, hands-on expertise in Python development for enterprise-grade applications Proven experience building and consuming RESTful APIs Experience with cloud-native and serverless architectures, preferably in Microsoft Azure Solid experience with SQL and data warehouse platforms (Azure SQL, Snowflake, or equivalent) Demonstrated experience supporting production systems and user-facing applications Strong analytical, problem-solving, and debugging skills Excellent communication skills, with the ability to collaborate across technical and non-technical teams Technical Skills: Required (R) / Optional (O) Python R Application Development and Support Experience R API Development (REST) R Cloud/Container/Serverless Technologies R Azure Functions, Container Apps, Storage, SQL R CI/CD (Azure DevOps or equivalent) R Unit Testing & Code Quality Practices R Design & Architecture O Monitoring Tools (Dynatrace, Splunk, Azure Insights) O Bachelor’s degree in Computer Science, Information Technology, Data Analytics, or a related field Equivalent professional experience may be considered in lieu of formal education AGSI was incorporated in April 2016. We are committed to supporting the goals of Arch divisions through exceptional service delivery. We pride ourselves on maintaining flexibility and responsiveness to adapt to business unit and industry demands while focusing on so",
+      "posted_at": "2026-12-17T10:59:59+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797505199",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-17T12:10:25.663417+00:00",
+      "first_seen_at": "2026-12-17T12:10:25.663417+00:00",
+      "last_checked_at": "2026-12-17T12:10:41.714515+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.18,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_imagine-pediatrics_principal-software-engineer": {
+      "fingerprint": "himalayas::hm_imagine-pediatrics_principal-software-engineer",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_imagine-pediatrics_principal-software-engineer",
+      "url": "https://himalayas.app/companies/imagine-pediatrics/jobs/principal-software-engineer",
+      "source_job_url": "https://himalayas.app/companies/imagine-pediatrics/jobs/principal-software-engineer",
+      "apply_url": "https://himalayas.app/companies/imagine-pediatrics/jobs/principal-software-engineer",
+      "title": "Principal Software Engineer",
+      "company": "Imagine Pediatrics",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Developer, Principal Software Engineer, Software Engineer, Technical Architecture, Fullstack Development, Healthcare Technology\n\nWho We Are Imagine Pediatrics is a tech enabled, pediatrician led medical group reimagining care for children with special health care needs.\n\nWho We Are Imagine Pediatrics is a tech enabled, pediatrician led medical group reimagining care for children with special health care needs. We deliver 24/7 virtual first and in home medical, behavioral, and social care, working alongside families, providers, and health plans to break down barriers to quality care. We do not replace existing care teams; we enhance them, providing an extra layer of support with compassion, creativity, and an unwavering commitment to children with medical complexity. What You'll Do As Principal Software Engineer with Imagine Pediatrics , you will shape technical strategy across engineering, serving as a trusted technical advisor to engineering leadership. You will operate cross-team, explore early-stage ideas before they’re resourced, and enable teams to raise the bar on how we build our digital product suite for our clinical team and our members. You will report to a Director-level or above engineering leader. You will: Lead the solutioning, planning, and execution of long-term technical strategy, translating business and clinical goals into a technical vision for the organization Define architectural standards and drive long-term architectural strategy across the organization Act as a trusted technical advisor to engineering leadership and executives, shaping strategy and presenting recommendations to VPs and the CTO Explore early-stage ideas and proofs of concept to de-risk future initiatives before they are staffed or scoped Coach and support the design and development of complex systems and products used across teams, and mentor senior and staff+ engineers Drive tech-wide collaboration, knowledge-sharing, and craftsmanship practices, modeling strong inter-team collaboration across the organization Drive innovation in your technical domain and ensure the successful delivery of complex, cross-org projects with company-wide impact Championing AI adoption across engineering and products Advocate for engineers to leadership while aligning technical decisions with business priorities Participate in an on-call rotation, providing senior technical support for production incidents across systems Be an effective communicator, translating complex technical concepts for non-technical stakeholders, including clinical, product, and business leaders Partner cross-functionally with product, clinical, and business stakeholders to understand goals and translate them into technical architecture and requirements Have a data-driven, iterative approach to building products, and estimate technical scope and timelines for large, cross-team initiatives Produce technical solutions that satisfy business requirements with a focus on scalability, stability, efficiency, maintainability and extensibility, using modern & stable technologies Shape the organization's learning culture and long-term engineering process strategy, and demonstrate executive-level composure in high-stakes, ambiguous situations About You A visionary technologist with deep experience in systems, architecture, and design; a systems thinker who specializes in solving highly technical and complex problems A track record of setting technical strategy and driving alignment across multiple engineering teams Experience defining architectural standards and mentoring engineers Deep understanding and experience with front end applications, APIs, and back-end services Strong hands-on experience with React Experience delivering mobile, digital products to the Apple and Google Play app store; experience developing in React Native is a plus Strong understanding of all layers of a Web and Mobile solution Experience using AI as a transformative technology Experience hosting application services on AWS Experience in healthcare or another highly regulated industry Strong collaboration and coaching skills, with demonstrated success developing other engineers Excellent communication skills, with the ability to translate technical ideas for non-technical audiences, including executive stakeholders Comfort operating in ambiguity, exploring early-stage ideas without well-defined requirements Willingness to participate in an on-call rotation Experience working in a fast-paced, hypergrowth, collaborative environment What We Offer (Benefits + Perks) The role offers a base salary range of $200,000 - $220,000 in addition to an annual bonus incentive, competitive company benefits package, and eligibility to participate in an employee equity purchase program (as applicable). When determining compensation, we analyze and carefully consider several factors including job-related knowledge, skills and experience. These considerations may cause your compensation to vary. We provide t",
+      "posted_at": "2026-12-17T09:52:45+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797501165",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-17T12:10:33.654146+00:00",
+      "first_seen_at": "2026-12-17T12:10:33.654146+00:00",
+      "last_checked_at": "2026-12-17T12:10:41.714515+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "lead",
+      "salary_min": 200000,
+      "salary_max": 220000,
+      "salary_currency": "USD",
+      "match_score": 52,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: react (+12)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 2.3,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "devto_hiring::should-you-hire-nextjs-developers-or-go-with-an-agency-9gk": {
+      "fingerprint": "devto_hiring::should-you-hire-nextjs-developers-or-go-with-an-agency-9gk",
+      "source": "devto_hiring",
+      "source_name": "RSS Job Feeds",
+      "source_id": "should-you-hire-nextjs-developers-or-go-with-an-agency-9gk",
+      "url": "https://dev.to/devang_chavda_641057d210b/should-you-hire-nextjs-developers-or-go-with-an-agency-9gk",
+      "source_job_url": "https://dev.to/devang_chavda_641057d210b/should-you-hire-nextjs-developers-or-go-with-an-agency-9gk",
+      "apply_url": "",
+      "title": "Should You Hire Next.js Developers or Go With an Agency?",
+      "company": "",
+      "location": "Remote",
+      "work_location": "Remote",
+      "description": "<p>This question gets answered badly all the time, usually because people frame it as cheap versus expensive. That framing hides the real variable, which is risk. Who carries it, how much of it there is, and what happens when something breaks at 11pm before a launch.</p>\n\n<p>Let's work through it properly. If you want a shortlist of providers to weigh against the individual route, this list of <a href=\"https://www.webcluesinfotech.com/next-js-development-companies/\" rel=\"noopener noreferrer\"><strong>top Next.js development companies</strong></a> gives you a starting point. The framework below applies whether you <strong>hire Next.js developers</strong> directly or sign with an agency.</p>\n\n<h2>\n  \n  \n  <strong>The Short Answer</strong>\n</h2>\n\n<p>Hire individual Next.js developers when your scope is clear, your project is small to medium, and you have someone internally who can direct technical work. Go with an agency when you need several skills at once, when the project can't stall if one person is sick, or when nobody in-house can review code and make architecture calls. The deciding factor is usually who on your side can manage the work, not the hourly rate.</p>\n\n<h2>\n  \n  \n  <strong>The Four Questions That Decide It</strong>\n</h2>\n\n<p>Before comparing prices, answer these honestly.</p>\n\n<p><strong>1. Who reviews the work?</strong> If you have a technical lead who can read a pull request and spot a bad decision, individual developers become much safer. If nobody can, an agency's internal review process is doing work you'd otherwise pay for twice.</p>\n\n<p><strong>2. What happens if your developer disappears for two weeks?</strong> Illness, family emergency, a better offer. If that would stop your project dead, you're carrying risk that an agency normally absorbs.</p>\n\n<p><strong>3. How many skills does this need?</strong> Next.js work often touches design, back-end APIs, infrastructure and testing. One person who's strong at all four is rare and expensive. Two or three specialists part-time can be cheaper than one generalist full-time.</p>\n\n<p><strong>4. Is the scope stable?</strong> A well-defined build suits individual hires. A product still finding its shape benefits from a team that can shift focus without renegotiating every time.</p>\n\n<h2>\n  \n  \n  <strong>Where Individual Developers Win</strong>\n</h2>\n\n<p>They're a good fit when:</p>\n\n<ul>\n<li>The project is a defined build with clear requirements.\n</li>\n<li>You already have internal engineering that can guide the work.\n</li>\n<li>Budget is tight and you can accept slower delivery.\n</li>\n<li>You want direct communication without an account manager in between.\n</li>\n<li>The work will continue past launch, so one person building context pays off.</li>\n</ul>\n\n<p>The quiet advantage people miss: a single developer who stays with your product for a year understands it better than any agency team rotating through. Continuity is worth real money.</p>\n\n<h2>\n  \n  \n  <strong>Where Agencies Win</strong>\n</h2>\n\n<p>They're a better fit when:</p>\n\n<ul>\n<li>You need design, front-end, back-end and testing together.\n</li>\n<li>The deadline is fixed and you can't absorb delays.\n</li>\n<li>Nobody internally can judge technical quality.\n</li>\n<li>You want someone accountable for the whole outcome, not just their part.\n</li>\n<li>The project touches payments, personal data or compliance, where mistakes get expensive.</li>\n</ul>\n\n<p>Agencies also tend to have seen your problem before. That pattern recognition saves weeks on architecture decisions, particularly around rendering strategy, which is where a lot of <strong>Next.js development services</strong> quietly go wrong.</p>\n\n<h2>\n  \n  \n  <strong>The Cost Comparison Nobody Shows You</strong>\n</h2>\n\n<p>Hourly rates are the visible number. These are the invisible ones:</p>\n\n<div class=\"table-wrapper-paragraph\"><table>\n<thead>\n<tr>\n<th>What you're comparing</th>\n<th>Individual developer</th>\n<th>Agency</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Hourly or monthly rate</td>\n<td>Lower</td>\n<td>Higher</td>\n</tr>\n<tr>\n<td>Your management time</td>\n<td>High</td>\n<td>Low to moderate</td>\n</tr>\n<tr>\n<td>Cover when someone is away</td>\n<td>None</td>\n<td>Usually included</td>\n</tr>\n<tr>\n<td>Code review and QA</td>\n<td>You arrange it</td>\n<td>Usually included</td>\n</tr>\n<tr>\n<td>Risk if the project stalls</td>\n<td>Yours</td>\n<td>Shared</td>\n</tr>\n</tbody>\n</table></div>\n\n<p>A developer at half an agency's rate isn't half the cost if you spend ten hours a week managing them and hire a separate reviewer. Work out the full number before deciding.</p>\n\n<h2>\n  \n  \n  <strong>The Hybrid Route Most People Skip</strong>\n</h2>\n\n<p>You don't have to pick one. Common combinations that work:</p>\n\n<ul>\n<li>\n<strong>Agency for the foundation, individual for the long run.</strong> Let an agency build the architecture and first release, then hand maintenance to a developer you hire directly.\n</li>\n<li>\n<strong>Individual developer plus a fractional reviewer.",
+      "posted_at": "2026-12-17T06:32:26+00:00",
+      "updated_at": "2026-12-17T06:32:26+00:00",
+      "source_timestamp_raw": "Thu, 17 Dec 2026 06:32:26 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-17T12:12:40.145137+00:00",
+      "first_seen_at": "2026-12-17T12:12:40.145137+00:00",
+      "last_checked_at": "2026-12-17T12:12:40.703720+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "unknown",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Eligibility unverified for applicants residing in Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 71,
+      "match_reasons": [
+        "Title matches frontend role: 'next.js'",
+        "Skill: aria (+6)",
+        "Skill: next.js (+10)",
+        "Eligibility unverified for Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 5.67,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
     }
   },
   "source_runs": [
+    {
+      "source": "hays_uae",
+      "success": false,
+      "jobs_found": 0,
+      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
+      "checked_at": "2026-12-17T12:13:09.300728+00:00"
+    },
+    {
+      "source": "prism_digital",
+      "success": true,
+      "jobs_found": 12,
+      "error": "",
+      "checked_at": "2026-12-17T12:13:09.224619+00:00"
+    },
+    {
+      "source": "sawatech",
+      "success": true,
+      "jobs_found": 7,
+      "error": "",
+      "checked_at": "2026-12-17T12:12:42.154400+00:00"
+    },
+    {
+      "source": "email_alerts",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:12:40.788370+00:00"
+    },
+    {
+      "source": "rss_feeds",
+      "success": true,
+      "jobs_found": 109,
+      "error": "",
+      "checked_at": "2026-12-17T12:12:40.703696+00:00"
+    },
+    {
+      "source": "workday",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:12:39.780633+00:00"
+    },
+    {
+      "source": "personio",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:12:39.587668+00:00"
+    },
+    {
+      "source": "recruitee",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:12:37.348962+00:00"
+    },
+    {
+      "source": "ycombinator",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:12:33.799541+00:00"
+    },
+    {
+      "source": "dynamitejobs",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:12:33.685051+00:00"
+    },
+    {
+      "source": "wellfound",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:12:33.105854+00:00"
+    },
+    {
+      "source": "workable",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:12:32.696303+00:00"
+    },
+    {
+      "source": "smartrecruiters",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:12:32.636079+00:00"
+    },
+    {
+      "source": "ashby",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:12:32.517239+00:00"
+    },
+    {
+      "source": "lever",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:12:32.445243+00:00"
+    },
+    {
+      "source": "greenhouse",
+      "success": true,
+      "jobs_found": 649,
+      "error": "",
+      "checked_at": "2026-12-17T12:11:53.005331+00:00"
+    },
+    {
+      "source": "linkedin",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:11:18.799825+00:00"
+    },
+    {
+      "source": "jooble",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:11:18.799760+00:00"
+    },
+    {
+      "source": "mmcy_tech",
+      "success": true,
+      "jobs_found": 18,
+      "error": "",
+      "checked_at": "2026-12-17T12:11:18.799384+00:00"
+    },
+    {
+      "source": "himalayas",
+      "success": true,
+      "jobs_found": 180,
+      "error": "",
+      "checked_at": "2026-12-17T12:10:41.714493+00:00"
+    },
+    {
+      "source": "workingnomads",
+      "success": true,
+      "jobs_found": 1,
+      "error": "",
+      "checked_at": "2026-12-17T12:10:25.448527+00:00"
+    },
+    {
+      "source": "jobicy",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:10:20.950056+00:00"
+    },
+    {
+      "source": "weworkremotely",
+      "success": true,
+      "jobs_found": 494,
+      "error": "",
+      "checked_at": "2026-12-17T12:10:20.848278+00:00"
+    },
+    {
+      "source": "remotive",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-17T12:10:19.202385+00:00"
+    },
+    {
+      "source": "remoteok",
+      "success": true,
+      "jobs_found": 100,
+      "error": "",
+      "checked_at": "2026-12-17T12:10:19.109687+00:00"
+    },
     {
       "source": "hays_uae",
       "success": false,
@@ -32751,181 +33127,6 @@
       "jobs_found": 99,
       "error": "",
       "checked_at": "2026-12-06T14:57:35.029635+00:00"
-    },
-    {
-      "source": "hays_uae",
-      "success": false,
-      "jobs_found": 0,
-      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
-      "checked_at": "2026-12-06T05:08:47.579327+00:00"
-    },
-    {
-      "source": "prism_digital",
-      "success": true,
-      "jobs_found": 12,
-      "error": "",
-      "checked_at": "2026-12-06T05:08:47.518049+00:00"
-    },
-    {
-      "source": "sawatech",
-      "success": true,
-      "jobs_found": 7,
-      "error": "",
-      "checked_at": "2026-12-06T05:08:20.670913+00:00"
-    },
-    {
-      "source": "email_alerts",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:08:19.519667+00:00"
-    },
-    {
-      "source": "rss_feeds",
-      "success": true,
-      "jobs_found": 101,
-      "error": "",
-      "checked_at": "2026-12-06T05:08:19.416150+00:00"
-    },
-    {
-      "source": "workday",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:08:16.891823+00:00"
-    },
-    {
-      "source": "personio",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:08:16.795310+00:00"
-    },
-    {
-      "source": "recruitee",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:08:14.208117+00:00"
-    },
-    {
-      "source": "ycombinator",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:08:11.954604+00:00"
-    },
-    {
-      "source": "dynamitejobs",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:08:11.876566+00:00"
-    },
-    {
-      "source": "wellfound",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:08:10.885589+00:00"
-    },
-    {
-      "source": "workable",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:08:10.654667+00:00"
-    },
-    {
-      "source": "smartrecruiters",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:08:10.588354+00:00"
-    },
-    {
-      "source": "ashby",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:08:10.538127+00:00"
-    },
-    {
-      "source": "lever",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:08:10.472305+00:00"
-    },
-    {
-      "source": "greenhouse",
-      "success": true,
-      "jobs_found": 594,
-      "error": "",
-      "checked_at": "2026-12-06T05:07:36.399800+00:00"
-    },
-    {
-      "source": "linkedin",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:07:02.187114+00:00"
-    },
-    {
-      "source": "jooble",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:07:02.187010+00:00"
-    },
-    {
-      "source": "mmcy_tech",
-      "success": true,
-      "jobs_found": 15,
-      "error": "",
-      "checked_at": "2026-12-06T05:07:02.186455+00:00"
-    },
-    {
-      "source": "himalayas",
-      "success": true,
-      "jobs_found": 180,
-      "error": "",
-      "checked_at": "2026-12-06T05:06:30.797244+00:00"
-    },
-    {
-      "source": "workingnomads",
-      "success": true,
-      "jobs_found": 1,
-      "error": "",
-      "checked_at": "2026-12-06T05:06:14.478485+00:00"
-    },
-    {
-      "source": "jobicy",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:06:10.320632+00:00"
-    },
-    {
-      "source": "weworkremotely",
-      "success": true,
-      "jobs_found": 460,
-      "error": "",
-      "checked_at": "2026-12-06T05:06:09.904095+00:00"
-    },
-    {
-      "source": "remotive",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-06T05:06:05.901527+00:00"
-    },
-    {
-      "source": "remoteok",
-      "success": true,
-      "jobs_found": 99,
-      "error": "",
-      "checked_at": "2026-12-06T05:06:05.818959+00:00"
     }
   ],
   "recent_exclusions": [
@@ -32936,8 +33137,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T13:33:09.579Z",
       "posted_at": "2025-07-13T13:33:09.579000+00:00",
-      "detected_at": "2026-12-17T04:08:01.168941+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12518.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:13:09.224458+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12526.7h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -32946,8 +33147,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:24:34.456Z",
       "posted_at": "2025-07-13T14:24:34.456000+00:00",
-      "detected_at": "2026-12-17T04:07:59.163386+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12517.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:13:07.078948+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12525.8h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -32956,8 +33157,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:28:30.976Z",
       "posted_at": "2025-07-13T14:28:30.976000+00:00",
-      "detected_at": "2026-12-17T04:07:57.121490+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12517.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:13:05.237411+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12525.7h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -32966,8 +33167,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:43:38.360Z",
       "posted_at": "2025-07-14T12:43:38.360000+00:00",
-      "detected_at": "2026-12-17T04:07:55.116140+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12495.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:13:03.079272+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12503.5h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -32976,8 +33177,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:52:59.737Z",
       "posted_at": "2025-07-14T12:52:59.737000+00:00",
-      "detected_at": "2026-12-17T04:07:53.112339+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12495.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:13:01.020424+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12503.3h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -32986,8 +33187,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:16:19.904Z",
       "posted_at": "2025-07-14T13:16:19.904000+00:00",
-      "detected_at": "2026-12-17T04:07:51.134363+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12494.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:59.088227+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12502.9h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -32996,8 +33197,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:19:08.728Z",
       "posted_at": "2025-07-14T13:19:08.728000+00:00",
-      "detected_at": "2026-12-17T04:07:49.054864+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12494.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:57.058754+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12502.9h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -33006,8 +33207,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:38:12.008Z",
       "posted_at": "2025-07-14T13:38:12.008000+00:00",
-      "detected_at": "2026-12-17T04:07:47.078293+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12494.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:55.057519+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12502.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -33016,8 +33217,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:46:19.605Z",
       "posted_at": "2025-07-14T13:46:19.605000+00:00",
-      "detected_at": "2026-12-17T04:07:45.022231+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12494.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:53.104258+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12502.4h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -33026,8 +33227,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:53:23.456Z",
       "posted_at": "2025-07-14T13:53:23.456000+00:00",
-      "detected_at": "2026-12-17T04:07:43.142823+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12494.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:51.088386+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12502.3h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -33036,8 +33237,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:56:35.352Z",
       "posted_at": "2025-07-14T13:56:35.352000+00:00",
-      "detected_at": "2026-12-17T04:07:41.138496+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12494.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:49.147725+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12502.3h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -33046,8 +33247,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-09-16T05:43:39.124Z",
       "posted_at": "2025-09-16T05:43:39.124000+00:00",
-      "detected_at": "2026-12-17T04:07:39.139951+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 10966.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:47.357218+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 10974.5h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -33056,8 +33257,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 07:56:08 +0000",
       "posted_at": "2024-07-18T07:56:08+00:00",
-      "detected_at": "2026-12-17T04:07:34.387870+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21164.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:42.154284+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21172.3h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -33066,8 +33267,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:01:01 +0000",
       "posted_at": "2024-07-18T08:01:01+00:00",
-      "detected_at": "2026-12-17T04:07:34.387674+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21164.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:42.154124+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21172.2h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -33076,8 +33277,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:02:25 +0000",
       "posted_at": "2024-07-18T08:02:25+00:00",
-      "detected_at": "2026-12-17T04:07:34.387484+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21164.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:42.153964+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21172.2h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -33086,8 +33287,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:03:54 +0000",
       "posted_at": "2024-07-18T08:03:54+00:00",
-      "detected_at": "2026-12-17T04:07:34.387292+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21164.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:42.153800+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21172.1h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -33096,8 +33297,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:05:16 +0000",
       "posted_at": "2024-07-18T08:05:16+00:00",
-      "detected_at": "2026-12-17T04:07:34.387091+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21164.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:42.153624+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21172.1h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -33106,8 +33307,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:07:16 +0000",
       "posted_at": "2024-07-18T08:07:16+00:00",
-      "detected_at": "2026-12-17T04:07:34.386871+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21164.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:42.153433+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21172.1h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -33116,8 +33317,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Sat, 12 Apr 2025 20:10:05 +0000",
       "posted_at": "2025-04-12T20:10:05+00:00",
-      "detected_at": "2026-12-17T04:07:34.386645+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 14720.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:42.153221+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 14728.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33126,8 +33327,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 06:00:50 +0000",
       "posted_at": "2026-11-20T06:00:50+00:00",
-      "detected_at": "2026-12-17T04:07:32.498524+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 646.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.504788+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 654.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33136,8 +33337,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 18:32:19 +0000",
       "posted_at": "2026-11-20T18:32:19+00:00",
-      "detected_at": "2026-12-17T04:07:32.498397+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 633.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.504681+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 641.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33146,8 +33347,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 20 Nov 2026 18:32:29 +0000",
       "posted_at": "2026-11-20T18:32:29+00:00",
-      "detected_at": "2026-12-17T04:07:32.498269+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 633.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.504567+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 641.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33156,8 +33357,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 21 Nov 2026 06:03:00 +0000",
       "posted_at": "2026-11-21T06:03:00+00:00",
-      "detected_at": "2026-12-17T04:07:32.498140+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 622.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.504458+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 630.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33166,8 +33367,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 06:02:29 +0000",
       "posted_at": "2026-11-22T06:02:29+00:00",
-      "detected_at": "2026-12-17T04:07:32.498008+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 598.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.504349+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 606.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33176,8 +33377,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 06:02:33 +0000",
       "posted_at": "2026-11-22T06:02:33+00:00",
-      "detected_at": "2026-12-17T04:07:32.497867+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 598.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.504241+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 606.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33186,8 +33387,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:31:25 +0000",
       "posted_at": "2026-11-22T18:31:25+00:00",
-      "detected_at": "2026-12-17T04:07:32.497734+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 585.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.504136+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 593.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33196,8 +33397,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:32:04 +0000",
       "posted_at": "2026-11-22T18:32:04+00:00",
-      "detected_at": "2026-12-17T04:07:32.497597+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 585.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.504029+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 593.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33206,8 +33407,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 06:00:57 +0000",
       "posted_at": "2026-11-23T06:00:57+00:00",
-      "detected_at": "2026-12-17T04:07:32.497449+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 574.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.503919+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 582.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33216,8 +33417,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 18:30:56 +0000",
       "posted_at": "2026-11-23T18:30:56+00:00",
-      "detected_at": "2026-12-17T04:07:32.497318+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 561.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.503811+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 569.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33226,8 +33427,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 18:32:28 +0000",
       "posted_at": "2026-11-23T18:32:28+00:00",
-      "detected_at": "2026-12-17T04:07:32.497189+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 561.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.503706+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 569.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33236,8 +33437,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-12-17T04:07:32.497060+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 526.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.503598+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 534.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33246,8 +33447,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-12-17T04:07:32.496913+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 526.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.503480+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 534.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33256,8 +33457,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:45 +0000",
       "posted_at": "2026-11-25T06:02:45+00:00",
-      "detected_at": "2026-12-17T04:07:32.496786+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 526.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.503371+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 534.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33266,8 +33467,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 18:32:43 +0000",
       "posted_at": "2026-11-25T18:32:43+00:00",
-      "detected_at": "2026-12-17T04:07:32.496659+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 513.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.503264+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 521.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33276,8 +33477,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-12-17T04:07:32.496532+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 489.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.503158+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 497.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33286,8 +33487,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-12-17T04:07:32.496403+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 489.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.503052+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 497.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33296,8 +33497,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:31:59 +0000",
       "posted_at": "2026-11-27T18:31:59+00:00",
-      "detected_at": "2026-12-17T04:07:32.496276+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 465.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.502947+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 473.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33306,8 +33507,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:32:08 +0000",
       "posted_at": "2026-11-27T18:32:08+00:00",
-      "detected_at": "2026-12-17T04:07:32.496149+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 465.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.502841+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 473.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33316,8 +33517,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:46 +0000",
       "posted_at": "2026-11-28T06:00:46+00:00",
-      "detected_at": "2026-12-17T04:07:32.496021+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 454.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.502734+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 462.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33326,8 +33527,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
       "posted_at": "2026-11-28T06:00:59+00:00",
-      "detected_at": "2026-12-17T04:07:32.495877+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 454.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.502624+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 462.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33336,8 +33537,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
       "posted_at": "2026-11-28T06:00:59+00:00",
-      "detected_at": "2026-12-17T04:07:32.495751+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 454.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.502509+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 462.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33346,8 +33547,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 18:31:13 +0000",
       "posted_at": "2026-11-28T18:31:13+00:00",
-      "detected_at": "2026-12-17T04:07:32.495622+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 441.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.502400+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 449.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33356,8 +33557,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 06:01:44 +0000",
       "posted_at": "2026-11-29T06:01:44+00:00",
-      "detected_at": "2026-12-17T04:07:32.495494+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 430.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.502292+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 438.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33366,8 +33567,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:31:47 +0000",
       "posted_at": "2026-11-29T18:31:47+00:00",
-      "detected_at": "2026-12-17T04:07:32.495363+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 417.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.502182+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 425.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33376,8 +33577,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:31:55 +0000",
       "posted_at": "2026-11-29T18:31:55+00:00",
-      "detected_at": "2026-12-17T04:07:32.495225+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 417.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.502074+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 425.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33386,8 +33587,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:33:08 +0000",
       "posted_at": "2026-11-29T18:33:08+00:00",
-      "detected_at": "2026-12-17T04:07:32.495094+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 417.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.501965+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 425.7h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33396,8 +33597,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 30 Nov 2026 06:02:17 +0000",
       "posted_at": "2026-11-30T06:02:17+00:00",
-      "detected_at": "2026-12-17T04:07:32.494950+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 406.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.501854+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 414.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33406,8 +33607,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 30 Nov 2026 06:02:17 +0000",
       "posted_at": "2026-11-30T06:02:17+00:00",
-      "detected_at": "2026-12-17T04:07:32.494822+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 406.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.501746+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 414.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33416,8 +33617,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:01:15 +0000",
       "posted_at": "2026-12-01T06:01:15+00:00",
-      "detected_at": "2026-12-17T04:07:32.494690+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 382.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.501634+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 390.2h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -33426,8 +33627,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:01:53 +0000",
       "posted_at": "2026-12-01T06:01:53+00:00",
-      "detected_at": "2026-12-17T04:07:32.494559+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 382.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-17T12:12:40.501513+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 390.2h ago (exceeds 24h limit)"
     }
   ],
   "uae_sources": [
@@ -33452,7 +33653,7 @@
       "search_url": "https://ae.indeed.com/jobs?q={query}&l={location}&fromage=1",
       "mode": "email_or_manual",
       "reason": "Cloudflare 403 protection on web search; supported via Gmail Indeed job alert parser or manual search.",
-      "last_checked_at": "2026-12-17T04:07:32.754846+00:00",
+      "last_checked_at": "2026-12-17T12:12:40.788370+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -33504,7 +33705,7 @@
       "search_url": "https://www.linkedin.com/jobs/search/?keywords={query}&location={location}%2C%20United%20Arab%20Emirates&f_TPR=r86400",
       "mode": "email_or_manual",
       "reason": "robots.txt prohibits automated scraping; supported via Gmail LinkedIn alerts or 24h manual search.",
-      "last_checked_at": "2026-12-17T04:07:32.754846+00:00",
+      "last_checked_at": "2026-12-17T12:12:40.788370+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -33634,7 +33835,7 @@
       "search_url": "https://www.hays.ae/job-search?q={query}&location={location}",
       "mode": "automated",
       "reason": "Public job search + JSON-LD parser (strictly excludes date-only listings under 24h rule).",
-      "last_checked_at": "2026-12-17T04:08:01.328715+00:00",
+      "last_checked_at": "2026-12-17T12:13:09.300728+00:00",
       "last_success": false,
       "last_jobs_found": 0,
       "last_error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search"
@@ -33660,7 +33861,7 @@
       "search_url": "https://www.sawatech.com/careers/",
       "mode": "automated",
       "reason": "Permitted public RSS feed (/jobs/feed/) + JSON-LD JobPosting with verified UAE offset timestamp.",
-      "last_checked_at": "2026-12-17T04:07:34.388008+00:00",
+      "last_checked_at": "2026-12-17T12:12:42.154400+00:00",
       "last_success": true,
       "last_jobs_found": 7,
       "last_error": ""
@@ -33673,7 +33874,7 @@
       "search_url": "https://www.prism-me.com/careers",
       "mode": "automated",
       "reason": "Permitted Next.js __NEXT_DATA__ careers feed with verified UTC createdAt timestamps.",
-      "last_checked_at": "2026-12-17T04:08:01.169112+00:00",
+      "last_checked_at": "2026-12-17T12:13:09.224619+00:00",
       "last_success": true,
       "last_jobs_found": 12,
       "last_error": ""
