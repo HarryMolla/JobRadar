@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "last_updated": "2026-12-21T03:26:53.217047+00:00",
+  "last_updated": "2026-12-21T13:58:05.716996+00:00",
   "stats": {
-    "total_jobs": 668,
+    "total_jobs": 675,
     "total_notified": 0
   },
   "jobs": {
@@ -33037,9 +33037,535 @@
       "exclusion_reason": "",
       "notified": false,
       "application_status": "new"
+    },
+    "weworkremotely::nvidia-senior-software-engineer-fault-tolerant-quantum-computing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "fingerprint": "weworkremotely::nvidia-senior-software-engineer-fault-tolerant-quantum-computing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "nvidia-senior-software-engineer-fault-tolerant-quantum-computing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-fault-tolerant-quantum-computing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-fault-tolerant-quantum-computing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "apply_url": "",
+      "title": "Senior Software Engineer, Fault Tolerant Quantum Computing",
+      "company": "NVIDIA",
+      "location": "USA Only",
+      "work_location": "USA Only",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0156/3691/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> US, CA, Remote\n</p>\n\n<p>NVIDIA’s CUDA-Q Architecture and FTQC Development team is looking for a Senior Software Engineer to shape how we build and validate software for fault-tolerant quantum computing. We’re seeking strong C++ and Python skills, experience architecting complex software systems, and a research background in quantum error correction (QEC). You’ll be accountable for core components of the CUDA-Q fault-tolerant software platform from design through deployment. We’ll work with researchers and hardware partners to make QEC methods usable in simulation and on quantum systems. You’ll explore how AI models and agents can help us prototype and test software, and design representations that make QEC protocols easier to implement and verify. Where could new development tools help us move faster, and how would you test whether they improve the result? We’d love to hear from you!</p><br /><p><b>What You’ll Be Doing:</b></p><ul><li>Be accountable for bringing C++ and Python components through design, implementation, integration, release, and deployment. Diagnose and resolve issues in the workflows that use them.</li><li>Design APIs and representations that capture the details of QEC codes and protocols needed for simulation, hardware execution, and automated verification.</li><li>Explore how AI models and agents can help us prototype components, generate tests, and compare designs. Use independent checks to evaluate their outputs before we rely on them.</li><li>Work with researchers, compiler and runtime engineers, and hardware partners to validate implementations against reference models, simulations, or experimental data. Build reproducible benchmarks and end-to-end tests to measure logical error rates, latency, and throughput.</li></ul><br /><p><b>What we need to see:</b></p><ul><li>8+ years of experience in software engineering, with strong C++ and Python skills and hands-on experience designing, developing, and supporting software libraries or systems.</li><li>Strong software architecture and engineering skills, including modular design, API development, automated testing, performance analysis, and building scalable, testable software.</li><li>Research background in quantum error correction (QEC), with hands-on experience in QEC codes, syndrome extraction, decoding, or fault-tolerant protocols.</li><li>Proven ability to solve complex, open-ended technical problems, evaluate different approaches, and communicate technical trade-offs. </li><li>Degree in Computer Science, Physics, Applied Mathematics, Electrical Engineering, or a related field, or equivalent experience.<br /></li></ul><p><b>Ways to stand out from the crowd:</b></p><ul><li>Familiarity with AI models or agents in scientific software development, including validating outputs and measuring their impact.</li><li>Hands-on background integrating QEC software with quantum hardware or control systems, including real-time decoder performance and latency requirements.</li><li>Working knowledge of stabilizer simulation, detector error models, or logical error rate benchmarking.</li><li>Proficiency with CUDA, NVIDIA GPUs, high-performance scientific computing, or CUDA-Q, including contributions to open-source quantum computing or QEC software.</li><li>Understanding of intermediate representations for quantum or scientific software, including MLIR or LLVM.</li></ul><p></p><p></p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 172,500 USD – 338,000 USD.<div><div><div><div><div><div><div><p></p><p><span>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\">benefits</a>.</span></p><p></p></div></div></div></div></div></div></div>Applications for this job will be accepted at least until December 22, 2026.<p></p><p>This posting is for an existing vacancy.&nbsp;</p><p>NVIDIA uses AI tools in its recruiting processes.</p><p></p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.<p></p><p></p>\n\n<p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-fault-tolerant-quantum-computing?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-fault-tolerant-quantum-computing?utm_s",
+      "posted_at": "2026-12-21T12:01:44+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Mon, 21 Dec 2026 12:01:44 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T13:55:25.521875+00:00",
+      "first_seen_at": "2026-12-21T13:55:25.521875+00:00",
+      "last_checked_at": "2026-12-21T13:55:25.551758+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Restricted to specific countries/regions excluding Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.89,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::act-education-corp-lead-software-engineer-data-warehouse?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "fingerprint": "weworkremotely::act-education-corp-lead-software-engineer-data-warehouse?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "act-education-corp-lead-software-engineer-data-warehouse?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "url": "https://weworkremotely.com/remote-jobs/act-education-corp-lead-software-engineer-data-warehouse?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/act-education-corp-lead-software-engineer-data-warehouse?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "apply_url": "",
+      "title": "Lead Software Engineer - Data Warehouse",
+      "company": "ACT Education Corp.",
+      "location": "USA Only",
+      "work_location": "USA Only",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7751/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Iowa City, Iowa, United States\n    <br /><strong>URL:</strong> <a href=\"https://act.org\">https://act.org</a>\n</p>\n\n<p><strong>At ACT, Your Work Makes a Difference</strong></p>\n\n<p>Education has power – a power that changes lives forever. It creates opportunities that lift up individuals, their families, and sparks societal change that echoes through generations to come. From our grassroots we have fought the good fight for inclusivity in education, and we remain devoted to helping anyone who struggles to access that power. This is what matters to us and we must do better -- we’ve never been more sure of our purpose.</p>\n\n<p>ACT team members are part of an organization dedicated to a mission that has never been more important: Helping people achieve education and workplace success. Advancing that mission within our organization, by helping our team members achieve education and workplace success of their own, is core to our values. ACT values a diverse workplace and is committed to fostering an inclusive, equitable environment in which every team member has an equal opportunity to grow.</p>\n\n<p>We want our team members to have the well-being and confidence they need to do their best work, in an environment where both they and ACT thrive. To support this, our total rewards include company paid life insurance, medical, dental, vision, flexible health and dependent spending accounts, 401(k) retirement savings with company match, paid holidays, paid time off, and so much more. You can find a comprehensive list of our benefits <a href=\"https://www.act.org/content/dam/act/unsecured/documents/ACT%20Benefits%20Summary.pdf\">here</a>.</p>\n\n<p>We are seeking a <strong>Lead Software Engineer - Data Warehouse </strong>to help us fulfill that mission.</p>\n\n<p>The Lead Software Engineer for the Data Warehouse team is responsible for the design, development and support of the enterprise-wide Snowflake data warehouse and the web applications, APIs, and AWS serverless functions built around it. The job includes development in DBT, Airflow (using Cosmos), Python, Streamlit, REST APIs, and AWS Lambda, with Bitbucket for source control and Jenkins for builds. This role will participate in the Agile process and ensure product quality, robustness, scalability, and consistency.</p>\n\n<p>The finalist will be hired at the salary and level commensurate with their qualifications. <strong>For this position, we anticipate offering an annual salary in the range of $115,000 to $140,000. </strong>ACT manages salaries within the range based on relevant factors including skills, experience, and internal equity. This position is incentive eligible.</p>\n\n<p><strong>Location: </strong>This is a remote position, based in the United States.</p>\n\n<p><strong>What you will be working on:</strong></p>\n\n<ul>\n\t<li><span>Independently design flexible, scalable solutions, utilizing your skills in data structures, algorithms, and object oriented programming.</span></li>\n\t<li><span>Independently build, customize, deploy, and manage software in a continuous integration environment. This includes automated build, test and deployment infrastructure</span></li>\n\t<li><span>Design, build, and support Python-based Airflow DAGs, AWS Lambda functions, and Streamlit applications that deliver data and functionality to internal and external consumers</span></li>\n\t<li><span>Design, develop, document, and version secure REST APIs, including authentication, error handling, and monitoring</span></li>\n\t<li><span>Build, deploy, and operate serverless solutions on AWS (Lambda, API Gateway, S3, CloudWatch), including event-driven processing and operational support</span></li>\n\t<li><span>Design secure AI architectures with RBAC, masking policies, row/column-level security, and governance.</span></li>\n\t<li><span>Optimize Snowflake performance, storage, clustering, and cost.</span></li>\n\t<li><span>Provide production support for web applications, APIs, serverless functions, and data pipelines, including troubleshooting, root cause analysis, and performance tuning</span></li>\n\t<li><span>Proactively monitor product scalability, reliability, consistency, and performance</span></li>\n\t<li><span>Actively participate in design / architectural discussions, grooming user stories, sprint demos, and scrums in a Behavior-Driven Development (BDD) approach. Recommend changes to better serve our customers.</span></li>\n\t<li><span>Mentor and coach less experienced team members in technical areas </span></li>\n\t<li><span>Contribute to conversations about tool selection, organizational standards, best practices and process improvements</span></li>\n</ul>\n\n<p><strong>This could be the job for you if you have (minimum requirements):</strong></p>\n\n<ul>\n\t<li><span>A minimum of 7 years of progressive IT experience in soft",
+      "posted_at": "2026-12-21T11:48:00+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Mon, 21 Dec 2026 11:48:00 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T13:55:25.521966+00:00",
+      "first_seen_at": "2026-12-21T13:55:25.521966+00:00",
+      "last_checked_at": "2026-12-21T13:55:25.551758+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Restricted to specific countries/regions excluding Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "lead",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 55,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: html (+6)",
+        "Skill: graphql (+5)",
+        "Skill: rest api (+4)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 2.12,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_cision_senior-staff-software-engineer": {
+      "fingerprint": "himalayas::hm_cision_senior-staff-software-engineer",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_cision_senior-staff-software-engineer",
+      "url": "https://himalayas.app/companies/cision/jobs/senior-staff-software-engineer",
+      "source_job_url": "https://himalayas.app/companies/cision/jobs/senior-staff-software-engineer",
+      "apply_url": "https://himalayas.app/companies/cision/jobs/senior-staff-software-engineer",
+      "title": "Senior Staff Software Engineer",
+      "company": "Cision",
+      "location": "Bulgaria, Hungary",
+      "work_location": "Bulgaria, Hungary",
+      "description": "Categories: Developer, Software Engineer, Full Stack Engineer, Principal Software Engineer, Software Platform Engineer\n\nAt Cision, we believe in empowering every individual to make an impact.\n\nAt Cision , we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you'll thrive in an environment that champions curiosity, collaboration, and innovation, all while making meaningful contributions to the brands we accelerate. Join us in shaping the future of communication and building authentic connections that matter. Whether you're solving complex problems or driving bold innovations, your growth is our success, and together, we’ll create the conversations of tomorrow. Empower your impact at Cision . Be seen, be understood, be you. At Cision , we build software that supports large-scale, global enterprise infrastructure. Our teams enable platform, operations, and engineering groups with tools that improve visibility, reliability, automation, and decision-making across complex systems. We are looking for a Senior Staff Software Engineer to lead the design and delivery of internal platforms used by enterprise infrastructure teams. This is a senior individual contributor role for an engineer who thrives in ambiguity, works independently, and owns systems end-to-end—from architecture through production operations. You will operate as a technical leader within the team, influencing design decisions, setting engineering standards, and delivering high-impact solutions across backend services, data pipelines, and user-facing applications. What You’ll Do • Architect, build, and own full-stack software platforms supporting enterprise infrastructure and operations teams. • Lead the technical design of systems that ingest, process, analyze, and expose infrastructure and operational data at scale. • Develop backend services and APIs for data collection, enrichment, and querying. • Build and maintain web interfaces with advanced search, filtering, and usability tailored for technical users. • Design and implement ETL and data processing pipelines for structured and semi-structured data sources. • Ensure applications are fully containerized and production-ready using Docker and Kubernetes-based deployment models. • Act as a technical authority on system design, performance, reliability, and maintainability. • Collaborate with platform, infrastructure, security, and product stakeholders to shape solutions aligned with long-term platform strategy. • Set and uphold engineering best practices around testing, code quality, documentation, and operational readiness. • Review designs and code across the team, providing clear guidance and raising the overall technical bar. • Identify systemic issues, reduce technical debt, and proactively improve platform scalability and developer experience. What You’ll Bring • Experience as a Staff or Senior Full Stack Software Engineer working on complex, production systems. • Proven ability to operate independently in ambiguous problem spaces and drive solutions to completion. • Strong backend engineering experience, including API design and data-intensive services. • Experience building data-driven applications involving ingestion, transformation, and analysis. • Proficiency in one or more backend languages such as C#, Python, Go, or Java. • Strong SQL skills and experience with relational databases. • Hands-on experience with Docker and containerized application delivery. • Solid understanding of distributed systems fundamentals and cloud-native application design. • Experience working with CI/CD pipelines and modern software development workflows. • Excellent technical judgment, communication skills, and ability to influence without authority. Preferred Technical Experience • Experience designing and operating systems on Kubernetes. • Familiarity with PostgreSQL, MySQL, or similar databases. • Experience with ETL pipelines, analytics platforms, or operational data tooling. • Exposure to cloud platforms such as GCP or AWS. • Background building internal platforms or tools for infrastructure, SRE, DevOps, or platform engineering teams. • Understanding of observability, cost optimization, reliability engineering, or infrastructure automation. Education & Experience • Bachelor’s degree in Computer Science or a related field, or equivalent practical experience. • Typically 10+ years of professional software engineering experience, with demonstrated ownership of large or critical systems. Salary Range for this role - 65,000 - 75,000 Euros Annual Gross (if you are based in Bulgaria) and 24,000,000 - 26,000,000 HUF Annual Gross (if you are based in Hungary) Cision is the global leader in consumer and media intelligence, engagement, and communication solutions. We equip PR and corporate communications, marketing, and social media professionals with the tools they need",
+      "posted_at": "2026-12-21T12:58:59+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797857939",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T13:55:30.928893+00:00",
+      "first_seen_at": "2026-12-21T13:55:30.928893+00:00",
+      "last_checked_at": "2026-12-21T13:55:47.035970+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "lead",
+      "salary_min": 65000,
+      "salary_max": 75000,
+      "salary_currency": "EUR",
+      "match_score": 54,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: aria (+6)",
+        "Skill: social media (+8)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 0.95,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_coupa-software-inc_sr-software-engineer-11872": {
+      "fingerprint": "himalayas::hm_coupa-software-inc_sr-software-engineer-11872",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_coupa-software-inc_sr-software-engineer-11872",
+      "url": "https://himalayas.app/companies/coupa-software-inc/jobs/sr-software-engineer-11872",
+      "source_job_url": "https://himalayas.app/companies/coupa-software-inc/jobs/sr-software-engineer-11872",
+      "apply_url": "https://himalayas.app/companies/coupa-software-inc/jobs/sr-software-engineer-11872",
+      "title": "Sr Software Engineer -   11872",
+      "company": "Coupa Software, Inc.",
+      "location": "Poland",
+      "work_location": "Poland",
+      "description": "Categories: Developer, Software Engineer, Backend Engineer, Platform Engineer, Software Developer\n\nCoupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small.\n\nCoupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across a global network of 10M+ buyers and suppliers. We empower you with the ability to predict, prescribe, and automate smarter, more profitable business decisions to improve operating margins. Why join Coupa? Pioneering Technology: At Coupa, we're at the forefront of innovation, leveraging the latest technology to empower our customers with greater efficiency and visibility in their spend. Collaborative Culture: We value collaboration and teamwork, and our culture is driven by transparency, openness, and a shared commitment to excellence. Global Impact: Join a company where your work has a global, measurable impact on our clients, the business, and each other. Learn more on Life at Coupa blog and hear from our employees about their experiences working at Coupa. The Impact of Sr Software Engineer to Coupa: At a technical level your development team will offer application and infrastructure support for customer environments. You’ll have the opportunity to collaborate across software products with engineers all over the company and globe to plan and deploy product releases What You’ll Do Being a hands-on contributor is a key responsibility in this role Design, develop, maintain, and scale Coupa’s platform systems and services Participate in operational design and code review Architect and develop reusable microservices and other Platform components Develop frameworks for standardizing and enabling data flows via APIs, files, message queues Advocate best practices (unit/automation testing, code reviews, code quality, etc.) Engage with other teams to make platform components simpler to deploy and operate A good team player, works and communicates well with others Find creative, elegant and maintainable solutions to complex problems Continually look for opportunities to improve our platform, process and business What You Will Bring to Coupa Minimum of 4-5 years of software development experience Expertise in one or more of the following programming languages: Ruby, Go preferably but will also consider Java Experience with modern MVC web framework like Ruby on Rails is highly preferred Proven understanding of software development best practices and design patterns Experience with RESTful API development Experience with high-throughput message queueing systems (Kafka/Resque/etc) Experience with building micro services in languages like Golang or Java Experience with cloud native architecture and technologies like Kubernetes, EC2 etc. Experience working in an agile environment that follows Scrum or other agile methodologies Experience working with SQL and NoSQL databases, including MySQL, Redis, MongoDB Self-motivated, go-getter, passion for learning, strong communication skills Bachelor's degree in Computer Science (or equivalent), or equivalent experience The successful candidate’s starting salary will be determined based on permissible, non-discriminatory factors such as skills, experience, and geographic location. At Coupa, we are 100% committed to creating and nurturing an environment that supports your physical, mental, and community well-being. We offer a comprehensive suite of benefits designed to help you and your family thrive: Global Well-Being Perks (For All Employees Globally) Global Wellness Days: Enjoy two designated, company-wide paid wellness days off each year (typically the first Friday in March and the last Friday in September) so the entire global team can unplug, step away, and recharge together . Birthday Time-Off: Celebrate your day! Coupa provides a paid day off on your birthday or another day of your choice within your birthday month . Volunteer Time Off (VTO): Giving back is in our DNA. We offer 40 hours of paid VTO annually to support the community initiatives and volunteer programs you are passionate about . Employee Assistance Program (EAP): Access free, confidential, 24/7/365 counseling and resources for emotional support, work-life solutions, financial advice, legal guidance, and support for new parents . Business Travel Protection: Travel with peace of mind. Zurich Travel Assist provides medical, safety, pre-trip planning, and emergency support during any business travel . Referral Bonus Program: Share the Coupa experience! Receive generous monetary referral bonuses when you successfully refer talented friends or acquaintances who are hired into open roles . Please note: In addition to these global well-being perks, Coupa offers highly competitive, location-specific benefits packages (which include comprehensive ",
+      "posted_at": "2026-12-21T11:01:07+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797850867",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T13:55:32.949846+00:00",
+      "first_seen_at": "2026-12-21T13:55:32.949846+00:00",
+      "last_checked_at": "2026-12-21T13:55:47.035970+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "lead",
+      "salary_min": 173000,
+      "salary_max": 241467,
+      "salary_currency": "PLN",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 2.91,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_grow-up-hr_software-engineer-analytics-engineer": {
+      "fingerprint": "himalayas::hm_grow-up-hr_software-engineer-analytics-engineer",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_grow-up-hr_software-engineer-analytics-engineer",
+      "url": "https://himalayas.app/companies/grow-up-hr/jobs/software-engineer-analytics-engineer",
+      "source_job_url": "https://himalayas.app/companies/grow-up-hr/jobs/software-engineer-analytics-engineer",
+      "apply_url": "https://himalayas.app/companies/grow-up-hr/jobs/software-engineer-analytics-engineer",
+      "title": "Software Engineer / Analytics Engineer",
+      "company": "Grow UP HR",
+      "location": "Argentina",
+      "work_location": "Argentina",
+      "description": "Categories: Data Science, Developer, Analytics Engineer, Software Engineer, Data Engineer\n\nWe are looking for a hands-on Senior Software Engineer / Analytics Engineer to join the firm’s data analytics team and act as its technical lead as the team grows.\n\nWe are looking for a hands-on Senior Software Engineer / Analytics Engineer to join the firm’s data analytics team and act as its technical lead as the team grows. You will design and build the custom analytics solutions the firm uses to turn complex data into clear, actionable insights for leadership. The primary focus is analytics engineering, but the role calls for versatility: you will move between software engineering, data engineering, and infrastructure as the work requires. The challenge The firm needs one person who can own an analytics product from the data pipeline to the dashboard. That means building the pipelines that feed it, writing reusable components for the front end, and keeping CI/CD and infrastructure reliable. You will set the engineering standards for the team and help shape how it grows. Responsibilities Analytics solutions: work within an agile team to design and develop analytics solutions, dashboards, and data visualizations. Partner closely with the product team to turn business requirements into impactful data presentations. Executive-level data presentations: build polished presentations of data for senior leadership, with a high bar for UX, visual quality, and clear narrative. Data pipelines: build and maintain the pipelines that support dashboards and reporting. Reusable components: contribute to the firm’s internal libraries so dashboard components are reusable and consistent across the company. Ownership: own analytics components and services from design through post-production monitoring. CI/CD and infrastructure: support CI/CD processes and infrastructure to keep the stack scalable and performant. Technical leadership: set engineering standards, review code, and mentor teammates as the team grows. Tech stack Python and AWS (containerized services, service-oriented architecture), Snowflake and S3, Postgres, Airflow, GitHub Actions, CloudFormation / CDK, Docker, GitHub, and Jira. Requisitos Advanced English , spoken and written (required). You will work daily with US-based teammates and stakeholders. 5+ years of professional software development experience, including 3+ years of Python . Strong experience with relational data stores, including Snowflake and SQL (Postgres a plus). Hands-on experience with Airflow or a similar workflow orchestration tool. Experience building and deploying applications on AWS . Advanced programming skills, with a focus on clean, modular, and testable code. Ability to work independently, collaborate across product and engineering teams, and communicate clearly with technical and non-technical stakeholders. Nice to have Experience with React (or a real interest in learning it) to build and maintain internal analytics libraries and UI components. Experience with data visualization tools and building dashboards. CI/CD experience, ideally with GitHub Actions, and infrastructure as code (CloudFormation or CDK). Docker and containerized services; comfort working in a Unix shell. Bachelor’s degree in Computer Science or another STEM field. Beneficios 100% remote, working from Argentina Independent contractor engagement Compensation in USD Originally posted on Himalayas",
+      "posted_at": "2026-12-21T08:42:18+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797842538",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T13:55:36.932329+00:00",
+      "first_seen_at": "2026-12-21T13:55:36.932329+00:00",
+      "last_checked_at": "2026-12-21T13:55:47.035970+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "worldwide",
+      "ethiopia_eligible": true,
+      "eligibility_reason": "Fully remote worldwide — open to applicants from Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Contractor",
+      "seniority": "lead",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 77,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: react (+12)",
+        "Eligible from Ethiopia: Remote worldwide (+10)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 5.22,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "greenhouse::gh_8987961002": {
+      "fingerprint": "greenhouse::gh_8987961002",
+      "source": "greenhouse",
+      "source_name": "Greenhouse ATS",
+      "source_id": "gh_8987961002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987961002",
+      "source_job_url": "https://job-boards.greenhouse.io/gitlab/jobs/8987961002",
+      "apply_url": "",
+      "title": "Senior Software Engineer - AI Engineering: Agent Foundations",
+      "company": "GitLab",
+      "location": "India",
+      "work_location": "India",
+      "description": "Department: AI Engineering\n\n&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;As a Senior AI Engineer in GitLab&#39;s Agent Foundations stage, you&#39;ll build the backend systems that let GitLab Duo agents work across the software delivery lifecycle. You&#39;ll work mostly in Python or Go, with some Ruby, and use frameworks such as LangGraph. You&#39;ll own projects from defining the customer problem with Product Management to shipping and measuring how well agents perform in production.&lt;/p&gt;\n&lt;p&gt;You&#39;ll improve the core harness, which runs multi-step agent tasks, so agents can recover when a model or tool fails. You&#39;ll also build reusable Flow Registry components so other teams can assemble new agents and flows.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Lead projects from proposal to production. Drive the technical design, break the work into iterations, and coordinate with other engineers to deliver the agreed scope on time.&lt;/li&gt;\n&lt;li&gt;Build shared components for tool use, context management, and failure recovery. Test whether agents can still complete multi-step tasks after a model or tool fails.&lt;/li&gt;\n&lt;li&gt;Use evaluations, customer feedback, and production data on usage, success rates, reliability, latency, and cost to decide what to improve next.&lt;/li&gt;\n&lt;li&gt;Collaborate with product managers, user experience specialists, frontend engineers, backend engineers, and AI specialists to agree on the customer problem and ship the smallest change that solves it.&lt;/li&gt;\n&lt;li&gt;Design, build, and review gRPC, GraphQL, and REST interfaces so the GitLab monolith, editor extensions, and Duo CLI can rely on clear, consistent contracts.&lt;/li&gt;\n&lt;li&gt;Improve reliability by expanding pytest coverage for faster developer feedback and investigating the root causes of production incidents so failures are easier to detect and recover from.&lt;/li&gt;\n&lt;li&gt;Mentor engineers through code review, pairing, and design feedback so their changes meet team standards for maintainability and responsible AI integration. Help improve those standards as the platform evolves.&lt;/li&gt;\n&lt;li&gt;Take part in on-call or operational support where your team&#39;s ownership model requires it.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll bring&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience building and shipping AI agents or features powered by large language models (LLMs) in a product customers use. Using AI tools in your own development work isn&#39;t a substitute for shipping these features.&lt;/li&gt;\n&lt;li&gt;Experience building evaluation datasets, measuring LLM output against defined criteria, and catching regressions when prompts, models, or tools change.&lt;/li&gt;\n&lt;li&gt;Experience building and maintaining production backend services, including their application programming interfaces, background jobs, and data models.&lt;/li&gt;\n&lt;li&gt;Experience diagnosing and preventing performance bottlenecks, especially in distributed or high-traffic systems.&lt;/li&gt;\n&lt;li&gt;Experience working with product partners to define the customer problem and shape the scope of a project before implementation.&lt;/li&gt;\n&lt;li&gt;Experience mentoring engineers through code review and technical guidance.&lt;/li&gt;\n&lt",
+      "posted_at": "2026-12-21T11:16:11+00:00",
+      "updated_at": "2026-12-21T11:16:11+00:00",
+      "source_timestamp_raw": "2026-12-21T06:16:11-05:00",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T13:56:58.855178+00:00",
+      "first_seen_at": "2026-12-21T13:56:58.855178+00:00",
+      "last_checked_at": "2026-12-21T13:57:00.736417+00:00",
+      "remote_type": "unknown",
+      "remote_countries": [],
+      "eligibility": "unknown",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Eligibility unverified for applicants residing in Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 60,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: graphql (+5)",
+        "Eligibility unverified for Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 2.68,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "greenhouse::gh_8988161002": {
+      "fingerprint": "greenhouse::gh_8988161002",
+      "source": "greenhouse",
+      "source_name": "Greenhouse ATS",
+      "source_id": "gh_8988161002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
+      "source_job_url": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
+      "apply_url": "",
+      "title": "Staff Software Engineer, AI Engineering: Agent Foundations",
+      "company": "GitLab",
+      "location": "India",
+      "work_location": "India",
+      "description": "Department: AI Engineering\n\n&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;An overview of this role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;As a Staff AI Engineer in GitLab&#39;s Agent Foundations stage, you&#39;ll set the technical direction for how teams build, evaluate, and run AI agents across the software delivery lifecycle. You&#39;ll improve GitLab Duo&#39;s core harness, the software that helps agents plan, use tools, and recover from failures during multi-step tasks. You&#39;ll also shape the Flow Registry so teams can build agents and flows from reusable components. You&#39;ll help teams define ambiguous problems, agree on a design, and ship solutions to production, using written proposals and design reviews to influence decisions without formal authority.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Lead cross-team initiatives from problem definition through production. Set the architecture for Python, Go, or Ruby systems. Use GitLab&#39;s &lt;a href=&quot;https://handbook.gitlab.com/handbook/engineering/architecture/workflow/&quot;&gt;Architecture Design Workflow&lt;/a&gt; to review design choices with other teams and document the trade-offs.&lt;/li&gt;\n&lt;li&gt;Design how agents and flows coordinate steps, use tools, manage state and context, and select models. Decide which steps should remain under human control.&lt;/li&gt;\n&lt;li&gt;Define how teams evaluate agent and flow behavior. Use those evaluations alongside customer feedback and production data, including usage, success rates, reliability, latency, and cost, to decide what to improve.&lt;/li&gt;\n&lt;li&gt;Partner with product and engineering managers to prioritize roadmap work and weigh near-term delivery against longer-term platform investment.&lt;/li&gt;\n&lt;li&gt;Set standards other teams can build on, including interface contracts for gRPC, GraphQL, and REST, backward compatibility, defenses against prompt injection, tool permissions, observability, and testing.&lt;/li&gt;\n&lt;li&gt;Fix recurring performance, reliability, and cost problems across &lt;a href=&quot;https://gitlab.com/&quot;&gt;GitLab.com&lt;/a&gt;, GitLab Dedicated, and self-managed instances. Serve as a technical escalation point during complex incidents and use what you learn to prevent repeat failures.&lt;/li&gt;\n&lt;li&gt;Mentor senior and intermediate engineers through design reviews, code reviews, and pairing. Help assess senior and staff engineering candidates.&lt;/li&gt;\n&lt;li&gt;Take part in on-call or operational support where your team&#39;s ownership model requires it.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll bring&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience designing AI agents or features powered by large language models and shipping them to customers. Using AI tools in your own development work isn&#39;t a substitute for shipping these features.&lt;/li&gt;\n&lt;li&gt;Experience designing evaluation frameworks for large language model systems and using the results to identify where agents fail and test whether fixes work.&lt;/li&gt;\n&lt;li&gt;Deep experience designing, building, and operating large-scale backend systems, including service interfaces, asynchronous processing, and data models. You&#39;ve diagnosed and prevented performance bottlenecks in distributed systems.&lt;/li&gt;\n&lt;li&gt;A track record of leading technical work across teams when ",
+      "posted_at": "2026-12-21T12:18:37+00:00",
+      "updated_at": "2026-12-21T12:18:37+00:00",
+      "source_timestamp_raw": "2026-12-21T07:18:37-05:00",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T13:56:58.860650+00:00",
+      "first_seen_at": "2026-12-21T13:56:58.860650+00:00",
+      "last_checked_at": "2026-12-21T13:57:00.736417+00:00",
+      "remote_type": "unknown",
+      "remote_countries": [],
+      "eligibility": "unknown",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Eligibility unverified for applicants residing in Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "lead",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 60,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: graphql (+5)",
+        "Eligibility unverified for Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.64,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
     }
   },
   "source_runs": [
+    {
+      "source": "hays_uae",
+      "success": false,
+      "jobs_found": 0,
+      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
+      "checked_at": "2026-12-21T13:58:05.716496+00:00"
+    },
+    {
+      "source": "prism_digital",
+      "success": true,
+      "jobs_found": 12,
+      "error": "",
+      "checked_at": "2026-12-21T13:58:05.575230+00:00"
+    },
+    {
+      "source": "sawatech",
+      "success": true,
+      "jobs_found": 7,
+      "error": "",
+      "checked_at": "2026-12-21T13:57:38.965211+00:00"
+    },
+    {
+      "source": "email_alerts",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T13:57:37.399656+00:00"
+    },
+    {
+      "source": "rss_feeds",
+      "success": true,
+      "jobs_found": 95,
+      "error": "",
+      "checked_at": "2026-12-21T13:57:37.314823+00:00"
+    },
+    {
+      "source": "workday",
+      "success": true,
+      "jobs_found": 20,
+      "error": "",
+      "checked_at": "2026-12-21T13:57:35.987089+00:00"
+    },
+    {
+      "source": "personio",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T13:57:34.391632+00:00"
+    },
+    {
+      "source": "recruitee",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T13:57:33.466974+00:00"
+    },
+    {
+      "source": "ycombinator",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T13:57:30.060514+00:00"
+    },
+    {
+      "source": "dynamitejobs",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T13:57:29.932602+00:00"
+    },
+    {
+      "source": "wellfound",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T13:57:28.507111+00:00"
+    },
+    {
+      "source": "workable",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T13:57:28.101123+00:00"
+    },
+    {
+      "source": "smartrecruiters",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T13:57:27.996720+00:00"
+    },
+    {
+      "source": "ashby",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T13:57:27.849135+00:00"
+    },
+    {
+      "source": "lever",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T13:57:27.767311+00:00"
+    },
+    {
+      "source": "greenhouse",
+      "success": true,
+      "jobs_found": 646,
+      "error": "",
+      "checked_at": "2026-12-21T13:57:00.736389+00:00"
+    },
+    {
+      "source": "linkedin",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T13:56:26.550636+00:00"
+    },
+    {
+      "source": "jooble",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T13:56:26.550516+00:00"
+    },
+    {
+      "source": "mmcy_tech",
+      "success": true,
+      "jobs_found": 19,
+      "error": "",
+      "checked_at": "2026-12-21T13:56:26.546587+00:00"
+    },
+    {
+      "source": "himalayas",
+      "success": true,
+      "jobs_found": 176,
+      "error": "",
+      "checked_at": "2026-12-21T13:55:47.035947+00:00"
+    },
+    {
+      "source": "workingnomads",
+      "success": true,
+      "jobs_found": 1,
+      "error": "",
+      "checked_at": "2026-12-21T13:55:30.664954+00:00"
+    },
+    {
+      "source": "jobicy",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T13:55:25.822774+00:00"
+    },
+    {
+      "source": "weworkremotely",
+      "success": true,
+      "jobs_found": 427,
+      "error": "",
+      "checked_at": "2026-12-21T13:55:25.551734+00:00"
+    },
+    {
+      "source": "remotive",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T13:55:23.834168+00:00"
+    },
+    {
+      "source": "remoteok",
+      "success": true,
+      "jobs_found": 99,
+      "error": "",
+      "checked_at": "2026-12-21T13:55:23.733136+00:00"
+    },
     {
       "source": "hays_uae",
       "success": false,
@@ -36364,181 +36890,6 @@
       "jobs_found": 100,
       "error": "",
       "checked_at": "2026-12-16T05:26:56.515373+00:00"
-    },
-    {
-      "source": "hays_uae",
-      "success": false,
-      "jobs_found": 0,
-      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
-      "checked_at": "2026-12-15T09:18:10.127085+00:00"
-    },
-    {
-      "source": "prism_digital",
-      "success": true,
-      "jobs_found": 12,
-      "error": "",
-      "checked_at": "2026-12-15T09:18:10.011895+00:00"
-    },
-    {
-      "source": "sawatech",
-      "success": true,
-      "jobs_found": 7,
-      "error": "",
-      "checked_at": "2026-12-15T09:17:43.316534+00:00"
-    },
-    {
-      "source": "email_alerts",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:17:41.552184+00:00"
-    },
-    {
-      "source": "rss_feeds",
-      "success": true,
-      "jobs_found": 112,
-      "error": "",
-      "checked_at": "2026-12-15T09:17:41.455224+00:00"
-    },
-    {
-      "source": "workday",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:17:40.159974+00:00"
-    },
-    {
-      "source": "personio",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:17:39.894259+00:00"
-    },
-    {
-      "source": "recruitee",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:17:34.957274+00:00"
-    },
-    {
-      "source": "ycombinator",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:17:31.427205+00:00"
-    },
-    {
-      "source": "dynamitejobs",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:17:31.270684+00:00"
-    },
-    {
-      "source": "wellfound",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:17:30.870390+00:00"
-    },
-    {
-      "source": "workable",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:17:30.431918+00:00"
-    },
-    {
-      "source": "smartrecruiters",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:17:30.324095+00:00"
-    },
-    {
-      "source": "ashby",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:17:30.163645+00:00"
-    },
-    {
-      "source": "lever",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:17:30.080782+00:00"
-    },
-    {
-      "source": "greenhouse",
-      "success": true,
-      "jobs_found": 631,
-      "error": "",
-      "checked_at": "2026-12-15T09:16:58.192732+00:00"
-    },
-    {
-      "source": "linkedin",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:16:23.770631+00:00"
-    },
-    {
-      "source": "jooble",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:16:23.770566+00:00"
-    },
-    {
-      "source": "mmcy_tech",
-      "success": true,
-      "jobs_found": 18,
-      "error": "",
-      "checked_at": "2026-12-15T09:16:23.770161+00:00"
-    },
-    {
-      "source": "himalayas",
-      "success": true,
-      "jobs_found": 180,
-      "error": "",
-      "checked_at": "2026-12-15T09:15:46.595440+00:00"
-    },
-    {
-      "source": "workingnomads",
-      "success": true,
-      "jobs_found": 1,
-      "error": "",
-      "checked_at": "2026-12-15T09:15:30.297216+00:00"
-    },
-    {
-      "source": "jobicy",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:15:25.816907+00:00"
-    },
-    {
-      "source": "weworkremotely",
-      "success": true,
-      "jobs_found": 504,
-      "error": "",
-      "checked_at": "2026-12-15T09:15:25.676601+00:00"
-    },
-    {
-      "source": "remotive",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-15T09:15:24.116892+00:00"
-    },
-    {
-      "source": "remoteok",
-      "success": true,
-      "jobs_found": 100,
-      "error": "",
-      "checked_at": "2026-12-15T09:15:24.020542+00:00"
     }
   ],
   "recent_exclusions": [
@@ -36549,8 +36900,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T13:33:09.579Z",
       "posted_at": "2025-07-13T13:33:09.579000+00:00",
-      "detected_at": "2026-12-21T03:26:53.066723+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12613.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:58:05.575054+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12624.4h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36559,8 +36910,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:24:34.456Z",
       "posted_at": "2025-07-13T14:24:34.456000+00:00",
-      "detected_at": "2026-12-21T03:26:51.043374+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12613.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:58:03.609610+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12623.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36569,8 +36920,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:28:30.976Z",
       "posted_at": "2025-07-13T14:28:30.976000+00:00",
-      "detected_at": "2026-12-21T03:26:48.966351+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12613.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:58:01.503494+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12623.5h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36579,8 +36930,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:43:38.360Z",
       "posted_at": "2025-07-14T12:43:38.360000+00:00",
-      "detected_at": "2026-12-21T03:26:46.998107+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12590.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:59.573997+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12601.2h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36589,8 +36940,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:52:59.737Z",
       "posted_at": "2025-07-14T12:52:59.737000+00:00",
-      "detected_at": "2026-12-21T03:26:45.077151+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12590.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:57.500308+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12601.1h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36599,8 +36950,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:16:19.904Z",
       "posted_at": "2025-07-14T13:16:19.904000+00:00",
-      "detected_at": "2026-12-21T03:26:43.012623+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12590.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:55.498637+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12600.7h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36609,8 +36960,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:19:08.728Z",
       "posted_at": "2025-07-14T13:19:08.728000+00:00",
-      "detected_at": "2026-12-21T03:26:40.930208+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12590.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:53.437408+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12600.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36619,8 +36970,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:38:12.008Z",
       "posted_at": "2025-07-14T13:38:12.008000+00:00",
-      "detected_at": "2026-12-21T03:26:38.984454+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12589.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:51.581525+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12600.3h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36629,8 +36980,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:46:19.605Z",
       "posted_at": "2025-07-14T13:46:19.605000+00:00",
-      "detected_at": "2026-12-21T03:26:36.957576+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12589.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:49.650899+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12600.2h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36639,8 +36990,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:53:23.456Z",
       "posted_at": "2025-07-14T13:53:23.456000+00:00",
-      "detected_at": "2026-12-21T03:26:35.089662+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12589.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:47.531056+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12600.1h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36649,8 +37000,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:56:35.352Z",
       "posted_at": "2025-07-14T13:56:35.352000+00:00",
-      "detected_at": "2026-12-21T03:26:33.111504+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12589.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:45.741394+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12600.0h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36659,8 +37010,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-09-16T05:43:39.124Z",
       "posted_at": "2025-09-16T05:43:39.124000+00:00",
-      "detected_at": "2026-12-21T03:26:31.634095+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 11061.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:43.686999+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 11072.2h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -36669,8 +37020,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 07:56:08 +0000",
       "posted_at": "2024-07-18T07:56:08+00:00",
-      "detected_at": "2026-12-21T03:26:26.495429+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21259.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:38.965068+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21270.0h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -36679,8 +37030,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:01:01 +0000",
       "posted_at": "2024-07-18T08:01:01+00:00",
-      "detected_at": "2026-12-21T03:26:26.495241+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21259.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:38.964807+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21269.9h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -36689,8 +37040,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:02:25 +0000",
       "posted_at": "2024-07-18T08:02:25+00:00",
-      "detected_at": "2026-12-21T03:26:26.495040+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21259.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:38.964545+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21269.9h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -36699,8 +37050,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:03:54 +0000",
       "posted_at": "2024-07-18T08:03:54+00:00",
-      "detected_at": "2026-12-21T03:26:26.494816+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21259.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:38.964290+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21269.9h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -36709,8 +37060,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:05:16 +0000",
       "posted_at": "2024-07-18T08:05:16+00:00",
-      "detected_at": "2026-12-21T03:26:26.494607+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21259.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:38.964010+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21269.9h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -36719,8 +37070,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:07:16 +0000",
       "posted_at": "2024-07-18T08:07:16+00:00",
-      "detected_at": "2026-12-21T03:26:26.494388+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21259.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:38.963738+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21269.8h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -36729,18 +37080,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Sat, 12 Apr 2025 20:10:05 +0000",
       "posted_at": "2025-04-12T20:10:05+00:00",
-      "detected_at": "2026-12-21T03:26:26.494132+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 14815.3h ago (exceeds 24h limit)"
-    },
-    {
-      "source": "wwr_frontend",
-      "source_id": "wrike-senior-product-builder-talent-pool?utm_source=rss&utm_medi",
-      "title": "Wrike: Senior Product Builder - Talent Pool",
-      "company": "",
-      "source_timestamp_raw": "Sat, 21 Nov 2026 06:03:00 +0000",
-      "posted_at": "2026-11-21T06:03:00+00:00",
-      "detected_at": "2026-12-21T03:26:24.637238+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 717.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:38.963439+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 14825.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36749,8 +37090,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 06:02:29 +0000",
       "posted_at": "2026-11-22T06:02:29+00:00",
-      "detected_at": "2026-12-21T03:26:24.637115+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 693.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.920582+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 703.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36759,8 +37100,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 06:02:33 +0000",
       "posted_at": "2026-11-22T06:02:33+00:00",
-      "detected_at": "2026-12-21T03:26:24.636991+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 693.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.920413+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 703.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36769,8 +37110,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:31:25 +0000",
       "posted_at": "2026-11-22T18:31:25+00:00",
-      "detected_at": "2026-12-21T03:26:24.636856+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 680.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.920241+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 691.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36779,8 +37120,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:32:04 +0000",
       "posted_at": "2026-11-22T18:32:04+00:00",
-      "detected_at": "2026-12-21T03:26:24.636709+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 680.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.920064+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 691.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36789,8 +37130,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 06:00:57 +0000",
       "posted_at": "2026-11-23T06:00:57+00:00",
-      "detected_at": "2026-12-21T03:26:24.636576+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 669.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.919905+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 679.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36799,8 +37140,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 18:30:56 +0000",
       "posted_at": "2026-11-23T18:30:56+00:00",
-      "detected_at": "2026-12-21T03:26:24.636417+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 656.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.919757+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 667.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36809,8 +37150,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 18:32:28 +0000",
       "posted_at": "2026-11-23T18:32:28+00:00",
-      "detected_at": "2026-12-21T03:26:24.636274+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 656.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.919609+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 667.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36819,8 +37160,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-12-21T03:26:24.636153+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 621.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.919459+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 631.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36829,8 +37170,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-12-21T03:26:24.636024+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 621.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.919314+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 631.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36839,8 +37180,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 18:32:43 +0000",
       "posted_at": "2026-11-25T18:32:43+00:00",
-      "detected_at": "2026-12-21T03:26:24.635898+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 608.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.919166+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 619.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36849,8 +37190,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-12-21T03:26:24.635758+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 584.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.919007+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 595.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36859,8 +37200,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-12-21T03:26:24.635637+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 584.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.918861+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 595.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36869,8 +37210,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:31:59 +0000",
       "posted_at": "2026-11-27T18:31:59+00:00",
-      "detected_at": "2026-12-21T03:26:24.635517+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 560.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.918714+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 571.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36879,8 +37220,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:32:08 +0000",
       "posted_at": "2026-11-27T18:32:08+00:00",
-      "detected_at": "2026-12-21T03:26:24.635400+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 560.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.918561+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 571.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36889,8 +37230,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:46 +0000",
       "posted_at": "2026-11-28T06:00:46+00:00",
-      "detected_at": "2026-12-21T03:26:24.635279+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 549.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.918408+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 559.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36899,8 +37240,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
       "posted_at": "2026-11-28T06:00:59+00:00",
-      "detected_at": "2026-12-21T03:26:24.635156+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 549.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.918263+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 559.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36909,8 +37250,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
       "posted_at": "2026-11-28T06:00:59+00:00",
-      "detected_at": "2026-12-21T03:26:24.635032+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 549.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.918117+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 559.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36919,8 +37260,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 18:31:13 +0000",
       "posted_at": "2026-11-28T18:31:13+00:00",
-      "detected_at": "2026-12-21T03:26:24.634907+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 536.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.917960+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 547.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36929,8 +37270,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 06:01:44 +0000",
       "posted_at": "2026-11-29T06:01:44+00:00",
-      "detected_at": "2026-12-21T03:26:24.634766+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 525.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.917815+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 535.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36939,8 +37280,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:31:47 +0000",
       "posted_at": "2026-11-29T18:31:47+00:00",
-      "detected_at": "2026-12-21T03:26:24.634629+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 512.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.917665+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 523.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36949,8 +37290,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:31:55 +0000",
       "posted_at": "2026-11-29T18:31:55+00:00",
-      "detected_at": "2026-12-21T03:26:24.634505+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 512.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.917517+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 523.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36959,8 +37300,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:33:08 +0000",
       "posted_at": "2026-11-29T18:33:08+00:00",
-      "detected_at": "2026-12-21T03:26:24.634381+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 512.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.917365+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 523.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36969,8 +37310,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 30 Nov 2026 06:02:17 +0000",
       "posted_at": "2026-11-30T06:02:17+00:00",
-      "detected_at": "2026-12-21T03:26:24.634257+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 501.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.917219+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 511.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36979,8 +37320,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 30 Nov 2026 06:02:17 +0000",
       "posted_at": "2026-11-30T06:02:17+00:00",
-      "detected_at": "2026-12-21T03:26:24.634135+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 501.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.917068+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 511.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36989,8 +37330,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:01:15 +0000",
       "posted_at": "2026-12-01T06:01:15+00:00",
-      "detected_at": "2026-12-21T03:26:24.634007+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 477.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.916910+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 487.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -36999,8 +37340,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:01:53 +0000",
       "posted_at": "2026-12-01T06:01:53+00:00",
-      "detected_at": "2026-12-21T03:26:24.633877+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 477.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.916761+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 487.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37009,8 +37350,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:03:05 +0000",
       "posted_at": "2026-12-01T06:03:05+00:00",
-      "detected_at": "2026-12-21T03:26:24.633736+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 477.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.916615+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 487.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37019,8 +37360,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 18:32:26 +0000",
       "posted_at": "2026-12-01T18:32:26+00:00",
-      "detected_at": "2026-12-21T03:26:24.633612+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 464.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.916466+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 475.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37029,8 +37370,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 02 Dec 2026 06:02:09 +0000",
       "posted_at": "2026-12-02T06:02:09+00:00",
-      "detected_at": "2026-12-21T03:26:24.633487+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 453.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.916319+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 463.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37039,8 +37380,18 @@
       "company": "",
       "source_timestamp_raw": "Wed, 02 Dec 2026 06:02:44 +0000",
       "posted_at": "2026-12-02T06:02:44+00:00",
-      "detected_at": "2026-12-21T03:26:24.633360+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 453.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T13:57:36.916169+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 463.9h ago (exceeds 24h limit)"
+    },
+    {
+      "source": "wwr_frontend",
+      "source_id": "clover-health-senior-software-engineer-r-d?utm_source=rss&utm_me",
+      "title": "Clover Health: Senior Software Engineer (R&D)",
+      "company": "",
+      "source_timestamp_raw": "Wed, 02 Dec 2026 06:03:51 +0000",
+      "posted_at": "2026-12-02T06:03:51+00:00",
+      "detected_at": "2026-12-21T13:57:36.916003+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 463.9h ago (exceeds 24h limit)"
     }
   ],
   "uae_sources": [
@@ -37065,7 +37416,7 @@
       "search_url": "https://ae.indeed.com/jobs?q={query}&l={location}&fromage=1",
       "mode": "email_or_manual",
       "reason": "Cloudflare 403 protection on web search; supported via Gmail Indeed job alert parser or manual search.",
-      "last_checked_at": "2026-12-21T03:26:25.009539+00:00",
+      "last_checked_at": "2026-12-21T13:57:37.399656+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -37117,7 +37468,7 @@
       "search_url": "https://www.linkedin.com/jobs/search/?keywords={query}&location={location}%2C%20United%20Arab%20Emirates&f_TPR=r86400",
       "mode": "email_or_manual",
       "reason": "robots.txt prohibits automated scraping; supported via Gmail LinkedIn alerts or 24h manual search.",
-      "last_checked_at": "2026-12-21T03:26:25.009539+00:00",
+      "last_checked_at": "2026-12-21T13:57:37.399656+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -37247,7 +37598,7 @@
       "search_url": "https://www.hays.ae/job-search?q={query}&location={location}",
       "mode": "automated",
       "reason": "Public job search + JSON-LD parser (strictly excludes date-only listings under 24h rule).",
-      "last_checked_at": "2026-12-21T03:26:53.216738+00:00",
+      "last_checked_at": "2026-12-21T13:58:05.716496+00:00",
       "last_success": false,
       "last_jobs_found": 0,
       "last_error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search"
@@ -37273,7 +37624,7 @@
       "search_url": "https://www.sawatech.com/careers/",
       "mode": "automated",
       "reason": "Permitted public RSS feed (/jobs/feed/) + JSON-LD JobPosting with verified UAE offset timestamp.",
-      "last_checked_at": "2026-12-21T03:26:26.495551+00:00",
+      "last_checked_at": "2026-12-21T13:57:38.965211+00:00",
       "last_success": true,
       "last_jobs_found": 7,
       "last_error": ""
@@ -37286,7 +37637,7 @@
       "search_url": "https://www.prism-me.com/careers",
       "mode": "automated",
       "reason": "Permitted Next.js __NEXT_DATA__ careers feed with verified UTC createdAt timestamps.",
-      "last_checked_at": "2026-12-21T03:26:53.066906+00:00",
+      "last_checked_at": "2026-12-21T13:58:05.575230+00:00",
       "last_success": true,
       "last_jobs_found": 12,
       "last_error": ""
