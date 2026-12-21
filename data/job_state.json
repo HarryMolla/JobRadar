@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "last_updated": "2026-12-21T13:58:05.716996+00:00",
+  "last_updated": "2026-12-21T23:59:33.955774+00:00",
   "stats": {
-    "total_jobs": 675,
+    "total_jobs": 690,
     "total_notified": 0
   },
   "jobs": {
@@ -33388,9 +33388,928 @@
       "exclusion_reason": "",
       "notified": false,
       "application_status": "new"
+    },
+    "himalayas::hm_gitlab-com_staff-software-engineer-go-security-platform-secrets-manager": {
+      "fingerprint": "himalayas::hm_gitlab-com_staff-software-engineer-go-security-platform-secrets-manager",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_gitlab-com_staff-software-engineer-go-security-platform-secrets-manager",
+      "url": "https://himalayas.app/companies/gitlab-com/jobs/staff-software-engineer-go-security-platform-secrets-manager",
+      "source_job_url": "https://himalayas.app/companies/gitlab-com/jobs/staff-software-engineer-go-security-platform-secrets-manager",
+      "apply_url": "https://himalayas.app/companies/gitlab-com/jobs/staff-software-engineer-go-security-platform-secrets-manager",
+      "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+      "company": "GitLab",
+      "location": "Poland",
+      "work_location": "Poland",
+      "description": "Categories: Developer, Software Engineer, Security Platform Engineer, Secrets Management Engineer, Site Reliability Engineer\n\nGitLab is the intelligent orchestration platform for DevSecOps.\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab . An overview of this role As a Staff Software Engineer on GitLab ’s Secrets Manager team, you’ll set the technical direction for how GitLab stores and delivers secrets across GitLab .com, Self-Managed, and Dedicated. Secrets Manager is generally available and built on OpenBao, an open source secrets management project. GitLab ’s Rails application manages OpenBao and issues short-lived tokens that pipelines and other workloads use to fetch secrets directly. OpenBao uses PostgreSQL for storage and ships as a Helm chart. You’ll lead the work to make upgrades and recovery reliable, enable workloads to get short-lived credentials for external systems on demand, and represent GitLab in the OpenBao community. What you’ll do Own the technical direction across Rails and OpenBao. Write design documents and get architecture decision records accepted before implementation begins on work that spans multiple quarters. Lead the design for high availability, upgrades, and disaster recovery. Verify on Kubernetes that secret reads continue throughout rolling upgrades, and test and document backup, restore, and failover for GitLab .com, Self-Managed, and Dedicated before release. Build in Go across OpenBao and its supporting services, ship dynamic credentials for at least one external system, and review other engineers’ designs and merge requests. Contribute features and fixes upstream to OpenBao, and work with its maintainers to get the changes GitLab needs into OpenBao releases. Threat-model new ways to access secrets, limit how far failures can spread across tenants, and lead the technical response to incidents. Define, document, and maintain interfaces with the Authentication, Authorization, Runner, and Dedicated teams. Work with those teams to put the interfaces into use as secrets management logic moves out of the Rails monolith and access expands to Kubernetes workloads, Terraform, and the OpenBao command-line interface. Mentor senior and intermediate engineers in cryptography, storage, and distributed systems. Work asynchronously with engineers in Europe, India, and the Americas, making most decisions in writing. Take part in on-call or operational support where your team's ownership model requires it. For this role, that means joining the weekday working-hours rotation (Coordinated Universal Time) for GitLab .com’s OpenBao service and its supporting database, with 24/7 coverage planned. What you’ll bring Hands-on experience developing or operating OpenBao, HashiCorp Vault, or a comparable secrets or key management system. Experience writing Go for production and the ability to read and change unfamiliar code in a large Go codebase. Experience designing distributed systems and evaluating the trade-offs of leader election, replication, and failover under load. Experience designing secure access to secrets with tenant isolation and auditing, and practical knowledge of techniques such as encryption, key rotation, and token-based authentication. Experience operating multi-tenant systems on Kubernetes, including upgrades, monitoring, and incident response. A track record of leading technical work across teams, from documenting decisions in clear written English to shipping code asynchronously. Helpful but not required: open source security contributions or experience with Rails, PostgreSQL tuning, hardware security modules, Kubernetes secrets tooling, or dynamic credentials. About the team We’re part of ",
+      "posted_at": "2026-12-21T23:32:36+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797895956",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:56:58.108348+00:00",
+      "first_seen_at": "2026-12-21T23:56:58.108348+00:00",
+      "last_checked_at": "2026-12-21T23:57:14.355698+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "lead",
+      "salary_min": 328000,
+      "salary_max": 492000,
+      "salary_currency": "PLN",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 0.41,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_coinbase_senior-product-designer-developer-foundations": {
+      "fingerprint": "himalayas::hm_coinbase_senior-product-designer-developer-foundations",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_coinbase_senior-product-designer-developer-foundations",
+      "url": "https://himalayas.app/companies/coinbase/jobs/senior-product-designer-developer-foundations",
+      "source_job_url": "https://himalayas.app/companies/coinbase/jobs/senior-product-designer-developer-foundations",
+      "apply_url": "https://himalayas.app/companies/coinbase/jobs/senior-product-designer-developer-foundations",
+      "title": "Senior Product Designer, Developer Foundations",
+      "company": "Coinbase",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Design, Product Designer, UX Designer, Developer Experience Designer, Design, Developer Tools Designer\n\nReady to do the most impactful work of your career?\n\nReady to do the most impactful work of your career? At Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits. If you're ready to build the future of finance alongside people who refuse to settle for \"good enough,\" you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for intense in-person working sessions called “surges.” learn more about working at Coinbase . As a Senior Product Designer on the Developer Foundations team within the Developer Product Group, you'll shape the end-to-end experience for developers building on Coinbase . This team owns the Developer Portal, including documentation, API dashboards, and onboarding flows that are the front door for every external developer integrating with our platform. You'll lead design for these critical surfaces, turning complex technical workflows into clear, intuitive experiences that drive developer adoption and success at scale. What you'll do: Own end-to-end design for the Developer Portal, spanning documentation, API dashboards, onboarding flows, and self-service tooling. Lead design system contributions specific to developer-facing surfaces, ensuring consistency and scalability across the Portal experience. Partner with Product, Engineering, and Developer Relations to identify friction points in the developer journey and ship high-impact improvements. Drive user research and usability testing with external developers to validate design decisions and uncover unmet needs. Shape how AI-powered features surface within the Portal, including intelligent search, contextual guidance, and code generation experiences. Build and maintain design specs, prototypes, and interaction patterns in Figma that serve as the source of truth for engineering delivery. Required Skills and Experience: 5+ years of product design experience, with at least 2 years designing developer tools, technical platforms, or documentation experiences. Demonstrated ownership of end-to-end design for complex, multi-surface products shipped to production. Proven experience contributing to or maintaining a design system, with a portfolio showing systematic, scalable design thinking. Proficiency in Figma for design delivery, prototyping, and design system management. Track record of integrating user research insights into design decisions, with examples of how research changed a shipped outcome. Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. #P78657 Pay Transparency Notice: Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)). Annual base salary range (excluding equity and bonus): $180,370—$212,200 USD Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period. Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. US Applicants: View Employee Rights, Know Your Rights, and E-Verify Notice of Participation. Accommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view thetutorial. Data Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice. US applicants: By submitting your application, you agree to Arbitration of Disputes. Originally posted on Himalayas",
+      "posted_at": "2026-12-21T22:57:29+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797893849",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:57:02.095010+00:00",
+      "first_seen_at": "2026-12-21T23:57:02.095010+00:00",
+      "last_checked_at": "2026-12-21T23:57:14.355698+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "senior",
+      "salary_min": 180370,
+      "salary_max": 212200,
+      "salary_currency": "USD",
+      "match_score": 80,
+      "match_reasons": [
+        "Title matches design role: 'product designer'",
+        "Skill: figma (+15)",
+        "Skill: prototyping (+8)",
+        "Skill: design system (+12)",
+        "Skill: user research (+10)",
+        "Skill: usability testing (+10)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "design",
+      "age_hours": 1.0,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_daogames-gmbh_web-developer-intern": {
+      "fingerprint": "himalayas::hm_daogames-gmbh_web-developer-intern",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_daogames-gmbh_web-developer-intern",
+      "url": "https://himalayas.app/companies/daogames-gmbh/jobs/web-developer-intern",
+      "source_job_url": "https://himalayas.app/companies/daogames-gmbh/jobs/web-developer-intern",
+      "apply_url": "https://himalayas.app/companies/daogames-gmbh/jobs/web-developer-intern",
+      "title": "Web Developer Intern",
+      "company": "daogames GmbH",
+      "location": "Germany",
+      "work_location": "Germany",
+      "description": "Categories: Developer, Web Developer, Front End Developer, UI Engineer, Web Development, JavaScript Development, Frontend Engineer, Web Design\n\nWe are a young startup on a mission to bring kickass cloud services to mobile game developers around the world.\n\nWe are a young startup on a mission to bring kickass cloud services to mobile game developers around the world. Some call us the indie-friendly backend for mobile multiplayer games. We are always looking for open-minded people who'd like to join our crazy journey. If none of the job postings suite you, feel free to get in touch anyway. As an intern you'll be working directly with the founding team on our product's frontend and company web pages. You’ll receive technical mentorship by our CTO and become an equal member of the engineering team. Throughout your internship you'll have the opportunity to shape our product and leave a mark in an exciting industry. Responsibilities Build UX-oriented web pages and application frontends Tackle tough design and UX problems Experiment and iterate on the designs based on A/B tests Take ownership of projects from design to implementation and deployment (and beyond) Contribute directly to our product and the way our early customers use it Requirements Please have a portfolio or personal website showcasing your work for us to review! Very good knowledge of HTML/CSS Experience with Javascript and web development best practices Ability to work both independently and in collaboration with the founding team A sense of urgency and ownership over the product Great attitude towards work and people Intellectually curious, passionate, and inventive Focus on quality and simplicity Motivated to solve problems in unique and innovative ways Desire to make things beautiful, and an understanding of usability and visual design Technologies we use If any of the following technologies makes you want to create awesome things, you should talk to us. HTML5 CSS3 Less Javascript / Typescript Elixir Erlang/OTP Nginx Nixos PostgreSQL JQuery Bootstrap Github Pages Hugo Originally posted on Himalayas",
+      "posted_at": "2026-12-21T22:57:26+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797893846",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:57:04.099091+00:00",
+      "first_seen_at": "2026-12-21T23:57:04.099091+00:00",
+      "last_checked_at": "2026-12-21T23:57:14.355698+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Intern",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 70,
+      "match_reasons": [
+        "Title matches frontend role: 'web developer'",
+        "Skill: typescript (+10)",
+        "Skill: javascript (+8)",
+        "Skill: html (+6)",
+        "Skill: css (+6)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.0,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_speechify_software-engineer-ai-data-basel-switzerland": {
+      "fingerprint": "himalayas::hm_speechify_software-engineer-ai-data-basel-switzerland",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_speechify_software-engineer-ai-data-basel-switzerland",
+      "url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-basel-switzerland",
+      "source_job_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-basel-switzerland",
+      "apply_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-basel-switzerland",
+      "title": "Software Engineer, AI Data - Basel, Switzerland",
+      "company": "Speechify",
+      "location": "Switzerland",
+      "work_location": "Switzerland",
+      "description": "Categories: Developer, Data Science, Software Engineer, AI Data Engineer, Data Engineer, Backend Engineer, Machine Learning Engineer, AI ML Software Engineer\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning.\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning. Over 50 million people use Speechify 's text-to-speech products to turn whatever they're reading – PDFs, books, Google Docs, news articles, websites – into audio, so they can read faster, read more, and remember more. Speechify 's text-to-speech reading products include its iOS app, Android App, Mac App, Chrome Extension, and Web App. Google recently named Speechify the Chrome Extension of the Year and Apple named Speechify its 2025 Design Award winner for Inclusivity. Today, nearly 200 people around the globe work on Speechify in a 100% distributed setting – Speechify has no office. These include frontend and backend engineers, AI research scientists, and others from Amazon, Microsoft, and Google, leading PhD programs like Stanford, high-growth startups like Stripe, Vercel, Bolt, and many founders of their own companies. Overview We're looking for a Software Engineer - AI Data to join Speechify 's AI team and build the data pipelines that power our model training and next-generation AI products. We build high-quality datasets at petabyte scale and low cost by combining engineering, infrastructure, and research. We're looking for a strong software engineer who enjoys solving complex problems, exploring new data sources, and building systems that make AI training more efficient and scalable. What Yo u’ ll Do: Discover new sources of audio data and build reliable pipelines to bring them into our training datasets. Build and improve large-scale data-processing systems, optimizing for data quality, throughput, and cost. Collaborate closely with AI Scientists to improve training datasets and support the development of next-generation models. Take ownership of engineering projects from problem discovery through implementation and continuous improvement. An Ideal Candidate Should Have: A degree in Computer Science or a related field, or equivalent practical experience. 5+ years of professional software engineering experience, with strong backend development fundamentals. Proficiency in Python and Bash in Linux environments. Experience building and operating production systems, ideally involving data pipelines or large-scale data processing. Strong problem-solving skills, initiative, and the ability to work independently in ambiguous environments. Nice to Have Experience with web crawlers, data acquisition, or distributed data-processing systems. Experience with cloud infrastructure and Infrastructure as Code, particularly GCP and Terraform. Familiarity with ML training data, dataset quality, or audio processing. What We Offer A dynamic environment where your contributions shape the company and its products A team that values innovation, intuition, and drive Autonomy, fostering focus and creativity The opportunity to have a significant impact in a revolutionary industry Competitive compensation, a welcoming atmosphere, and a commitment to an exceptional asynchronous work culture The privilege of working on a product that changes lives, particularly for those with learning differences like dyslexia, ADD, and more An active role at the intersection of artificial intelligence and audio – a rapidly evolving tech domain The Switzerland Based Salary range for this role is: 30,000-160,000 USD/Year + Bonus + Stock depending on experience. Think you’re a good fit for this job? Tell us more about yourself and why you're interested in the role when you apply. And don’t forget to include links to your portfolio and LinkedIn. Not looking but know someone who would make a great fit? Refer them! Speechify is committed to a diverse and inclusive workplace. Speechify does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. Originally posted on Himalayas",
+      "posted_at": "2026-12-21T22:57:25+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797893845",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:57:04.106638+00:00",
+      "first_seen_at": "2026-12-21T23:57:04.106638+00:00",
+      "last_checked_at": "2026-12-21T23:57:14.355698+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": 30000,
+      "salary_max": 160000,
+      "salary_currency": "USD",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.0,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_speechify_software-engineer-ai-data-cologne-germany": {
+      "fingerprint": "himalayas::hm_speechify_software-engineer-ai-data-cologne-germany",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_speechify_software-engineer-ai-data-cologne-germany",
+      "url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-cologne-germany",
+      "source_job_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-cologne-germany",
+      "apply_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-cologne-germany",
+      "title": "Software Engineer, AI Data - Cologne, Germany",
+      "company": "Speechify",
+      "location": "Germany",
+      "work_location": "Germany",
+      "description": "Categories: Developer, Data Science, Software Engineer, AI Data Engineer, Data Engineer, Backend Engineer, Data Pipeline Engineer, AI ML Data Engineer\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning.\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning. Over 50 million people use Speechify 's text-to-speech products to turn whatever they're reading – PDFs, books, Google Docs, news articles, websites – into audio, so they can read faster, read more, and remember more. Speechify 's text-to-speech reading products include its iOS app, Android App, Mac App, Chrome Extension, and Web App. Google recently named Speechify the Chrome Extension of the Year and Apple named Speechify its 2025 Design Award winner for Inclusivity. Today, nearly 200 people around the globe work on Speechify in a 100% distributed setting – Speechify has no office. These include frontend and backend engineers, AI research scientists, and others from Amazon, Microsoft, and Google, leading PhD programs like Stanford, high-growth startups like Stripe, Vercel, Bolt, and many founders of their own companies. Overview We're looking for a Software Engineer - AI Data to join Speechify 's AI team and build the data pipelines that power our model training and next-generation AI products. We build high-quality datasets at petabyte scale and low cost by combining engineering, infrastructure, and research. We're looking for a strong software engineer who enjoys solving complex problems, exploring new data sources, and building systems that make AI training more efficient and scalable. What Yo u’ ll Do: Discover new sources of audio data and build reliable pipelines to bring them into our training datasets. Build and improve large-scale data-processing systems, optimizing for data quality, throughput, and cost. Collaborate closely with AI Scientists to improve training datasets and support the development of next-generation models. Take ownership of engineering projects from problem discovery through implementation and continuous improvement. An Ideal Candidate Should Have: A degree in Computer Science or a related field, or equivalent practical experience. 5+ years of professional software engineering experience, with strong backend development fundamentals. Proficiency in Python and Bash in Linux environments. Experience building and operating production systems, ideally involving data pipelines or large-scale data processing. Strong problem-solving skills, initiative, and the ability to work independently in ambiguous environments. Nice to Have Experience with web crawlers, data acquisition, or distributed data-processing systems. Experience with cloud infrastructure and Infrastructure as Code, particularly GCP and Terraform. Familiarity with ML training data, dataset quality, or audio processing. What We Offer A dynamic environment where your contributions shape the company and its products A team that values innovation, intuition, and drive Autonomy, fostering focus and creativity The opportunity to have a significant impact in a revolutionary industry Competitive compensation, a welcoming atmosphere, and a commitment to an exceptional asynchronous work culture The privilege of working on a product that changes lives, particularly for those with learning differences like dyslexia, ADD, and more An active role at the intersection of artificial intelligence and audio – a rapidly evolving tech domain The Germany Based Salary range for this role is: 30,000-120,000 USD/Year + Bonus + Stock depending on experience. Think you’re a good fit for this job? Tell us more about yourself and why you're interested in the role when you apply. And don’t forget to include links to your portfolio and LinkedIn. Not looking but know someone who would make a great fit? Refer them! Speechify is committed to a diverse and inclusive workplace. Speechify does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. Originally posted on Himalayas",
+      "posted_at": "2026-12-21T22:57:24+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797893844",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:57:04.123543+00:00",
+      "first_seen_at": "2026-12-21T23:57:04.123543+00:00",
+      "last_checked_at": "2026-12-21T23:57:14.355698+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": 30000,
+      "salary_max": 120000,
+      "salary_currency": "USD",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.0,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_speechify_software-engineer-ai-data-belfast-united-kingdom": {
+      "fingerprint": "himalayas::hm_speechify_software-engineer-ai-data-belfast-united-kingdom",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_speechify_software-engineer-ai-data-belfast-united-kingdom",
+      "url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-belfast-united-kingdom",
+      "source_job_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-belfast-united-kingdom",
+      "apply_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-belfast-united-kingdom",
+      "title": "Software Engineer, AI Data - Belfast, United Kingdom",
+      "company": "Speechify",
+      "location": "United Kingdom",
+      "work_location": "United Kingdom",
+      "description": "Categories: Developer, Data Science, Software Engineer, Data Engineer, Machine Learning Engineer, Backend Engineer, Software AI Engineer, Artificial Intelligence Engineer\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning.\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning. Over 50 million people use Speechify 's text-to-speech products to turn whatever they're reading – PDFs, books, Google Docs, news articles, websites – into audio, so they can read faster, read more, and remember more. Speechify 's text-to-speech reading products include its iOS app, Android App, Mac App, Chrome Extension, and Web App. Google recently named Speechify the Chrome Extension of the Year and Apple named Speechify its 2025 Design Award winner for Inclusivity. Today, nearly 200 people around the globe work on Speechify in a 100% distributed setting – Speechify has no office. These include frontend and backend engineers, AI research scientists, and others from Amazon, Microsoft, and Google, leading PhD programs like Stanford, high-growth startups like Stripe, Vercel, Bolt, and many founders of their own companies. Overview We're looking for a Software Engineer - AI Data to join Speechify 's AI team and build the data pipelines that power our model training and next-generation AI products. We build high-quality datasets at petabyte scale and low cost by combining engineering, infrastructure, and research. We're looking for a strong software engineer who enjoys solving complex problems, exploring new data sources, and building systems that make AI training more efficient and scalable. What Yo u’ ll Do: Discover new sources of audio data and build reliable pipelines to bring them into our training datasets. Build and improve large-scale data-processing systems, optimizing for data quality, throughput, and cost. Collaborate closely with AI Scientists to improve training datasets and support the development of next-generation models. Take ownership of engineering projects from problem discovery through implementation and continuous improvement. An Ideal Candidate Should Have: A degree in Computer Science or a related field, or equivalent practical experience. 5+ years of professional software engineering experience, with strong backend development fundamentals. Proficiency in Python and Bash in Linux environments. Experience building and operating production systems, ideally involving data pipelines or large-scale data processing. Strong problem-solving skills, initiative, and the ability to work independently in ambiguous environments. Nice to Have Experience with web crawlers, data acquisition, or distributed data-processing systems. Experience with cloud infrastructure and Infrastructure as Code, particularly GCP and Terraform. Familiarity with ML training data, dataset quality, or audio processing. What We Offer A dynamic environment where your contributions shape the company and its products A team that values innovation, intuition, and drive Autonomy, fostering focus and creativity The opportunity to have a significant impact in a revolutionary industry Competitive compensation, a welcoming atmosphere, and a commitment to an exceptional asynchronous work culture The privilege of working on a product that changes lives, particularly for those with learning differences like dyslexia, ADD, and more An active role at the intersection of artificial intelligence and audio – a rapidly evolving tech domain Think you’re a good fit for this job? Tell us more about yourself and why you're interested in the role when you apply. And don’t forget to include links to your portfolio and LinkedIn. Not looking but know someone who would make a great fit? Refer them! Speechify is committed to a diverse and inclusive workplace. Speechify does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. Originally posted on Himalayas",
+      "posted_at": "2026-12-21T22:57:24+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797893844",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:57:06.122092+00:00",
+      "first_seen_at": "2026-12-21T23:57:06.122092+00:00",
+      "last_checked_at": "2026-12-21T23:57:14.355698+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.0,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_speechify_software-engineer-ai-data-rotterdam-netherlands": {
+      "fingerprint": "himalayas::hm_speechify_software-engineer-ai-data-rotterdam-netherlands",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_speechify_software-engineer-ai-data-rotterdam-netherlands",
+      "url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-rotterdam-netherlands",
+      "source_job_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-rotterdam-netherlands",
+      "apply_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-rotterdam-netherlands",
+      "title": "Software Engineer, AI Data - Rotterdam, Netherlands",
+      "company": "Speechify",
+      "location": "Netherlands",
+      "work_location": "Netherlands",
+      "description": "Categories: Developer, Data Science, Software Engineer, Data Engineer, Machine Learning Engineer, Data Platform Engineer, AI Data Engineer, Data And AI Engineer\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning.\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning. Over 50 million people use Speechify 's text-to-speech products to turn whatever they're reading – PDFs, books, Google Docs, news articles, websites – into audio, so they can read faster, read more, and remember more. Speechify 's text-to-speech reading products include its iOS app, Android App, Mac App, Chrome Extension, and Web App. Google recently named Speechify the Chrome Extension of the Year and Apple named Speechify its 2025 Design Award winner for Inclusivity. Today, nearly 200 people around the globe work on Speechify in a 100% distributed setting – Speechify has no office. These include frontend and backend engineers, AI research scientists, and others from Amazon, Microsoft, and Google, leading PhD programs like Stanford, high-growth startups like Stripe, Vercel, Bolt, and many founders of their own companies. Overview We're looking for a Software Engineer - AI Data to join Speechify 's AI team and build the data pipelines that power our model training and next-generation AI products. We build high-quality datasets at petabyte scale and low cost by combining engineering, infrastructure, and research. We're looking for a strong software engineer who enjoys solving complex problems, exploring new data sources, and building systems that make AI training more efficient and scalable. What Yo u’ ll Do: Discover new sources of audio data and build reliable pipelines to bring them into our training datasets. Build and improve large-scale data-processing systems, optimizing for data quality, throughput, and cost. Collaborate closely with AI Scientists to improve training datasets and support the development of next-generation models. Take ownership of engineering projects from problem discovery through implementation and continuous improvement. An Ideal Candidate Should Have: A degree in Computer Science or a related field, or equivalent practical experience. 5+ years of professional software engineering experience, with strong backend development fundamentals. Proficiency in Python and Bash in Linux environments. Experience building and operating production systems, ideally involving data pipelines or large-scale data processing. Strong problem-solving skills, initiative, and the ability to work independently in ambiguous environments. Nice to Have Experience with web crawlers, data acquisition, or distributed data-processing systems. Experience with cloud infrastructure and Infrastructure as Code, particularly GCP and Terraform. Familiarity with ML training data, dataset quality, or audio processing. What We Offer A dynamic environment where your contributions shape the company and its products A team that values innovation, intuition, and drive Autonomy, fostering focus and creativity The opportunity to have a significant impact in a revolutionary industry Competitive compensation, a welcoming atmosphere, and a commitment to an exceptional asynchronous work culture The privilege of working on a product that changes lives, particularly for those with learning differences like dyslexia, ADD, and more An active role at the intersection of artificial intelligence and audio – a rapidly evolving tech domain The Netherlands Based Salary range for this role is: 30,000-120,000 USD/Year + Bonus + Stock depending on experience. Think you’re a good fit for this job? Tell us more about yourself and why you're interested in the role when you apply. And don’t forget to include links to your portfolio and LinkedIn. Not looking but know someone who would make a great fit? Refer them! Speechify is committed to a diverse and inclusive workplace. Speechify does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. Originally posted on Himalayas",
+      "posted_at": "2026-12-21T22:57:22+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797893842",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:57:06.138833+00:00",
+      "first_seen_at": "2026-12-21T23:57:06.138833+00:00",
+      "last_checked_at": "2026-12-21T23:57:14.355698+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": 30000,
+      "salary_max": 120000,
+      "salary_currency": "USD",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.0,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_speechify_software-engineer-ai-data-braga-portugal": {
+      "fingerprint": "himalayas::hm_speechify_software-engineer-ai-data-braga-portugal",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_speechify_software-engineer-ai-data-braga-portugal",
+      "url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-braga-portugal",
+      "source_job_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-braga-portugal",
+      "apply_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-braga-portugal",
+      "title": "Software Engineer, AI Data - Braga, Portugal",
+      "company": "Speechify",
+      "location": "Portugal",
+      "work_location": "Portugal",
+      "description": "Categories: Developer, Data Science, Software Engineer, Data Engineer, Backend Engineer, AI Engineer, AI ML Software Engineer, Artificial Intelligence Engineer\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning.\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning. Over 50 million people use Speechify 's text-to-speech products to turn whatever they're reading – PDFs, books, Google Docs, news articles, websites – into audio, so they can read faster, read more, and remember more. Speechify 's text-to-speech reading products include its iOS app, Android App, Mac App, Chrome Extension, and Web App. Google recently named Speechify the Chrome Extension of the Year and Apple named Speechify its 2025 Design Award winner for Inclusivity. Today, nearly 200 people around the globe work on Speechify in a 100% distributed setting – Speechify has no office. These include frontend and backend engineers, AI research scientists, and others from Amazon, Microsoft, and Google, leading PhD programs like Stanford, high-growth startups like Stripe, Vercel, Bolt, and many founders of their own companies. Overview We're looking for a Software Engineer - AI Data to join Speechify 's AI team and build the data pipelines that power our model training and next-generation AI products. We build high-quality datasets at petabyte scale and low cost by combining engineering, infrastructure, and research. We're looking for a strong software engineer who enjoys solving complex problems, exploring new data sources, and building systems that make AI training more efficient and scalable. What Yo u’ ll Do: Discover new sources of audio data and build reliable pipelines to bring them into our training datasets. Build and improve large-scale data-processing systems, optimizing for data quality, throughput, and cost. Collaborate closely with AI Scientists to improve training datasets and support the development of next-generation models. Take ownership of engineering projects from problem discovery through implementation and continuous improvement. An Ideal Candidate Should Have: A degree in Computer Science or a related field, or equivalent practical experience. 5+ years of professional software engineering experience, with strong backend development fundamentals. Proficiency in Python and Bash in Linux environments. Experience building and operating production systems, ideally involving data pipelines or large-scale data processing. Strong problem-solving skills, initiative, and the ability to work independently in ambiguous environments. Nice to Have Experience with web crawlers, data acquisition, or distributed data-processing systems. Experience with cloud infrastructure and Infrastructure as Code, particularly GCP and Terraform. Familiarity with ML training data, dataset quality, or audio processing. What We Offer A dynamic environment where your contributions shape the company and its products A team that values innovation, intuition, and drive Autonomy, fostering focus and creativity The opportunity to have a significant impact in a revolutionary industry Competitive compensation, a welcoming atmosphere, and a commitment to an exceptional asynchronous work culture The privilege of working on a product that changes lives, particularly for those with learning differences like dyslexia, ADD, and more An active role at the intersection of artificial intelligence and audio – a rapidly evolving tech domain The Portugal Based Salary range for this role is: 30,000-65,000 USD/Year + Bonus + Stock depending on experience. Think you’re a good fit for this job? Tell us more about yourself and why you're interested in the role when you apply. And don’t forget to include links to your portfolio and LinkedIn. Not looking but know someone who would make a great fit? Refer them! Speechify is committed to a diverse and inclusive workplace. Speechify does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. Originally posted on Himalayas",
+      "posted_at": "2026-12-21T22:57:22+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797893842",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:57:06.140888+00:00",
+      "first_seen_at": "2026-12-21T23:57:06.140888+00:00",
+      "last_checked_at": "2026-12-21T23:57:14.355698+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": 30000,
+      "salary_max": 65000,
+      "salary_currency": "USD",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.0,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_speechify_software-engineer-ai-data-santa-clara-ca-usa": {
+      "fingerprint": "himalayas::hm_speechify_software-engineer-ai-data-santa-clara-ca-usa",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_speechify_software-engineer-ai-data-santa-clara-ca-usa",
+      "url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-santa-clara-ca-usa",
+      "source_job_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-santa-clara-ca-usa",
+      "apply_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-santa-clara-ca-usa",
+      "title": "Software Engineer, AI Data - Santa Clara, CA, USA",
+      "company": "Speechify",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Developer, Data Science, Software Engineer, Data Engineer, AI Engineer, Backend Engineer, Machine Learning Engineer, Software AI Engineer\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning.\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning. Over 50 million people use Speechify 's text-to-speech products to turn whatever they're reading – PDFs, books, Google Docs, news articles, websites – into audio, so they can read faster, read more, and remember more. Speechify 's text-to-speech reading products include its iOS app, Android App, Mac App, Chrome Extension, and Web App. Google recently named Speechify the Chrome Extension of the Year and Apple named Speechify its 2025 Design Award winner for Inclusivity. Today, nearly 200 people around the globe work on Speechify in a 100% distributed setting – Speechify has no office. These include frontend and backend engineers, AI research scientists, and others from Amazon, Microsoft, and Google, leading PhD programs like Stanford, high-growth startups like Stripe, Vercel, Bolt, and many founders of their own companies. Overview We're looking for a Software Engineer - AI Data to join Speechify 's AI team and build the data pipelines that power our model training and next-generation AI products. We build high-quality datasets at petabyte scale and low cost by combining engineering, infrastructure, and research. We're looking for a strong software engineer who enjoys solving complex problems, exploring new data sources, and building systems that make AI training more efficient and scalable. What Yo u’ ll Do: Discover new sources of audio data and build reliable pipelines to bring them into our training datasets. Build and improve large-scale data-processing systems, optimizing for data quality, throughput, and cost. Collaborate closely with AI Scientists to improve training datasets and support the development of next-generation models. Take ownership of engineering projects from problem discovery through implementation and continuous improvement. An Ideal Candidate Should Have: A degree in Computer Science or a related field, or equivalent practical experience. 5+ years of professional software engineering experience, with strong backend development fundamentals. Proficiency in Python and Bash in Linux environments. Experience building and operating production systems, ideally involving data pipelines or large-scale data processing. Strong problem-solving skills, initiative, and the ability to work independently in ambiguous environments. Nice to Have Experience with web crawlers, data acquisition, or distributed data-processing systems. Experience with cloud infrastructure and Infrastructure as Code, particularly GCP and Terraform. Familiarity with ML training data, dataset quality, or audio processing. What We Offer A dynamic environment where your contributions shape the company and its products A team that values innovation, intuition, and drive Autonomy, fostering focus and creativity The opportunity to have a significant impact in a revolutionary industry Competitive compensation, a welcoming atmosphere, and a commitment to an exceptional asynchronous work culture The privilege of working on a product that changes lives, particularly for those with learning differences like dyslexia, ADD, and more An active role at the intersection of artificial intelligence and audio – a rapidly evolving tech domain Compensation: The United States base salary range for this full-time position is $140,000-$200,000 + bonus + equity depending on experience Think you’re a good fit for this job? Tell us more about yourself and why you're interested in the role when you apply. And don’t forget to include links to your portfolio and LinkedIn. Not looking but know someone who would make a great fit? Refer them! Speechify is committed to a diverse and inclusive workplace. Speechify does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. Originally posted on Himalayas",
+      "posted_at": "2026-12-21T22:57:22+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797893842",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:57:06.142924+00:00",
+      "first_seen_at": "2026-12-21T23:57:06.142924+00:00",
+      "last_checked_at": "2026-12-21T23:57:14.355698+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": 140000,
+      "salary_max": 200000,
+      "salary_currency": "USD",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.0,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_speechify_software-engineer-ai-data-stuttgart-germany": {
+      "fingerprint": "himalayas::hm_speechify_software-engineer-ai-data-stuttgart-germany",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_speechify_software-engineer-ai-data-stuttgart-germany",
+      "url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-stuttgart-germany",
+      "source_job_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-stuttgart-germany",
+      "apply_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-stuttgart-germany",
+      "title": "Software Engineer, AI Data - Stuttgart, Germany",
+      "company": "Speechify",
+      "location": "Germany",
+      "work_location": "Germany",
+      "description": "Categories: Developer, Data Science, Software Engineer, Data Engineer, Machine Learning Engineer, Backend Engineer, AI ML Software Engineer, Artificial Intelligence Engineer\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning.\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning. Over 50 million people use Speechify 's text-to-speech products to turn whatever they're reading – PDFs, books, Google Docs, news articles, websites – into audio, so they can read faster, read more, and remember more. Speechify 's text-to-speech reading products include its iOS app, Android App, Mac App, Chrome Extension, and Web App. Google recently named Speechify the Chrome Extension of the Year and Apple named Speechify its 2025 Design Award winner for Inclusivity. Today, nearly 200 people around the globe work on Speechify in a 100% distributed setting – Speechify has no office. These include frontend and backend engineers, AI research scientists, and others from Amazon, Microsoft, and Google, leading PhD programs like Stanford, high-growth startups like Stripe, Vercel, Bolt, and many founders of their own companies. Overview We're looking for a Software Engineer - AI Data to join Speechify 's AI team and build the data pipelines that power our model training and next-generation AI products. We build high-quality datasets at petabyte scale and low cost by combining engineering, infrastructure, and research. We're looking for a strong software engineer who enjoys solving complex problems, exploring new data sources, and building systems that make AI training more efficient and scalable. What Yo u’ ll Do: Discover new sources of audio data and build reliable pipelines to bring them into our training datasets. Build and improve large-scale data-processing systems, optimizing for data quality, throughput, and cost. Collaborate closely with AI Scientists to improve training datasets and support the development of next-generation models. Take ownership of engineering projects from problem discovery through implementation and continuous improvement. An Ideal Candidate Should Have: A degree in Computer Science or a related field, or equivalent practical experience. 5+ years of professional software engineering experience, with strong backend development fundamentals. Proficiency in Python and Bash in Linux environments. Experience building and operating production systems, ideally involving data pipelines or large-scale data processing. Strong problem-solving skills, initiative, and the ability to work independently in ambiguous environments. Nice to Have Experience with web crawlers, data acquisition, or distributed data-processing systems. Experience with cloud infrastructure and Infrastructure as Code, particularly GCP and Terraform. Familiarity with ML training data, dataset quality, or audio processing. What We Offer A dynamic environment where your contributions shape the company and its products A team that values innovation, intuition, and drive Autonomy, fostering focus and creativity The opportunity to have a significant impact in a revolutionary industry Competitive compensation, a welcoming atmosphere, and a commitment to an exceptional asynchronous work culture The privilege of working on a product that changes lives, particularly for those with learning differences like dyslexia, ADD, and more An active role at the intersection of artificial intelligence and audio – a rapidly evolving tech domain The Germany Based Salary range for this role is: 30,000-120,000 USD/Year + Bonus + Stock depending on experience. Think you’re a good fit for this job? Tell us more about yourself and why you're interested in the role when you apply. And don’t forget to include links to your portfolio and LinkedIn. Not looking but know someone who would make a great fit? Refer them! Speechify is committed to a diverse and inclusive workplace. Speechify does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. Originally posted on Himalayas",
+      "posted_at": "2026-12-21T22:57:16+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797893836",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:57:06.147229+00:00",
+      "first_seen_at": "2026-12-21T23:57:06.147229+00:00",
+      "last_checked_at": "2026-12-21T23:57:14.355698+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": 30000,
+      "salary_max": 120000,
+      "salary_currency": "USD",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.0,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_speechify_software-engineer-ai-data-cluj-napoca-romania": {
+      "fingerprint": "himalayas::hm_speechify_software-engineer-ai-data-cluj-napoca-romania",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_speechify_software-engineer-ai-data-cluj-napoca-romania",
+      "url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-cluj-napoca-romania",
+      "source_job_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-cluj-napoca-romania",
+      "apply_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-cluj-napoca-romania",
+      "title": "Software Engineer, AI Data - Cluj‑Napoca, Romania",
+      "company": "Speechify",
+      "location": "Romania",
+      "work_location": "Romania",
+      "description": "Categories: Developer, Data Science, Software Engineer, AI Data Engineer, Data Engineer, Backend Engineer, AI ML Software Engineer, Artificial Intelligence Engineer\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning.\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning. Over 50 million people use Speechify 's text-to-speech products to turn whatever they're reading – PDFs, books, Google Docs, news articles, websites – into audio, so they can read faster, read more, and remember more. Speechify 's text-to-speech reading products include its iOS app, Android App, Mac App, Chrome Extension, and Web App. Google recently named Speechify the Chrome Extension of the Year and Apple named Speechify its 2025 Design Award winner for Inclusivity. Today, nearly 200 people around the globe work on Speechify in a 100% distributed setting – Speechify has no office. These include frontend and backend engineers, AI research scientists, and others from Amazon, Microsoft, and Google, leading PhD programs like Stanford, high-growth startups like Stripe, Vercel, Bolt, and many founders of their own companies. Overview We're looking for a Software Engineer - AI Data to join Speechify 's AI team and build the data pipelines that power our model training and next-generation AI products. We build high-quality datasets at petabyte scale and low cost by combining engineering, infrastructure, and research. We're looking for a strong software engineer who enjoys solving complex problems, exploring new data sources, and building systems that make AI training more efficient and scalable. What Yo u’ ll Do: Discover new sources of audio data and build reliable pipelines to bring them into our training datasets. Build and improve large-scale data-processing systems, optimizing for data quality, throughput, and cost. Collaborate closely with AI Scientists to improve training datasets and support the development of next-generation models. Take ownership of engineering projects from problem discovery through implementation and continuous improvement. An Ideal Candidate Should Have: A degree in Computer Science or a related field, or equivalent practical experience. 5+ years of professional software engineering experience, with strong backend development fundamentals. Proficiency in Python and Bash in Linux environments. Experience building and operating production systems, ideally involving data pipelines or large-scale data processing. Strong problem-solving skills, initiative, and the ability to work independently in ambiguous environments. Nice to Have Experience with web crawlers, data acquisition, or distributed data-processing systems. Experience with cloud infrastructure and Infrastructure as Code, particularly GCP and Terraform. Familiarity with ML training data, dataset quality, or audio processing. What We Offer A dynamic environment where your contributions shape the company and its products A team that values innovation, intuition, and drive Autonomy, fostering focus and creativity The opportunity to have a significant impact in a revolutionary industry Competitive compensation, a welcoming atmosphere, and a commitment to an exceptional asynchronous work culture The privilege of working on a product that changes lives, particularly for those with learning differences like dyslexia, ADD, and more An active role at the intersection of artificial intelligence and audio – a rapidly evolving tech domain The Romania Based Salary range for this role is: 30,000-80,000 USD/Year + Bonus + Stock depending on experience. Think you’re a good fit for this job? Tell us more about yourself and why you're interested in the role when you apply. And don’t forget to include links to your portfolio and LinkedIn. Not looking but know someone who would make a great fit? Refer them! Speechify is committed to a diverse and inclusive workplace. Speechify does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. Originally posted on Himalayas",
+      "posted_at": "2026-12-21T22:57:16+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797893836",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:57:06.150289+00:00",
+      "first_seen_at": "2026-12-21T23:57:06.150289+00:00",
+      "last_checked_at": "2026-12-21T23:57:14.355698+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": 30000,
+      "salary_max": 80000,
+      "salary_currency": "USD",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.0,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_speechify_software-engineer-ai-data-tampa-fl-usa": {
+      "fingerprint": "himalayas::hm_speechify_software-engineer-ai-data-tampa-fl-usa",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_speechify_software-engineer-ai-data-tampa-fl-usa",
+      "url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-tampa-fl-usa",
+      "source_job_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-tampa-fl-usa",
+      "apply_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-tampa-fl-usa",
+      "title": "Software Engineer, AI Data - Tampa, FL, USA",
+      "company": "Speechify",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Developer, Data Science, Software Engineer, AI Data Engineer, Data Engineer, Backend Engineer, Machine Learning Data Engineer, Artificial Intelligence Engineer\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning.\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning. Over 50 million people use Speechify 's text-to-speech products to turn whatever they're reading – PDFs, books, Google Docs, news articles, websites – into audio, so they can read faster, read more, and remember more. Speechify 's text-to-speech reading products include its iOS app, Android App, Mac App, Chrome Extension, and Web App. Google recently named Speechify the Chrome Extension of the Year and Apple named Speechify its 2025 Design Award winner for Inclusivity. Today, nearly 200 people around the globe work on Speechify in a 100% distributed setting – Speechify has no office. These include frontend and backend engineers, AI research scientists, and others from Amazon, Microsoft, and Google, leading PhD programs like Stanford, high-growth startups like Stripe, Vercel, Bolt, and many founders of their own companies. Overview We're looking for a Software Engineer - AI Data to join Speechify 's AI team and build the data pipelines that power our model training and next-generation AI products. We build high-quality datasets at petabyte scale and low cost by combining engineering, infrastructure, and research. We're looking for a strong software engineer who enjoys solving complex problems, exploring new data sources, and building systems that make AI training more efficient and scalable. What Yo u’ ll Do: Discover new sources of audio data and build reliable pipelines to bring them into our training datasets. Build and improve large-scale data-processing systems, optimizing for data quality, throughput, and cost. Collaborate closely with AI Scientists to improve training datasets and support the development of next-generation models. Take ownership of engineering projects from problem discovery through implementation and continuous improvement. An Ideal Candidate Should Have: A degree in Computer Science or a related field, or equivalent practical experience. 5+ years of professional software engineering experience, with strong backend development fundamentals. Proficiency in Python and Bash in Linux environments. Experience building and operating production systems, ideally involving data pipelines or large-scale data processing. Strong problem-solving skills, initiative, and the ability to work independently in ambiguous environments. Nice to Have Experience with web crawlers, data acquisition, or distributed data-processing systems. Experience with cloud infrastructure and Infrastructure as Code, particularly GCP and Terraform. Familiarity with ML training data, dataset quality, or audio processing. What We Offer A dynamic environment where your contributions shape the company and its products A team that values innovation, intuition, and drive Autonomy, fostering focus and creativity The opportunity to have a significant impact in a revolutionary industry Competitive compensation, a welcoming atmosphere, and a commitment to an exceptional asynchronous work culture The privilege of working on a product that changes lives, particularly for those with learning differences like dyslexia, ADD, and more An active role at the intersection of artificial intelligence and audio – a rapidly evolving tech domain Compensation: The United States base salary range for this full-time position is $140,000-$200,000 + bonus + equity depending on experience Think you’re a good fit for this job? Tell us more about yourself and why you're interested in the role when you apply. And don’t forget to include links to your portfolio and LinkedIn. Not looking but know someone who would make a great fit? Refer them! Speechify is committed to a diverse and inclusive workplace. Speechify does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. Originally posted on Himalayas",
+      "posted_at": "2026-12-21T22:57:15+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797893835",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:57:06.153428+00:00",
+      "first_seen_at": "2026-12-21T23:57:06.153428+00:00",
+      "last_checked_at": "2026-12-21T23:57:14.355698+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": 140000,
+      "salary_max": 200000,
+      "salary_currency": "USD",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.0,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_speechify_software-engineer-ai-data-austin-tx-usa": {
+      "fingerprint": "himalayas::hm_speechify_software-engineer-ai-data-austin-tx-usa",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_speechify_software-engineer-ai-data-austin-tx-usa",
+      "url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-austin-tx-usa",
+      "source_job_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-austin-tx-usa",
+      "apply_url": "https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-austin-tx-usa",
+      "title": "Software Engineer, AI Data - Austin, TX, USA",
+      "company": "Speechify",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Developer, Data Science, Software Engineer, Data Engineer, AI Data Engineer, Backend Engineer, Machine Learning Engineer, AI ML Software Engineer\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning.\n\nMission The mission of Speechify is to make sure that reading is never a barrier to learning. Over 50 million people use Speechify 's text-to-speech products to turn whatever they're reading – PDFs, books, Google Docs, news articles, websites – into audio, so they can read faster, read more, and remember more. Speechify 's text-to-speech reading products include its iOS app, Android App, Mac App, Chrome Extension, and Web App. Google recently named Speechify the Chrome Extension of the Year and Apple named Speechify its 2025 Design Award winner for Inclusivity. Today, nearly 200 people around the globe work on Speechify in a 100% distributed setting – Speechify has no office. These include frontend and backend engineers, AI research scientists, and others from Amazon, Microsoft, and Google, leading PhD programs like Stanford, high-growth startups like Stripe, Vercel, Bolt, and many founders of their own companies. Overview We're looking for a Software Engineer - AI Data to join Speechify 's AI team and build the data pipelines that power our model training and next-generation AI products. We build high-quality datasets at petabyte scale and low cost by combining engineering, infrastructure, and research. We're looking for a strong software engineer who enjoys solving complex problems, exploring new data sources, and building systems that make AI training more efficient and scalable. What Yo u’ ll Do: Discover new sources of audio data and build reliable pipelines to bring them into our training datasets. Build and improve large-scale data-processing systems, optimizing for data quality, throughput, and cost. Collaborate closely with AI Scientists to improve training datasets and support the development of next-generation models. Take ownership of engineering projects from problem discovery through implementation and continuous improvement. An Ideal Candidate Should Have: A degree in Computer Science or a related field, or equivalent practical experience. 5+ years of professional software engineering experience, with strong backend development fundamentals. Proficiency in Python and Bash in Linux environments. Experience building and operating production systems, ideally involving data pipelines or large-scale data processing. Strong problem-solving skills, initiative, and the ability to work independently in ambiguous environments. Nice to Have Experience with web crawlers, data acquisition, or distributed data-processing systems. Experience with cloud infrastructure and Infrastructure as Code, particularly GCP and Terraform. Familiarity with ML training data, dataset quality, or audio processing. What We Offer A dynamic environment where your contributions shape the company and its products A team that values innovation, intuition, and drive Autonomy, fostering focus and creativity The opportunity to have a significant impact in a revolutionary industry Competitive compensation, a welcoming atmosphere, and a commitment to an exceptional asynchronous work culture The privilege of working on a product that changes lives, particularly for those with learning differences like dyslexia, ADD, and more An active role at the intersection of artificial intelligence and audio – a rapidly evolving tech domain Compensation: The United States base salary range for this full-time position is $140,000-$200,000 + bonus + equity depending on experience Think you’re a good fit for this job? Tell us more about yourself and why you're interested in the role when you apply. And don’t forget to include links to your portfolio and LinkedIn. Not looking but know someone who would make a great fit? Refer them! Speechify is committed to a diverse and inclusive workplace. Speechify does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. Originally posted on Himalayas",
+      "posted_at": "2026-12-21T22:57:15+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1797893835",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:57:06.155486+00:00",
+      "first_seen_at": "2026-12-21T23:57:06.155486+00:00",
+      "last_checked_at": "2026-12-21T23:57:14.355698+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": 140000,
+      "salary_max": 200000,
+      "salary_currency": "USD",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 1.0,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "greenhouse::gh_8977372002": {
+      "fingerprint": "greenhouse::gh_8977372002",
+      "source": "greenhouse",
+      "source_name": "Greenhouse ATS",
+      "source_id": "gh_8977372002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977372002",
+      "source_job_url": "https://job-boards.greenhouse.io/gitlab/jobs/8977372002",
+      "apply_url": "",
+      "title": "Senior Software Engineer (Go), Security Platform: Secrets Manager",
+      "company": "GitLab",
+      "location": "Poland",
+      "work_location": "Poland",
+      "description": "Department: Sec Engineering\n\n&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;An overview of this role&lt;/h2&gt;\n&lt;p&gt;As a Senior Software Engineer based in Poland, you’ll build and run the OpenBao side of GitLab Secrets Manager across GitLab.com, Self-Managed, and Dedicated. OpenBao is an open source secrets management project. GitLab Rails manages OpenBao and issues short-lived tokens that pipelines and other workloads use to fetch secrets. OpenBao uses PostgreSQL for storage and ships as a Helm chart. With Secrets Manager generally available, you’ll help customers keep their pipelines running through upgrades, recover from failures, and use secrets outside continuous integration and delivery pipelines.&lt;/p&gt;\n&lt;h2&gt;What you’ll do&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li value=&quot;1&quot;&gt;Build and ship features in Go for OpenBao and the services around it, including scoped access to secrets for Kubernetes workloads and Terraform. Work in Ruby on Rails where changes touch the GitLab application.&lt;/li&gt;\n&lt;li value=&quot;2&quot;&gt;Own features from design through production, making sure each ships with monitoring, alerts, and a runbook. Test that backups can be restored and failover works in each deployment model.&lt;/li&gt;\n&lt;li value=&quot;3&quot;&gt;Improve Helm charts, configuration, and sizing guidance, and use automated tests to verify that OpenBao upgrades on Kubernetes can complete without downtime.&lt;/li&gt;\n&lt;li value=&quot;4&quot;&gt;Investigate production incidents and customer escalations, fix the root causes, verify that the fixes resolve the reported issues, and update the runbook.&lt;/li&gt;\n&lt;li value=&quot;5&quot;&gt;Contribute fixes and features upstream when they belong in OpenBao, and follow fixes through merge and release.&lt;/li&gt;\n&lt;li value=&quot;6&quot;&gt;Review merge requests to catch tenant isolation and token scope issues before merge and verify that security-relevant actions are logged.&lt;/li&gt;\n&lt;li value=&quot;7&quot;&gt;Write design proposals for your area and mentor intermediate engineers so they can lead their own designs.&lt;/li&gt;\n&lt;li value=&quot;8&quot;&gt;Take part in on-call or operational support where your team&#39;s ownership model requires it. For this role, that means joining the weekday working-hours rotation (Coordinated Universal Time) for GitLab.com’s OpenBao service and its supporting database, with 24/7 coverage planned.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;What you’ll bring&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li value=&quot;1&quot;&gt;Experience building or running production services in Go, including a stateful or security-sensitive service.&lt;/li&gt;\n&lt;li value=&quot;2&quot;&gt;Hands-on experience developing or operating OpenBao, HashiCorp Vault, or a comparable secrets or key management system.&lt;/li&gt;\n&lt;li value=&quot;3&quot;&gt;Experience running services on Kubernetes, including Helm, rolling upgrades, health checks, and capacity planning.&lt;/li&gt;\n&lt;li value=&quot;4&quot;&gt;Working knowledge of PostgreSQL as a storage backend.&lt;/li&gt;\n&lt;li value=&quot;5&quot;&gt;Understanding of authentication and access control, including JSON Web Tokens (JWTs), OpenID Connect (OIDC), access policies, and least privilege.&lt;/li&gt;\n&lt;li value=&quot;6&quot;&gt;Experience debugging production incidents and documenting what happened and what changed.&lt;/li&gt;\n&lt;li value=&quot;7&quot;&gt;Clear written communication in ",
+      "posted_at": "2026-12-21T14:29:48+00:00",
+      "updated_at": "2026-12-21T17:32:48+00:00",
+      "source_timestamp_raw": "2026-12-21T09:29:48-05:00",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:58:26.093078+00:00",
+      "first_seen_at": "2026-12-21T23:58:26.093078+00:00",
+      "last_checked_at": "2026-12-21T23:58:27.967849+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 9.48,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "greenhouse::gh_8977395002": {
+      "fingerprint": "greenhouse::gh_8977395002",
+      "source": "greenhouse",
+      "source_name": "Greenhouse ATS",
+      "source_id": "gh_8977395002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977395002",
+      "source_job_url": "https://job-boards.greenhouse.io/gitlab/jobs/8977395002",
+      "apply_url": "",
+      "title": "Staff Software Engineer, Security Platform: Dependency Firewall and Build Security",
+      "company": "GitLab",
+      "location": "Poland",
+      "work_location": "Poland",
+      "description": "Department: Sec Engineering\n\n&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;An overview of this role&lt;/h2&gt;\n&lt;p&gt;As a Staff Software Engineer on GitLab’s Dependency Firewall and Build Security team, you’ll lead the technical work that helps customers control which packages go into a build and verify how their pipelines produce each release. Dependency Firewall checks packages that developers, pipelines, and AI coding agents try to install. Customer policies determine when to warn about or block a package based on malware, vulnerabilities, or licenses. Dependency Firewall records each decision. You’ll set the technical direction for both areas, lead the most complex design work, and help senior engineers take ownership of other designs and their implementation.&lt;/p&gt;\n&lt;p&gt;Projects you could work on:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li value=&quot;1&quot;&gt;Evaluate packages from GitLab and external registries such as Artifactory and Nexus, and enforce customer policies so continuous integration and delivery (CI/CD) pipelines can’t skip the checks&lt;/li&gt;\n&lt;li value=&quot;2&quot;&gt;Generate signed build provenance at Supply-chain Levels for Software Artifacts (SLSA) Level 3 with Sigstore Cosign for public and private projects&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;What you’ll do&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li value=&quot;1&quot;&gt;Set technical direction for Dependency Firewall and Build Security, and write design documents and architecture decision records for work that spans multiple quarters.&lt;/li&gt;\n&lt;li value=&quot;2&quot;&gt;Design fast, accurate package policy evaluation at GitLab.com scale, with a path to run it outside the Rails monolith. Design enforcement so pipelines can’t skip policy checks.&lt;/li&gt;\n&lt;li value=&quot;3&quot;&gt;Lead the design of GitLab’s systems for generating and signing attestations so customers can verify SLSA Level 3 provenance. Design key management and verification for GitLab Self-Managed and GitLab Dedicated customers who can’t use public Sigstore services.&lt;/li&gt;\n&lt;li value=&quot;4&quot;&gt;Implement the most complex changes in Ruby on Rails, Go, and Nix. The work includes producing hermetic, reproducible container images with attestations, as well as generating software bills of materials (SBOMs) and Vulnerability Exploitability eXchange (VEX) documents during builds.&lt;/li&gt;\n&lt;li value=&quot;5&quot;&gt;Threat-model pipelines, runners, and registries, and address the highest-risk gaps first.&lt;/li&gt;\n&lt;li value=&quot;6&quot;&gt;Define how your systems will interact with other parts of GitLab, working with the Package, Runner, Security Policies, and Vulnerability Research teams.&lt;/li&gt;\n&lt;li value=&quot;7&quot;&gt;Mentor senior and intermediate engineers so they can own designs and implement software supply chain security changes independently.&lt;/li&gt;\n&lt;li value=&quot;8&quot;&gt;Take part in on-call or operational support where your team&#39;s ownership model requires it.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;What you’ll bring&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li value=&quot;1&quot;&gt;Experience developing software supply chain security tools, build infrastructure, or package registry systems for production use.&lt;/li&gt;\n&lt;li value=&quot;2&quot;&gt;Experience running builds with a hermetic build system such as Nix or Bazel.&lt;/li&gt;\n&lt;li value=&quot;3&quot;&gt;Deep, hands-on knowledge in at least two areas: SLSA provenanc",
+      "posted_at": "2026-12-21T15:01:46+00:00",
+      "updated_at": "2026-12-21T17:32:48+00:00",
+      "source_timestamp_raw": "2026-12-21T10:01:46-05:00",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-21T23:58:26.100821+00:00",
+      "first_seen_at": "2026-12-21T23:58:26.100821+00:00",
+      "last_checked_at": "2026-12-21T23:58:27.967849+00:00",
+      "remote_type": "unknown",
+      "remote_countries": [],
+      "eligibility": "unknown",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Eligibility unverified for applicants residing in Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "lead",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 55,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Eligibility unverified for Ethiopia"
+      ],
+      "match_category": "frontend",
+      "age_hours": 8.95,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
     }
   },
   "source_runs": [
+    {
+      "source": "hays_uae",
+      "success": false,
+      "jobs_found": 0,
+      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
+      "checked_at": "2026-12-21T23:59:33.955323+00:00"
+    },
+    {
+      "source": "prism_digital",
+      "success": true,
+      "jobs_found": 12,
+      "error": "",
+      "checked_at": "2026-12-21T23:59:33.660531+00:00"
+    },
+    {
+      "source": "sawatech",
+      "success": true,
+      "jobs_found": 7,
+      "error": "",
+      "checked_at": "2026-12-21T23:59:06.953019+00:00"
+    },
+    {
+      "source": "email_alerts",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:59:05.501769+00:00"
+    },
+    {
+      "source": "rss_feeds",
+      "success": true,
+      "jobs_found": 90,
+      "error": "",
+      "checked_at": "2026-12-21T23:59:05.468673+00:00"
+    },
+    {
+      "source": "workday",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:59:04.258894+00:00"
+    },
+    {
+      "source": "personio",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:59:03.925794+00:00"
+    },
+    {
+      "source": "recruitee",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:59:00.715785+00:00"
+    },
+    {
+      "source": "ycombinator",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:58:55.958386+00:00"
+    },
+    {
+      "source": "dynamitejobs",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:58:55.853691+00:00"
+    },
+    {
+      "source": "wellfound",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:58:55.378644+00:00"
+    },
+    {
+      "source": "workable",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:58:54.927721+00:00"
+    },
+    {
+      "source": "smartrecruiters",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:58:54.804270+00:00"
+    },
+    {
+      "source": "ashby",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:58:54.643624+00:00"
+    },
+    {
+      "source": "lever",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:58:54.573490+00:00"
+    },
+    {
+      "source": "greenhouse",
+      "success": true,
+      "jobs_found": 645,
+      "error": "",
+      "checked_at": "2026-12-21T23:58:27.967820+00:00"
+    },
+    {
+      "source": "linkedin",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:57:53.728609+00:00"
+    },
+    {
+      "source": "jooble",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:57:53.728435+00:00"
+    },
+    {
+      "source": "mmcy_tech",
+      "success": true,
+      "jobs_found": 19,
+      "error": "",
+      "checked_at": "2026-12-21T23:57:53.720283+00:00"
+    },
+    {
+      "source": "himalayas",
+      "success": true,
+      "jobs_found": 180,
+      "error": "",
+      "checked_at": "2026-12-21T23:57:14.355670+00:00"
+    },
+    {
+      "source": "workingnomads",
+      "success": true,
+      "jobs_found": 1,
+      "error": "",
+      "checked_at": "2026-12-21T23:56:57.823772+00:00"
+    },
+    {
+      "source": "jobicy",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:56:53.111672+00:00"
+    },
+    {
+      "source": "weworkremotely",
+      "success": true,
+      "jobs_found": 418,
+      "error": "",
+      "checked_at": "2026-12-21T23:56:52.849172+00:00"
+    },
+    {
+      "source": "remotive",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-21T23:56:50.868066+00:00"
+    },
+    {
+      "source": "remoteok",
+      "success": true,
+      "jobs_found": 99,
+      "error": "",
+      "checked_at": "2026-12-21T23:56:50.766627+00:00"
+    },
     {
       "source": "hays_uae",
       "success": false,
@@ -36715,181 +37634,6 @@
       "jobs_found": 100,
       "error": "",
       "checked_at": "2026-12-16T16:32:35.897517+00:00"
-    },
-    {
-      "source": "hays_uae",
-      "success": false,
-      "jobs_found": 0,
-      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
-      "checked_at": "2026-12-16T05:29:46.512030+00:00"
-    },
-    {
-      "source": "prism_digital",
-      "success": true,
-      "jobs_found": 12,
-      "error": "",
-      "checked_at": "2026-12-16T05:29:46.375605+00:00"
-    },
-    {
-      "source": "sawatech",
-      "success": true,
-      "jobs_found": 7,
-      "error": "",
-      "checked_at": "2026-12-16T05:29:19.714920+00:00"
-    },
-    {
-      "source": "email_alerts",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:29:18.083560+00:00"
-    },
-    {
-      "source": "rss_feeds",
-      "success": true,
-      "jobs_found": 112,
-      "error": "",
-      "checked_at": "2026-12-16T05:29:17.999634+00:00"
-    },
-    {
-      "source": "workday",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:29:16.396525+00:00"
-    },
-    {
-      "source": "personio",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:29:16.137284+00:00"
-    },
-    {
-      "source": "recruitee",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:29:12.994117+00:00"
-    },
-    {
-      "source": "ycombinator",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:29:08.703983+00:00"
-    },
-    {
-      "source": "dynamitejobs",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:29:08.603832+00:00"
-    },
-    {
-      "source": "wellfound",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:29:07.871929+00:00"
-    },
-    {
-      "source": "workable",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:29:07.477987+00:00"
-    },
-    {
-      "source": "smartrecruiters",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:29:07.377494+00:00"
-    },
-    {
-      "source": "ashby",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:29:07.230352+00:00"
-    },
-    {
-      "source": "lever",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:29:07.150430+00:00"
-    },
-    {
-      "source": "greenhouse",
-      "success": true,
-      "jobs_found": 641,
-      "error": "",
-      "checked_at": "2026-12-16T05:28:33.253853+00:00"
-    },
-    {
-      "source": "linkedin",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:27:59.053079+00:00"
-    },
-    {
-      "source": "jooble",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:27:59.052953+00:00"
-    },
-    {
-      "source": "mmcy_tech",
-      "success": true,
-      "jobs_found": 18,
-      "error": "",
-      "checked_at": "2026-12-16T05:27:58.988287+00:00"
-    },
-    {
-      "source": "himalayas",
-      "success": true,
-      "jobs_found": 180,
-      "error": "",
-      "checked_at": "2026-12-16T05:27:21.539159+00:00"
-    },
-    {
-      "source": "workingnomads",
-      "success": true,
-      "jobs_found": 1,
-      "error": "",
-      "checked_at": "2026-12-16T05:27:05.177474+00:00"
-    },
-    {
-      "source": "jobicy",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:27:00.484667+00:00"
-    },
-    {
-      "source": "weworkremotely",
-      "success": true,
-      "jobs_found": 510,
-      "error": "",
-      "checked_at": "2026-12-16T05:27:00.233700+00:00"
-    },
-    {
-      "source": "remotive",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-16T05:26:56.624708+00:00"
-    },
-    {
-      "source": "remoteok",
-      "success": true,
-      "jobs_found": 100,
-      "error": "",
-      "checked_at": "2026-12-16T05:26:56.515373+00:00"
     }
   ],
   "recent_exclusions": [
@@ -36900,8 +37644,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T13:33:09.579Z",
       "posted_at": "2025-07-13T13:33:09.579000+00:00",
-      "detected_at": "2026-12-21T13:58:05.575054+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12624.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:33.660341+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12634.4h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36910,8 +37654,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:24:34.456Z",
       "posted_at": "2025-07-13T14:24:34.456000+00:00",
-      "detected_at": "2026-12-21T13:58:03.609610+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12623.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:31.633294+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12633.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36920,8 +37664,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:28:30.976Z",
       "posted_at": "2025-07-13T14:28:30.976000+00:00",
-      "detected_at": "2026-12-21T13:58:01.503494+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12623.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:29.746271+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12633.5h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36930,8 +37674,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:43:38.360Z",
       "posted_at": "2025-07-14T12:43:38.360000+00:00",
-      "detected_at": "2026-12-21T13:57:59.573997+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12601.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:27.568673+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12611.3h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36940,8 +37684,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:52:59.737Z",
       "posted_at": "2025-07-14T12:52:59.737000+00:00",
-      "detected_at": "2026-12-21T13:57:57.500308+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12601.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:25.625967+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12611.1h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36950,8 +37694,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:16:19.904Z",
       "posted_at": "2025-07-14T13:16:19.904000+00:00",
-      "detected_at": "2026-12-21T13:57:55.498637+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12600.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:23.622409+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12610.7h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36960,8 +37704,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:19:08.728Z",
       "posted_at": "2025-07-14T13:19:08.728000+00:00",
-      "detected_at": "2026-12-21T13:57:53.437408+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12600.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:21.568244+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12610.7h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36970,8 +37714,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:38:12.008Z",
       "posted_at": "2025-07-14T13:38:12.008000+00:00",
-      "detected_at": "2026-12-21T13:57:51.581525+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12600.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:19.684734+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12610.4h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36980,8 +37724,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:46:19.605Z",
       "posted_at": "2025-07-14T13:46:19.605000+00:00",
-      "detected_at": "2026-12-21T13:57:49.650899+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12600.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:17.623082+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12610.2h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -36990,8 +37734,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:53:23.456Z",
       "posted_at": "2025-07-14T13:53:23.456000+00:00",
-      "detected_at": "2026-12-21T13:57:47.531056+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12600.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:15.686997+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12610.1h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -37000,8 +37744,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:56:35.352Z",
       "posted_at": "2025-07-14T13:56:35.352000+00:00",
-      "detected_at": "2026-12-21T13:57:45.741394+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12600.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:14.147346+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12610.0h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -37010,8 +37754,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-09-16T05:43:39.124Z",
       "posted_at": "2025-09-16T05:43:39.124000+00:00",
-      "detected_at": "2026-12-21T13:57:43.686999+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 11072.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:11.792067+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 11082.3h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -37020,8 +37764,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 07:56:08 +0000",
       "posted_at": "2024-07-18T07:56:08+00:00",
-      "detected_at": "2026-12-21T13:57:38.965068+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21270.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:06.952877+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21280.0h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -37030,8 +37774,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:01:01 +0000",
       "posted_at": "2024-07-18T08:01:01+00:00",
-      "detected_at": "2026-12-21T13:57:38.964807+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21269.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:06.952622+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21280.0h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -37040,8 +37784,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:02:25 +0000",
       "posted_at": "2024-07-18T08:02:25+00:00",
-      "detected_at": "2026-12-21T13:57:38.964545+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21269.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:06.952362+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21279.9h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -37050,8 +37794,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:03:54 +0000",
       "posted_at": "2024-07-18T08:03:54+00:00",
-      "detected_at": "2026-12-21T13:57:38.964290+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21269.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:06.952094+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21279.9h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -37060,8 +37804,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:05:16 +0000",
       "posted_at": "2024-07-18T08:05:16+00:00",
-      "detected_at": "2026-12-21T13:57:38.964010+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21269.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:06.951807+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21279.9h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -37070,8 +37814,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:07:16 +0000",
       "posted_at": "2024-07-18T08:07:16+00:00",
-      "detected_at": "2026-12-21T13:57:38.963738+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21269.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:06.951530+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21279.9h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -37080,8 +37824,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Sat, 12 Apr 2025 20:10:05 +0000",
       "posted_at": "2025-04-12T20:10:05+00:00",
-      "detected_at": "2026-12-21T13:57:38.963439+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 14825.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:06.951219+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 14835.8h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37090,8 +37834,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 06:02:29 +0000",
       "posted_at": "2026-11-22T06:02:29+00:00",
-      "detected_at": "2026-12-21T13:57:36.920582+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 703.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.210181+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 713.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37100,8 +37844,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 06:02:33 +0000",
       "posted_at": "2026-11-22T06:02:33+00:00",
-      "detected_at": "2026-12-21T13:57:36.920413+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 703.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.209993+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 713.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37110,8 +37854,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:31:25 +0000",
       "posted_at": "2026-11-22T18:31:25+00:00",
-      "detected_at": "2026-12-21T13:57:36.920241+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 691.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.209799+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 701.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37120,8 +37864,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 22 Nov 2026 18:32:04 +0000",
       "posted_at": "2026-11-22T18:32:04+00:00",
-      "detected_at": "2026-12-21T13:57:36.920064+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 691.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.209615+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 701.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37130,8 +37874,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 06:00:57 +0000",
       "posted_at": "2026-11-23T06:00:57+00:00",
-      "detected_at": "2026-12-21T13:57:36.919905+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 679.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.209431+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 690.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37140,8 +37884,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 18:30:56 +0000",
       "posted_at": "2026-11-23T18:30:56+00:00",
-      "detected_at": "2026-12-21T13:57:36.919757+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 667.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.209246+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 677.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37150,8 +37894,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 23 Nov 2026 18:32:28 +0000",
       "posted_at": "2026-11-23T18:32:28+00:00",
-      "detected_at": "2026-12-21T13:57:36.919609+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 667.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.209060+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 677.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37160,8 +37904,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-12-21T13:57:36.919459+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 631.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.208865+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 641.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37170,8 +37914,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-12-21T13:57:36.919314+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 631.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.208681+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 641.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37180,8 +37924,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 18:32:43 +0000",
       "posted_at": "2026-11-25T18:32:43+00:00",
-      "detected_at": "2026-12-21T13:57:36.919166+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 619.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.208493+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 629.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37190,8 +37934,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-12-21T13:57:36.919007+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 595.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.208307+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 605.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37200,8 +37944,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-12-21T13:57:36.918861+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 595.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.208122+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 605.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37210,8 +37954,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:31:59 +0000",
       "posted_at": "2026-11-27T18:31:59+00:00",
-      "detected_at": "2026-12-21T13:57:36.918714+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 571.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.207926+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 581.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37220,8 +37964,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:32:08 +0000",
       "posted_at": "2026-11-27T18:32:08+00:00",
-      "detected_at": "2026-12-21T13:57:36.918561+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 571.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.207740+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 581.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37230,8 +37974,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:46 +0000",
       "posted_at": "2026-11-28T06:00:46+00:00",
-      "detected_at": "2026-12-21T13:57:36.918408+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 559.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.207550+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 570.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37240,8 +37984,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
       "posted_at": "2026-11-28T06:00:59+00:00",
-      "detected_at": "2026-12-21T13:57:36.918263+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 559.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.207366+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 570.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37250,8 +37994,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
       "posted_at": "2026-11-28T06:00:59+00:00",
-      "detected_at": "2026-12-21T13:57:36.918117+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 559.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.207182+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 570.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37260,8 +38004,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 18:31:13 +0000",
       "posted_at": "2026-11-28T18:31:13+00:00",
-      "detected_at": "2026-12-21T13:57:36.917960+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 547.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.206997+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 557.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37270,8 +38014,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 06:01:44 +0000",
       "posted_at": "2026-11-29T06:01:44+00:00",
-      "detected_at": "2026-12-21T13:57:36.917815+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 535.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.206804+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 546.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37280,8 +38024,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:31:47 +0000",
       "posted_at": "2026-11-29T18:31:47+00:00",
-      "detected_at": "2026-12-21T13:57:36.917665+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 523.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.206620+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 533.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37290,8 +38034,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:31:55 +0000",
       "posted_at": "2026-11-29T18:31:55+00:00",
-      "detected_at": "2026-12-21T13:57:36.917517+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 523.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.206431+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 533.5h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37300,8 +38044,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:33:08 +0000",
       "posted_at": "2026-11-29T18:33:08+00:00",
-      "detected_at": "2026-12-21T13:57:36.917365+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 523.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.206245+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 533.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37310,8 +38054,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 30 Nov 2026 06:02:17 +0000",
       "posted_at": "2026-11-30T06:02:17+00:00",
-      "detected_at": "2026-12-21T13:57:36.917219+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 511.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.206056+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 521.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37320,8 +38064,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 30 Nov 2026 06:02:17 +0000",
       "posted_at": "2026-11-30T06:02:17+00:00",
-      "detected_at": "2026-12-21T13:57:36.917068+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 511.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.205858+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 521.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37330,8 +38074,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:01:15 +0000",
       "posted_at": "2026-12-01T06:01:15+00:00",
-      "detected_at": "2026-12-21T13:57:36.916910+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 487.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.205670+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 498.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37340,8 +38084,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:01:53 +0000",
       "posted_at": "2026-12-01T06:01:53+00:00",
-      "detected_at": "2026-12-21T13:57:36.916761+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 487.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.205483+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 498.0h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37350,8 +38094,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:03:05 +0000",
       "posted_at": "2026-12-01T06:03:05+00:00",
-      "detected_at": "2026-12-21T13:57:36.916615+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 487.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.205292+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 497.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37360,8 +38104,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 18:32:26 +0000",
       "posted_at": "2026-12-01T18:32:26+00:00",
-      "detected_at": "2026-12-21T13:57:36.916466+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 475.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.205108+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 485.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37370,8 +38114,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 02 Dec 2026 06:02:09 +0000",
       "posted_at": "2026-12-02T06:02:09+00:00",
-      "detected_at": "2026-12-21T13:57:36.916319+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 463.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.204911+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 473.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37380,8 +38124,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 02 Dec 2026 06:02:44 +0000",
       "posted_at": "2026-12-02T06:02:44+00:00",
-      "detected_at": "2026-12-21T13:57:36.916169+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 463.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.204724+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 473.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -37390,8 +38134,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 02 Dec 2026 06:03:51 +0000",
       "posted_at": "2026-12-02T06:03:51+00:00",
-      "detected_at": "2026-12-21T13:57:36.916003+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 463.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-21T23:59:05.204536+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 473.9h ago (exceeds 24h limit)"
     }
   ],
   "uae_sources": [
@@ -37416,7 +38160,7 @@
       "search_url": "https://ae.indeed.com/jobs?q={query}&l={location}&fromage=1",
       "mode": "email_or_manual",
       "reason": "Cloudflare 403 protection on web search; supported via Gmail Indeed job alert parser or manual search.",
-      "last_checked_at": "2026-12-21T13:57:37.399656+00:00",
+      "last_checked_at": "2026-12-21T23:59:05.501769+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -37468,7 +38212,7 @@
       "search_url": "https://www.linkedin.com/jobs/search/?keywords={query}&location={location}%2C%20United%20Arab%20Emirates&f_TPR=r86400",
       "mode": "email_or_manual",
       "reason": "robots.txt prohibits automated scraping; supported via Gmail LinkedIn alerts or 24h manual search.",
-      "last_checked_at": "2026-12-21T13:57:37.399656+00:00",
+      "last_checked_at": "2026-12-21T23:59:05.501769+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -37598,7 +38342,7 @@
       "search_url": "https://www.hays.ae/job-search?q={query}&location={location}",
       "mode": "automated",
       "reason": "Public job search + JSON-LD parser (strictly excludes date-only listings under 24h rule).",
-      "last_checked_at": "2026-12-21T13:58:05.716496+00:00",
+      "last_checked_at": "2026-12-21T23:59:33.955323+00:00",
       "last_success": false,
       "last_jobs_found": 0,
       "last_error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search"
@@ -37624,7 +38368,7 @@
       "search_url": "https://www.sawatech.com/careers/",
       "mode": "automated",
       "reason": "Permitted public RSS feed (/jobs/feed/) + JSON-LD JobPosting with verified UAE offset timestamp.",
-      "last_checked_at": "2026-12-21T13:57:38.965211+00:00",
+      "last_checked_at": "2026-12-21T23:59:06.953019+00:00",
       "last_success": true,
       "last_jobs_found": 7,
       "last_error": ""
@@ -37637,7 +38381,7 @@
       "search_url": "https://www.prism-me.com/careers",
       "mode": "automated",
       "reason": "Permitted Next.js __NEXT_DATA__ careers feed with verified UTC createdAt timestamps.",
-      "last_checked_at": "2026-12-21T13:58:05.575230+00:00",
+      "last_checked_at": "2026-12-21T23:59:33.660531+00:00",
       "last_success": true,
       "last_jobs_found": 12,
       "last_error": ""
