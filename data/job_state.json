@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "last_updated": "2026-12-24T13:03:21.251259+00:00",
+  "last_updated": "2026-12-24T22:26:26.804018+00:00",
   "stats": {
-    "total_jobs": 730,
+    "total_jobs": 734,
     "total_notified": 0
   },
   "jobs": {
@@ -36191,9 +36191,393 @@
       "exclusion_reason": "",
       "notified": false,
       "application_status": "new"
+    },
+    "weworkremotely::coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "fingerprint": "weworkremotely::coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "url": "https://weworkremotely.com/remote-jobs/coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "apply_url": "",
+      "title": "Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)",
+      "company": "Coupa",
+      "location": "USA Only",
+      "work_location": "USA Only",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7395/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> San Francisco Bay Area, United States\n</p>\n\n<h4>What You’ll Do</h4><ul><div>• &nbsp; &nbsp;Collaborate with Product and Design teams to build new features.<br />• &nbsp; &nbsp;Find creative and elegant solutions to complex problems.<br />• &nbsp; &nbsp;Participate in code reviews to create a robust and maintainable codebase.<br />• &nbsp; &nbsp;Collaborate with Support and Professional Services teams to solve customer issues.<br />• &nbsp; &nbsp;Work in an agile environment where quick iterations and good feedback are a way of life.<br />• &nbsp; &nbsp;Help scale our platform as well as expand.<br />• &nbsp; &nbsp;Leverage AI-powered development tools aggressively to drive productivity as well as innovation.</div></ul><h4>What You Will Bring to Coupa</h4><ul><div>\n\n<li>Minimum 5+ years of software development experience in Ruby on Rails or Java.</li>\n<li>Strong object-oriented design and analysis skills.</li>\n<li>Experience building REST APIs and micro-services.</li>\n<li>Solid understanding of commonly used design patterns.</li>\n<li>Experience working with React.js (or a similar JavaScript framework) and CSS.</li>\n<li>Experience working with databases such as MySQL, including a good understanding of performance and optimization.</li>\n<li>Hands-on experience with AI-assisted development tools, including Claude Code.</li>\n<li>Bachelor’s degree (or above) in Computer Science Engineering or a related field.</li>\n\n</div></ul>\n\n<p><strong>To apply:</strong> <a href=\"https://weworkremotely.com/remote-jobs/coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs\">https://weworkremotely.com/remote-jobs/coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs</a></p>",
+      "posted_at": "2026-12-24T15:20:20+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Thu, 24 Dec 2026 15:20:20 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-24T22:23:44.304413+00:00",
+      "first_seen_at": "2026-12-24T22:23:44.304413+00:00",
+      "last_checked_at": "2026-12-24T22:23:44.323385+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Restricted to specific countries/regions excluding Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 70,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: react (+12)",
+        "Skill: javascript (+8)",
+        "Skill: css (+6)",
+        "Skill: rest api (+4)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 7.06,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_mori-associates_thermal-design-engineer": {
+      "fingerprint": "himalayas::hm_mori-associates_thermal-design-engineer",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_mori-associates_thermal-design-engineer",
+      "url": "https://himalayas.app/companies/mori-associates/jobs/thermal-design-engineer",
+      "source_job_url": "https://himalayas.app/companies/mori-associates/jobs/thermal-design-engineer",
+      "apply_url": "https://himalayas.app/companies/mori-associates/jobs/thermal-design-engineer",
+      "title": "Thermal Design Engineer",
+      "company": "MORI Associates",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Hardware Engineer, Thermal Design Engineer, Mechanical Design Engineer, Aerospace Engineer, Cad Engineer, Thermal Systems Engineer\n\nDesign Engineer — Passive Thermal Systems – 12+ months Mid-Level | Aerospace & Defense *This job is fully remote from anywhere in the United States* Duration of this position is expected to be at least 12 months.\n\nDesign Engineer — Passive Thermal Systems – 12+ months Mid-Level | Aerospace & Defense *This job is fully remote from anywhere in the United States* Duration of this position is expected to be at least 12 months. Must be a Green Card holder or US Citizen. At MORI Associates , we partner with some of the most visionary and mission-critical organizations in the world—including NASA, JPL, DoD, and leading science and technology innovators. Since 1997, our mid-sized, nationwide team has been driven by a shared belief: agile, passionate, forward-thinking professionals can meaningfully advance the future of science and technology for the benefit of life on Earth and beyond. We provide a full spectrum of high-impact services, from strategic consulting to sophisticated engineering and information systems solutions. If you're looking to apply your technical expertise to projects that push scientific boundaries and shape the future of space exploration, MORI Associates is where your next chapter begins. Position Overview We are seeking a Mid-Level Design Engineer with in-depth CREO knowledge to support passive thermal systems on cutting-edge aerospace programs. In this role, you will be responsible for the design, modeling, and documentation of passive thermal insulation systems, including Multi-Layer Insulation (MLI), cryogenic MLI (cryo-MLI), and Spray-On Foam Insulation (SOFI). You will work cross-functionally with thermal and structures engineering teams and interface directly with program stakeholders to deliver high-quality, review-ready drawings and documentation that meet program requirements. Experience with thermal systems is strongly preferred; candidates with a strong general design and drafting background and a willingness to develop thermal domain knowledge will also be considered. 3D & 2D Thermal Insulation Design and Modeling - Develop complete 3D and 2D models and engineering drawings for passive thermal insulation systems using CREO - Produce drawings in .CATDrawing or .drw file formats in accordance with program standards - Support design of MLI blanket flat patterns, layup stackups, and installation details for cylindrical and complex geometries - Support cryo-MLI drawings, including purge provisions, perforated layer callouts, and cryogenic material specifications - Support SOFI drawings, including coverage maps, thickness callouts by zone, ramp and transition geometry, and application sequence details - Ensure all models and drawings are fully complete and ready for peer review and final approval prior to submission - Incorporate review feedback and manage drawing revisions Required Qualifications - Bachelor's degree in mechanical engineering, Aerospace Engineering, or a related technical field (or equivalent experience in lieu of degree) - 3–8 years of experience in engineering design or drafting within aerospace, defense, or a related industry - Proficiency in CREO for 3D modeling and 2D drawing creation - Experience producing engineering drawings in .drw format - Demonstrated ability to develop and document engineering requirements Preferred Qualifications - Direct experience with passive thermal insulation systems, including MLI, cryo-MLI, or SOFI design and documentation - Experience working on programs with NASA, commercial space, DoD space, or other space/launch vehicle customers - Familiarity with cryogenic propellant system design and associated purge/vent requirements - Knowledge of aerospace manufacturing and assembly processes relevant to thermal protection systems - Experience with WindChill PLM - Familiarity with design review processes and requirements management frameworks - Experience working in an ITAR-controlled environment Salary Range (based on experience/how assessed): Mechanical Design Engineer 2 – $130,000 to $149.000/year Mechanical Design Engineer 3 – $150,000 to $179.000/year Work Environment This position may require on-site presence at customers or manufacturing facilities. Candidates must be able to obtain and maintain any necessary facility access credentials. Some travel may be required. We are an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, or protected veteran status. Originally posted on Himalayas",
+      "posted_at": "2026-12-24T20:34:29+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798144469",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-24T22:23:55.143724+00:00",
+      "first_seen_at": "2026-12-24T22:23:55.143724+00:00",
+      "last_checked_at": "2026-12-24T22:24:05.212340+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "worldwide",
+      "ethiopia_eligible": true,
+      "eligibility_reason": "Fully remote worldwide — open to applicants from Ethiopia",
+      "sponsorship": "not_sponsored",
+      "relocation_offered": false,
+      "visa_sponsorship": "unavailable",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Temporary",
+      "seniority": "mid",
+      "salary_min": 130000,
+      "salary_max": 179000,
+      "salary_currency": "USD",
+      "match_score": 70,
+      "match_reasons": [
+        "Title matches design role: 'design engineer'",
+        "Eligible from Ethiopia: Remote worldwide (+10)"
+      ],
+      "match_category": "design",
+      "age_hours": 1.83,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_metasys_ui-ux-designer-internship": {
+      "fingerprint": "himalayas::hm_metasys_ui-ux-designer-internship",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_metasys_ui-ux-designer-internship",
+      "url": "https://himalayas.app/companies/metasys/jobs/ui-ux-designer-internship",
+      "source_job_url": "https://himalayas.app/companies/metasys/jobs/ui-ux-designer-internship",
+      "apply_url": "https://himalayas.app/companies/metasys/jobs/ui-ux-designer-internship",
+      "title": "UI/UX Designer Internship",
+      "company": "Metasys",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Design, UI UX Designer, UX Designer, Product Designer, Interaction Designer, Summer Internship In UI UX Design, Product Design, UX UI Design\n\nRole Overview The UI/UX Designer Intern will be responsible for supporting the design of intuitive, efficient, and accessible user experiences across our product ecosystem.\n\nRole Overview The UI/UX Designer Intern will be responsible for supporting the design of intuitive, efficient, and accessible user experiences across our product ecosystem. This includes customer-facing e-commerce platforms, internal SaaS tools (WMS, OMS), and interaction interfaces for AI-powered agents such as chatbots and co-pilots. The role focuses on user-centered design, visual consistency, and usability across complex workflows while collaborating closely with product managers and frontend engineers. Internship Details Duration: 3 months, with potential extension based on performance Work Mode: Remote Stipend: Unpaid initially; performance-based evaluation in the first quarter may lead to a paid internship extension or full-time opportunity Working Hours: 8 hours per day Key Responsibilities Design user-centric interfaces for: Customer-facing e-commerce flows (catalog, checkout, accounts) Internal SaaS platforms (WMS, OMS, project management, service desk tools) AI agent interaction surfaces (chatbots, co-pilots) Create and iterate on design artifacts including wireframes, prototypes, and high-fidelity mockups Support usability research through user interviews, testing sessions, and feedback analysis Assist in maintaining and extending a centralized design system Ensure design consistency across web applications built on React / Next.js Apply accessibility best practices and WCAG guidelines Collaborate with frontend engineers to ensure design feasibility and fidelity Work with product managers to align design outcomes with business goals Product & Design Focus E-commerce UX: Improving usability and conversion through intuitive design Operational Tools: Designing efficient, data-dense interfaces for internal users AI Interfaces: Creating clear, trustworthy interaction models for AI-driven workflows Required Skills & Qualifications Currently pursuing or recently completed a degree in: UI/UX Design, Product Design, HCI, Graphic Design, or related field Strong understanding of UX principles, interaction design, and visual design Ability to explain and justify design decisions clearly Strong attention to detail and user empathy Preferred / Design Tools Proficiency with Figma, Sketch, or Adobe XD Familiarity with component-based design systems Basic understanding of responsive and mobile-first design Exposure to accessibility standards (WCAG) Interest in designing AI-powered interfaces What You Will Gain Hands-on experience designing complex, real-world products Exposure to e-commerce, SaaS platforms, and AI-driven interfaces Practical experience with design systems and usability research Collaboration with product, engineering, and architecture teams Mentorship from Product Managers and Technical Architects Certificate of Internship Completion upon successful completion Opportunity for paid or full-time conversion based on performance Originally posted on Himalayas",
+      "posted_at": "2026-12-24T19:34:13+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798140853",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-24T22:23:59.303107+00:00",
+      "first_seen_at": "2026-12-24T22:23:59.303107+00:00",
+      "last_checked_at": "2026-12-24T22:24:05.212340+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Intern",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 80,
+      "match_reasons": [
+        "Title matches design role: 'ui/ux'",
+        "Skill: figma (+15)",
+        "Skill: sketch (+10)",
+        "Skill: adobe xd (+10)",
+        "Skill: wireframe (+8)",
+        "Skill: design system (+12)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "design",
+      "age_hours": 2.83,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "greenhouse::gh_8509526": {
+      "fingerprint": "greenhouse::gh_8509526",
+      "source": "greenhouse",
+      "source_name": "Greenhouse ATS",
+      "source_id": "gh_8509526",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8509526",
+      "source_job_url": "https://job-boards.greenhouse.io/intercom/jobs/8509526",
+      "apply_url": "",
+      "title": "Staff Product Designer, Web Foundations",
+      "company": "Intercom",
+      "location": "EMEA",
+      "work_location": "EMEA",
+      "description": "Department: Product Design\n\n&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://fin.ai/&quot;&gt;Fin&lt;/a&gt;, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.&lt;/p&gt;\n&lt;p&gt;Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.&lt;/p&gt;\n&lt;p&gt;Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we’re building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword, it’s a way of life. The world of work as we know it is changing, and we’re looking for Trailblazers who are passionate about bettering business and the world through AI.&lt;/p&gt;\n&lt;p&gt;Ready to level up your career at the company leading transformation in the agentic era?&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;What&#39;s the opportunity?&amp;nbsp;&lt;/h2&gt;\n&lt;p&gt;AI is reshaping customer service, and Fin is leading that change. We&#39;re building the AI Agent category and setting a new standard for speed and quality.&lt;/p&gt;\n&lt;p&gt;That shift is changing how we work as well as what we build. We use AI across design, development, and go-to-market, and expect our teams to keep learning and improving their practice.&lt;/p&gt;\n&lt;p&gt;Design has a strong voice at Fin. More than 60 designers work across R&amp;amp;D and Brand, and two of our co-founders are designers. Designers are involved from the start, shaping products and experiences used by millions of people.&lt;/p&gt;\n&lt;h2&gt;About this role&lt;/h2&gt;\n&lt;p&gt;Web Foundations builds the internal tools behind our websites and go-to-market, starting with Publisher, the tool our marketing and demand generation teams use to create, update and publish web pages, and expanding into the wider set of tools our go-to-market teams use. You&#39;ll spend real time with the teams who use these tools to understand how they work, where they get stuck, and why they do or don&#39;t adopt what we build. Then you&#39;ll design and ship the tools, and the design system behind them, so product, engineering, and AI agents build well by default.&lt;/p&gt;\n&lt;h2&gt;What will I be doing?&amp;nbsp;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Owning end-to-end product design for Publisher and our wider internal tooling, from discovery through to shipped work.&lt;/li&gt;\n&lt;li&gt;Running research with marketing, demand generation, and other internal teams to understand their workflows, what&#39;s blocking adoption, and where new tools could help.&lt;/li&gt;\n&lt;li&gt;Spotting when teams work around our tools, finding out why, and turning that into fixes.&lt;/li&gt;\n&lt;li&gt;Partnering with your PM to turn what you learn into clear opportunities, drive adoption, and shape the roadmap.&lt;/li&gt;\n&lt;li&gt;Shipping quickly and iterating on feedback, while keeping core workflows reliable enough that teams trust them.&lt;/li&gt;\n&lt;li&gt;Designing and maintaining the Publisher design system and the patterns shared across our internal tools: components, tokens, and documentation.&lt;/li&gt;\n&lt;li&gt;Defining the rules and patterns that let engineers, PMs, and Claude build the right thing without a designer in the room.&lt;/li&gt;\n&lt;li&gt;Partnering with the web design system team to extend the system when needed.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;What skills do I need?&amp;nbsp;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years in product design, with strong end-to-end product work shipped on complex tools, platforms, or B2B SaaS.&lt;/li&gt;\n&lt;li&gt;User research skills. You&#39;re comfortable running interviews, observing workflows, and using what you learn to shape what gets built.&lt;/li&gt;\n&lt;li&gt;Systems thinking. You&#39;re a product designer first, and you design the system, not just the screen.&lt;/li&gt;\n&lt;li&gt;Strong partnership with PMs and engineers, and comfort working directly with internal users.&lt;/li&gt;\n&lt;li&gt;Excellent visual and interaction design craft.&lt;/li&gt;\n&lt;li&gt;AI fluency. You work hands-on beyond Figma, using tools like Claude Code or Cursor, and can show what you&#39;ve shipped with them.&lt;/li&gt;\n&lt;li&gt;Ownership and pragmatism. You take a brief and run with it, and know when to ship and learn rather than polish.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;Who this role is not for&lt;/h2&gt;\n&lt;p&gt;This role is not for you if:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;You only want to design customer-facing product.&lt;/li&gt;\n&lt;li&gt;You prefer individual screens over the systems behind them.&lt;/li&gt;\n&lt;",
+      "posted_at": "2026-12-24T14:49:14+00:00",
+      "updated_at": "2026-12-24T14:49:14+00:00",
+      "source_timestamp_raw": "2026-12-24T09:49:14-05:00",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-24T22:25:14.806438+00:00",
+      "first_seen_at": "2026-12-24T22:25:14.806438+00:00",
+      "last_checked_at": "2026-12-24T22:25:18.698539+00:00",
+      "remote_type": "unknown",
+      "remote_countries": [],
+      "eligibility": "unknown",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Eligibility unverified for applicants residing in Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "lead",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 95,
+      "match_reasons": [
+        "Title matches design role: 'product designer'",
+        "Skill: figma (+15)",
+        "Skill: design system (+12)",
+        "Skill: user research (+10)",
+        "Skill: interaction design (+10)",
+        "Eligibility unverified for Ethiopia"
+      ],
+      "match_category": "design",
+      "age_hours": 7.6,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
     }
   },
   "source_runs": [
+    {
+      "source": "hays_uae",
+      "success": false,
+      "jobs_found": 0,
+      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
+      "checked_at": "2026-12-24T22:26:26.803700+00:00"
+    },
+    {
+      "source": "prism_digital",
+      "success": true,
+      "jobs_found": 12,
+      "error": "",
+      "checked_at": "2026-12-24T22:26:26.717020+00:00"
+    },
+    {
+      "source": "sawatech",
+      "success": true,
+      "jobs_found": 7,
+      "error": "",
+      "checked_at": "2026-12-24T22:26:00.156140+00:00"
+    },
+    {
+      "source": "email_alerts",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:25:58.865045+00:00"
+    },
+    {
+      "source": "rss_feeds",
+      "success": true,
+      "jobs_found": 79,
+      "error": "",
+      "checked_at": "2026-12-24T22:25:58.844875+00:00"
+    },
+    {
+      "source": "workday",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:25:57.890045+00:00"
+    },
+    {
+      "source": "personio",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:25:57.681500+00:00"
+    },
+    {
+      "source": "recruitee",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:25:56.238131+00:00"
+    },
+    {
+      "source": "ycombinator",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:25:52.729340+00:00"
+    },
+    {
+      "source": "dynamitejobs",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:25:52.596201+00:00"
+    },
+    {
+      "source": "wellfound",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:25:52.128688+00:00"
+    },
+    {
+      "source": "workable",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:25:51.781912+00:00"
+    },
+    {
+      "source": "smartrecruiters",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:25:51.683970+00:00"
+    },
+    {
+      "source": "ashby",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:25:51.549720+00:00"
+    },
+    {
+      "source": "lever",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:25:51.492148+00:00"
+    },
+    {
+      "source": "greenhouse",
+      "success": true,
+      "jobs_found": 671,
+      "error": "",
+      "checked_at": "2026-12-24T22:25:18.698518+00:00"
+    },
+    {
+      "source": "linkedin",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:24:44.384843+00:00"
+    },
+    {
+      "source": "jooble",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:24:44.384774+00:00"
+    },
+    {
+      "source": "mmcy_tech",
+      "success": true,
+      "jobs_found": 19,
+      "error": "",
+      "checked_at": "2026-12-24T22:24:44.384395+00:00"
+    },
+    {
+      "source": "himalayas",
+      "success": true,
+      "jobs_found": 180,
+      "error": "",
+      "checked_at": "2026-12-24T22:24:05.212323+00:00"
+    },
+    {
+      "source": "workingnomads",
+      "success": true,
+      "jobs_found": 1,
+      "error": "",
+      "checked_at": "2026-12-24T22:23:48.918533+00:00"
+    },
+    {
+      "source": "jobicy",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:23:44.464591+00:00"
+    },
+    {
+      "source": "weworkremotely",
+      "success": true,
+      "jobs_found": 367,
+      "error": "",
+      "checked_at": "2026-12-24T22:23:44.323369+00:00"
+    },
+    {
+      "source": "remotive",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-24T22:23:43.055780+00:00"
+    },
+    {
+      "source": "remoteok",
+      "success": true,
+      "jobs_found": 100,
+      "error": "",
+      "checked_at": "2026-12-24T22:23:42.980477+00:00"
+    },
     {
       "source": "hays_uae",
       "success": false,
@@ -39518,181 +39902,6 @@
       "jobs_found": 99,
       "error": "",
       "checked_at": "2026-12-19T03:22:14.071554+00:00"
-    },
-    {
-      "source": "hays_uae",
-      "success": false,
-      "jobs_found": 0,
-      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
-      "checked_at": "2026-12-18T21:31:24.382162+00:00"
-    },
-    {
-      "source": "prism_digital",
-      "success": true,
-      "jobs_found": 12,
-      "error": "",
-      "checked_at": "2026-12-18T21:31:24.261960+00:00"
-    },
-    {
-      "source": "sawatech",
-      "success": true,
-      "jobs_found": 7,
-      "error": "",
-      "checked_at": "2026-12-18T21:30:57.605666+00:00"
-    },
-    {
-      "source": "email_alerts",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-18T21:30:56.086761+00:00"
-    },
-    {
-      "source": "rss_feeds",
-      "success": true,
-      "jobs_found": 103,
-      "error": "",
-      "checked_at": "2026-12-18T21:30:56.057136+00:00"
-    },
-    {
-      "source": "workday",
-      "success": true,
-      "jobs_found": 24,
-      "error": "",
-      "checked_at": "2026-12-18T21:30:54.833038+00:00"
-    },
-    {
-      "source": "personio",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-18T21:30:51.557099+00:00"
-    },
-    {
-      "source": "recruitee",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-18T21:30:48.397993+00:00"
-    },
-    {
-      "source": "ycombinator",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-18T21:30:44.854689+00:00"
-    },
-    {
-      "source": "dynamitejobs",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-18T21:30:44.704062+00:00"
-    },
-    {
-      "source": "wellfound",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-18T21:30:44.148850+00:00"
-    },
-    {
-      "source": "workable",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-18T21:30:43.809511+00:00"
-    },
-    {
-      "source": "smartrecruiters",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-18T21:30:43.702840+00:00"
-    },
-    {
-      "source": "ashby",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-18T21:30:43.537330+00:00"
-    },
-    {
-      "source": "lever",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-18T21:30:43.419208+00:00"
-    },
-    {
-      "source": "greenhouse",
-      "success": true,
-      "jobs_found": 645,
-      "error": "",
-      "checked_at": "2026-12-18T21:30:07.006191+00:00"
-    },
-    {
-      "source": "linkedin",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-18T21:29:32.711821+00:00"
-    },
-    {
-      "source": "jooble",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-18T21:29:32.711689+00:00"
-    },
-    {
-      "source": "mmcy_tech",
-      "success": true,
-      "jobs_found": 19,
-      "error": "",
-      "checked_at": "2026-12-18T21:29:32.704140+00:00"
-    },
-    {
-      "source": "himalayas",
-      "success": true,
-      "jobs_found": 180,
-      "error": "",
-      "checked_at": "2026-12-18T21:28:52.939163+00:00"
-    },
-    {
-      "source": "workingnomads",
-      "success": true,
-      "jobs_found": 1,
-      "error": "",
-      "checked_at": "2026-12-18T21:28:36.621847+00:00"
-    },
-    {
-      "source": "jobicy",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-18T21:28:32.022507+00:00"
-    },
-    {
-      "source": "weworkremotely",
-      "success": true,
-      "jobs_found": 472,
-      "error": "",
-      "checked_at": "2026-12-18T21:28:31.862565+00:00"
-    },
-    {
-      "source": "remotive",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-18T21:28:29.780687+00:00"
-    },
-    {
-      "source": "remoteok",
-      "success": true,
-      "jobs_found": 100,
-      "error": "",
-      "checked_at": "2026-12-18T21:28:29.652500+00:00"
     }
   ],
   "recent_exclusions": [
@@ -39703,8 +39912,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T13:33:09.579Z",
       "posted_at": "2025-07-13T13:33:09.579000+00:00",
-      "detected_at": "2026-12-24T13:03:21.162022+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12695.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:26.716883+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12704.9h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -39713,8 +39922,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:24:34.456Z",
       "posted_at": "2025-07-13T14:24:34.456000+00:00",
-      "detected_at": "2026-12-24T13:03:19.175783+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12694.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:24.774065+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12704.0h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -39723,8 +39932,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:28:30.976Z",
       "posted_at": "2025-07-13T14:28:30.976000+00:00",
-      "detected_at": "2026-12-24T13:03:17.155453+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12694.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:22.706339+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12704.0h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -39733,8 +39942,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:43:38.360Z",
       "posted_at": "2025-07-14T12:43:38.360000+00:00",
-      "detected_at": "2026-12-24T13:03:15.072474+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12672.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:20.712637+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12681.7h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -39743,8 +39952,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:52:59.737Z",
       "posted_at": "2025-07-14T12:52:59.737000+00:00",
-      "detected_at": "2026-12-24T13:03:13.116280+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12672.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:18.862489+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12681.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -39753,8 +39962,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:16:19.904Z",
       "posted_at": "2025-07-14T13:16:19.904000+00:00",
-      "detected_at": "2026-12-24T13:03:11.157842+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12671.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:16.788657+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12681.2h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -39763,8 +39972,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:19:08.728Z",
       "posted_at": "2025-07-14T13:19:08.728000+00:00",
-      "detected_at": "2026-12-24T13:03:09.040649+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12671.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:14.812067+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12681.1h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -39773,8 +39982,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:38:12.008Z",
       "posted_at": "2025-07-14T13:38:12.008000+00:00",
-      "detected_at": "2026-12-24T13:03:07.144640+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12671.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:12.759576+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12680.8h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -39783,8 +39992,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:46:19.605Z",
       "posted_at": "2025-07-14T13:46:19.605000+00:00",
-      "detected_at": "2026-12-24T13:03:05.052368+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12671.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:11.122792+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12680.7h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -39793,8 +40002,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:53:23.456Z",
       "posted_at": "2025-07-14T13:53:23.456000+00:00",
-      "detected_at": "2026-12-24T13:03:03.084143+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12671.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:08.918619+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12680.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -39803,8 +40012,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:56:35.352Z",
       "posted_at": "2025-07-14T13:56:35.352000+00:00",
-      "detected_at": "2026-12-24T13:03:01.168494+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12671.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:07.015872+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12680.5h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -39813,8 +40022,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-09-16T05:43:39.124Z",
       "posted_at": "2025-09-16T05:43:39.124000+00:00",
-      "detected_at": "2026-12-24T13:02:59.251218+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 11143.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:05.270523+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 11152.7h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -39823,8 +40032,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 07:56:08 +0000",
       "posted_at": "2024-07-18T07:56:08+00:00",
-      "detected_at": "2026-12-24T13:02:54.583642+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21341.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:00.156037+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21350.5h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -39833,8 +40042,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:01:01 +0000",
       "posted_at": "2024-07-18T08:01:01+00:00",
-      "detected_at": "2026-12-24T13:02:54.583465+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21341.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:00.155867+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21350.4h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -39843,8 +40052,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:02:25 +0000",
       "posted_at": "2024-07-18T08:02:25+00:00",
-      "detected_at": "2026-12-24T13:02:54.583013+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21341.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:00.155434+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21350.4h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -39853,8 +40062,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:03:54 +0000",
       "posted_at": "2024-07-18T08:03:54+00:00",
-      "detected_at": "2026-12-24T13:02:54.582854+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21341.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:00.155272+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21350.4h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -39863,8 +40072,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:05:16 +0000",
       "posted_at": "2024-07-18T08:05:16+00:00",
-      "detected_at": "2026-12-24T13:02:54.582688+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21341.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:00.155096+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21350.3h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -39873,8 +40082,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:07:16 +0000",
       "posted_at": "2024-07-18T08:07:16+00:00",
-      "detected_at": "2026-12-24T13:02:54.582504+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21340.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:00.154927+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21350.3h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -39883,8 +40092,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Sat, 12 Apr 2025 20:10:05 +0000",
       "posted_at": "2025-04-12T20:10:05+00:00",
-      "detected_at": "2026-12-24T13:02:54.582298+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 14896.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:26:00.154723+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 14906.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -39893,8 +40102,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-12-24T13:02:52.212462+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 703.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.649878+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 712.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -39903,8 +40112,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 06:02:06 +0000",
       "posted_at": "2026-11-25T06:02:06+00:00",
-      "detected_at": "2026-12-24T13:02:52.212357+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 703.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.649778+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 712.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -39913,8 +40122,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 25 Nov 2026 18:32:43 +0000",
       "posted_at": "2026-11-25T18:32:43+00:00",
-      "detected_at": "2026-12-24T13:02:52.212248+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 690.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.649676+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 699.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -39923,8 +40132,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-12-24T13:02:52.212140+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 666.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.649575+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 675.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -39933,8 +40142,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 26 Nov 2026 18:31:42 +0000",
       "posted_at": "2026-11-26T18:31:42+00:00",
-      "detected_at": "2026-12-24T13:02:52.212023+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 666.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.649471+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 675.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -39943,8 +40152,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:31:59 +0000",
       "posted_at": "2026-11-27T18:31:59+00:00",
-      "detected_at": "2026-12-24T13:02:52.211707+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 642.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.649368+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 651.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -39953,8 +40162,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 27 Nov 2026 18:32:08 +0000",
       "posted_at": "2026-11-27T18:32:08+00:00",
-      "detected_at": "2026-12-24T13:02:52.211508+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 642.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.649268+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 651.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -39963,8 +40172,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:46 +0000",
       "posted_at": "2026-11-28T06:00:46+00:00",
-      "detected_at": "2026-12-24T13:02:52.211384+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 631.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.649161+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 640.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -39973,8 +40182,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
       "posted_at": "2026-11-28T06:00:59+00:00",
-      "detected_at": "2026-12-24T13:02:52.211000+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 631.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.649063+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 640.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -39983,8 +40192,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 28 Nov 2026 06:00:59 +0000",
       "posted_at": "2026-11-28T06:00:59+00:00",
-      "detected_at": "2026-12-24T13:02:52.210491+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 631.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.648964+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 640.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -39993,8 +40202,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 06:01:44 +0000",
       "posted_at": "2026-11-29T06:01:44+00:00",
-      "detected_at": "2026-12-24T13:02:52.210382+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 607.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.648867+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 616.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40003,8 +40212,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:31:47 +0000",
       "posted_at": "2026-11-29T18:31:47+00:00",
-      "detected_at": "2026-12-24T13:02:52.210274+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 594.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.648765+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 603.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40013,8 +40222,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:31:55 +0000",
       "posted_at": "2026-11-29T18:31:55+00:00",
-      "detected_at": "2026-12-24T13:02:52.210019+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 594.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.648663+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 603.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40023,8 +40232,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 30 Nov 2026 06:02:17 +0000",
       "posted_at": "2026-11-30T06:02:17+00:00",
-      "detected_at": "2026-12-24T13:02:52.209909+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 583.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.648558+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 592.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40033,8 +40242,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 30 Nov 2026 06:02:17 +0000",
       "posted_at": "2026-11-30T06:02:17+00:00",
-      "detected_at": "2026-12-24T13:02:52.209801+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 583.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.648433+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 592.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40043,8 +40252,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:01:15 +0000",
       "posted_at": "2026-12-01T06:01:15+00:00",
-      "detected_at": "2026-12-24T13:02:52.209691+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 559.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.648331+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 568.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40053,8 +40262,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:01:53 +0000",
       "posted_at": "2026-12-01T06:01:53+00:00",
-      "detected_at": "2026-12-24T13:02:52.209584+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 559.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.648232+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 568.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40063,8 +40272,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:03:05 +0000",
       "posted_at": "2026-12-01T06:03:05+00:00",
-      "detected_at": "2026-12-24T13:02:52.209461+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 559.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.648115+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 568.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40073,8 +40282,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 18:32:26 +0000",
       "posted_at": "2026-12-01T18:32:26+00:00",
-      "detected_at": "2026-12-24T13:02:52.209347+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 546.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.648016+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 555.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40083,8 +40292,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 02 Dec 2026 06:02:09 +0000",
       "posted_at": "2026-12-02T06:02:09+00:00",
-      "detected_at": "2026-12-24T13:02:52.209046+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 535.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.647918+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 544.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40093,8 +40302,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 02 Dec 2026 06:02:44 +0000",
       "posted_at": "2026-12-02T06:02:44+00:00",
-      "detected_at": "2026-12-24T13:02:52.208940+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 535.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.647819+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 544.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40103,8 +40312,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 02 Dec 2026 06:03:51 +0000",
       "posted_at": "2026-12-02T06:03:51+00:00",
-      "detected_at": "2026-12-24T13:02:52.208834+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 535.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.647721+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 544.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40113,8 +40322,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 04 Dec 2026 18:31:32 +0000",
       "posted_at": "2026-12-04T18:31:32+00:00",
-      "detected_at": "2026-12-24T13:02:52.208729+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 474.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.647620+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 483.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40123,8 +40332,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 04 Dec 2026 18:31:55 +0000",
       "posted_at": "2026-12-04T18:31:55+00:00",
-      "detected_at": "2026-12-24T13:02:52.208621+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 474.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.647521+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 483.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40133,8 +40342,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 07 Dec 2026 06:03:41 +0000",
       "posted_at": "2026-12-07T06:03:41+00:00",
-      "detected_at": "2026-12-24T13:02:52.208490+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 415.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.647420+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 424.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40143,8 +40352,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 07 Dec 2026 18:34:26 +0000",
       "posted_at": "2026-12-07T18:34:26+00:00",
-      "detected_at": "2026-12-24T13:02:52.208379+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 402.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.647316+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 411.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40153,8 +40362,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 07 Dec 2026 18:34:31 +0000",
       "posted_at": "2026-12-07T18:34:31+00:00",
-      "detected_at": "2026-12-24T13:02:52.208270+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 402.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.647196+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 411.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40163,8 +40372,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 08 Dec 2026 18:31:28 +0000",
       "posted_at": "2026-12-08T18:31:28+00:00",
-      "detected_at": "2026-12-24T13:02:52.208160+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 378.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.647077+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 387.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40173,8 +40382,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 09 Dec 2026 18:32:18 +0000",
       "posted_at": "2026-12-09T18:32:18+00:00",
-      "detected_at": "2026-12-24T13:02:52.208048+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 354.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.646973+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 363.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40183,8 +40392,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 10 Dec 2026 18:31:24 +0000",
       "posted_at": "2026-12-10T18:31:24+00:00",
-      "detected_at": "2026-12-24T13:02:52.207933+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 330.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.646868+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 339.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -40193,8 +40402,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 10 Dec 2026 18:33:42 +0000",
       "posted_at": "2026-12-10T18:33:42+00:00",
-      "detected_at": "2026-12-24T13:02:52.207822+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 330.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-24T22:25:58.646761+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 339.9h ago (exceeds 24h limit)"
     }
   ],
   "uae_sources": [
@@ -40219,7 +40428,7 @@
       "search_url": "https://ae.indeed.com/jobs?q={query}&l={location}&fromage=1",
       "mode": "email_or_manual",
       "reason": "Cloudflare 403 protection on web search; supported via Gmail Indeed job alert parser or manual search.",
-      "last_checked_at": "2026-12-24T13:02:53.259536+00:00",
+      "last_checked_at": "2026-12-24T22:25:58.865045+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -40271,7 +40480,7 @@
       "search_url": "https://www.linkedin.com/jobs/search/?keywords={query}&location={location}%2C%20United%20Arab%20Emirates&f_TPR=r86400",
       "mode": "email_or_manual",
       "reason": "robots.txt prohibits automated scraping; supported via Gmail LinkedIn alerts or 24h manual search.",
-      "last_checked_at": "2026-12-24T13:02:53.259536+00:00",
+      "last_checked_at": "2026-12-24T22:25:58.865045+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -40401,7 +40610,7 @@
       "search_url": "https://www.hays.ae/job-search?q={query}&location={location}",
       "mode": "automated",
       "reason": "Public job search + JSON-LD parser (strictly excludes date-only listings under 24h rule).",
-      "last_checked_at": "2026-12-24T13:03:21.250963+00:00",
+      "last_checked_at": "2026-12-24T22:26:26.803700+00:00",
       "last_success": false,
       "last_jobs_found": 0,
       "last_error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search"
@@ -40427,7 +40636,7 @@
       "search_url": "https://www.sawatech.com/careers/",
       "mode": "automated",
       "reason": "Permitted public RSS feed (/jobs/feed/) + JSON-LD JobPosting with verified UAE offset timestamp.",
-      "last_checked_at": "2026-12-24T13:02:54.583756+00:00",
+      "last_checked_at": "2026-12-24T22:26:00.156140+00:00",
       "last_success": true,
       "last_jobs_found": 7,
       "last_error": ""
@@ -40440,7 +40649,7 @@
       "search_url": "https://www.prism-me.com/careers",
       "mode": "automated",
       "reason": "Permitted Next.js __NEXT_DATA__ careers feed with verified UTC createdAt timestamps.",
-      "last_checked_at": "2026-12-24T13:03:21.162173+00:00",
+      "last_checked_at": "2026-12-24T22:26:26.717020+00:00",
       "last_success": true,
       "last_jobs_found": 12,
       "last_error": ""
