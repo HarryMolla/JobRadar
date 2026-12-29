@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "last_updated": "2026-12-28T15:18:28.018473+00:00",
+  "last_updated": "2026-12-29T01:26:48.705923+00:00",
   "stats": {
-    "total_jobs": 785,
+    "total_jobs": 801,
     "total_notified": 0
   },
   "jobs": {
@@ -39004,9 +39004,1006 @@
       "exclusion_reason": "",
       "notified": false,
       "application_status": "new"
+    },
+    "weworkremotely::clickhouse-sr-software-engineer-console-core-api?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "fingerprint": "weworkremotely::clickhouse-sr-software-engineer-console-core-api?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "clickhouse-sr-software-engineer-console-core-api?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-console-core-api?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-console-core-api?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "apply_url": "",
+      "title": "Sr. Software Engineer - Console Core API",
+      "company": "ClickHouse",
+      "location": "USA Only",
+      "work_location": "USA Only",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7368/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> United States\n</p>\n\n<h2><strong>About the team</strong></h2><p>The API team is responsible for the programmatic interface to ClickHouse Cloud. The team owns the public API and a growing part of the tools built on it, such as the Terraform provider and the command-line interface. Customers, partners and AI agents use them to create, configure and operate their services at scale. Every product team in ClickHouse Cloud exposes its features through this interface, so the team also sets the API standards and builds the tooling that other teams rely on.</p><p></p><h2><strong>About the role</strong></h2><p>We are looking for a Senior Backend Engineer who treats an API as a product. You will design and build customer-facing interfaces, keep them consistent and backward compatible as the platform grows, and run the services behind them under high traffic.</p><p>You will also help evolve the control plane architecture for the next stage of growth: stronger isolation between tenants, a smaller blast radius for failures, and reliable execution of long-running operations.</p><p>You will own problems end to end: understand the need, write the design, ship the change and operate it in production.</p><p></p><h2><strong>What you'll do</strong></h2><ul><li><p>Design, build and evolve public API features end to end: the contract, the implementation, authorization, documentation, versioning and deprecation, and the matching Terraform and CLI support.</p></li><li><p>Build the standards and tooling that keep the API consistent across many contributing teams: spec-driven validation, compatibility checks and code generation.</p></li><li><p>Scale and harden multi-tenant, multi-region services: rate limiting, caching, fair use between tenants and protection of shared dependencies.</p></li><li><p>Contribute to the architecture of the control plane: tenant isolation, failure containment and reliable execution of long-running, multi-step operations.</p></li><li><p>Run what you build: define service-level objectives, instrument your services, and take part in the on-call rotation and incident investigations.</p></li><li><p>Use feedback from customers, partners and internal teams to decide what to build next, and write the RFCs that align several teams before a large change lands.</p></li></ul><h2><strong>What you bring</strong></h2><ul><li><p>6+ years of backend engineering, including the design and operation of large distributed systems under high traffic, with a solid grasp of consistency, availability and failure modes.</p></li><li><p>Strong TypeScript and Node.js skills, or the same depth in another backend language and the readiness to work in TypeScript.</p></li><li><p>Experience building large public APIs and running them as highly available, fault-tolerant services, including OpenAPI-driven contracts, versioning and backward compatibility.</p></li><li><p>Experience operating production services: the databases, caches and queues behind them, and the tracing, metrics and service-level objectives needed to run them.</p></li><li><p>A data-driven approach. You define what success looks like, measure the impact of your work with operational and product metrics, and use the results to decide what to do next.</p></li><li><p>Clear written communication. Most of our coordination happens in design documents, RFCs and code review.</p></li><li><p>You use AI coding tools such as Claude Code or Cursor well and honestly.</p></li></ul><h2><strong>Nice to have</strong></h2><ul><li><p>Go or Rust, and experience building developer tooling: Terraform providers, CLIs, SDKs, or integrations for AI agents such as MCP servers. Open-source work is a plus.</p></li><li><p>Experience at a SaaS company similar to ours: a managed database, a data platform, a developer platform or a cloud infrastructure provider.</p></li><li><p>Experience making long-running, multi-step operations reliable: retries, idempotency, and reconciliation of desired and actual state.</p></li><li><p>Experience isolating tenants in a large multi-tenant system, so that a failure or a noisy tenant affects only a small part of it.</p></li><li><p>Experience with AWS, Kubernetes or ClickHouse.</p></li><li><p>Basic frontend experience (React).</p></li></ul><h2><strong>Why this role</strong></h2><ul><li><p>The API is how customers, partners and AI agents automate ClickHouse Cloud. Your work reaches every one of them.</p></li><li><p>You will shape the standards that every product team in ClickHouse Cloud follows when it exposes a feature.</p></li><li><p>You will work on architecture-level problems while the platform grows fast, in a small team with high ownership. Part of your work is open source.</p></li></ul><h3><strong>Perks</strong></h3><ul><li><p><strong>Flexible work environment</strong> - ClickHouse is",
+      "posted_at": "2026-12-28T21:40:14+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Mon, 28 Dec 2026 21:40:14 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:05.589434+00:00",
+      "first_seen_at": "2026-12-29T01:24:05.589434+00:00",
+      "last_checked_at": "2026-12-29T01:24:05.622465+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Restricted to specific countries/regions excluding Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 62,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: react (+12)",
+        "Skill: typescript (+10)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 3.73,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "weworkremotely::nvidia-senior-system-software-engineer-gpu-power-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+      "fingerprint": "weworkremotely::nvidia-senior-system-software-engineer-gpu-power-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "weworkremotely",
+      "source_name": "We Work Remotely",
+      "source_id": "nvidia-senior-system-software-engineer-gpu-power-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer-gpu-power-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source_job_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer-gpu-power-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "apply_url": "",
+      "title": "Senior System Software Engineer - GPU Power Management",
+      "company": "NVIDIA",
+      "location": "USA Only",
+      "work_location": "USA Only",
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0156/3691/logo.gif?ixlib=rails-4.0.0&amp;w=50&amp;h=50&amp;dpr=2&amp;fit=fill&amp;auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> US, CA, Santa Clara\n</p>\n\n<p>NVIDIA is redefining accelerated computing and powering the next era of artificial intelligence. Our data-center platforms bring together GPUs, CPUs, networking, systems, and software to solve some of the world’s most exciting computing problems. We are looking for a Senior System Software Engineer to join NVIDIA’s GPU Performance and Power Management Software team. You will be responsible for architecting production software for performance states (P-states) and Power Management Controllers. Your work will also cover dynamic voltage and frequency scaling (DVFS) and power-management control system technologies for next-generation data-center GPUs.</p><br /><p>You will work at the intersection of hardware architecture, embedded firmware, device drivers, operating systems, and AI workloads. Your responsibilities will span the entire product lifecycle—from initial architectural design and pre-silicon validation through silicon bring-up, productization, and deployment in extensive data-center infrastructures. This is an outstanding chance to influence how next-generation NVIDIA GPUs provide top-tier performance, energy efficiency, and reliability.</p><br /><p><b>What You’ll Be Doing:</b></p><ul><li>Architect, build, implement, and debug GPU power- and performance-management software, with particular emphasis on P-state management and DVFS.</li><li>Develop real-time controllers, policies, and mechanisms that dynamically optimize GPU performance, power, thermals, and energy efficiency under demanding data-center workloads.</li><li>Drive features across the full product lifecycle: requirements, architecture, implementation, pre-silicon validation, silicon bring-up, productization, and production support.</li><li>Collaborate with GPU architects and hardware designers to define hardware-software interfaces and influence the power-management capabilities of next-generation processors.</li><li>Analyze complex interactions among workloads, clocks, voltages, power limits, thermals, telemetry, and system-level policies.</li><li>Lead the investigation and resolution of complex power, performance, stability, and reliability issues spanning firmware, drivers, hardware, and platform software.</li><li>Develop validation strategies and automation for functional correctness, transition latency, performance-per-watt, and robustness across operating conditions.</li><li>Build clear architecture, interface, and compose specifications for new power-management features.</li><li>Partner with geographically distributed architecture, ASIC, firmware, driver, validation, platform, and data-center systems teams.</li></ul><br /><p><b>What We Need to See:</b></p><ul><li>BS or MS degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field—or equivalent experience.</li><li>At least 8+ years of extensive industry experience crafting system software, embedded firmware, device drivers, or other hardware-related production software.</li><li>Strong programming skills in C, including experience developing, debugging, and maintaining complex low-level software.</li><li>Deep understanding of operating-system fundamentals, device-driver architecture, embedded or real-time software, concurrency, interrupt handling, and hardware programming.</li><li>Experience interpreting hardware specifications and developing software interfaces for registers, telemetry, interrupts, and control mechanisms.</li><li>Strong understanding of computer architecture and hardware-software interactions.</li><li>Proven ability to independently debug complex problems across multiple software and hardware layers.</li><li>Excellent written and verbal communication skills, with a track record of working effectively across organizational and geographic boundaries.</li></ul><br /><p><b>Ways to Stand Out From the Crowd:</b></p><ul><li>Hands-on experience with GPU, CPU, accelerator, or SoC power and performance management.</li><li>Background with crafting or implementing P-state selection, DVFS, clock-control, voltage-control, power-capping, thermal-management, throttling, or workload-aware control policies.</li><li>Experience developing real-time feedback controllers, including reasoning about stability, responsiveness, hysteresis, latency, and noisy telemetry.</li><li>Understanding of electrical and platform considerations such as voltage-frequency relationships, transient power, thermal limits, power delivery, and system-level power budgets.</li></ul><p></p><p></p>Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:<br />187,500 USD – 364,000 USD for Level 4; and 232,500 USD – 442,000 USD for Level 5.<div><div><div><div><div",
+      "posted_at": "2026-12-28T17:20:17+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "Mon, 28 Dec 2026 17:20:17 +0000",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:05.589695+00:00",
+      "first_seen_at": "2026-12-29T01:24:05.589695+00:00",
+      "last_checked_at": "2026-12-29T01:24:05.622465+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Restricted to specific countries/regions excluding Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 8.06,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_sezzle_senior-software-engineer-mexico": {
+      "fingerprint": "himalayas::hm_sezzle_senior-software-engineer-mexico",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_sezzle_senior-software-engineer-mexico",
+      "url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-mexico",
+      "source_job_url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-mexico",
+      "apply_url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-mexico",
+      "title": "Senior Software Engineer (Mexico)",
+      "company": "Sezzle",
+      "location": "Mexico",
+      "work_location": "Mexico",
+      "description": "Categories: Developer, Software Engineer, Backend Engineer, Full Stack Developer, Software Architect\n\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible.\n\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle : With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experience, the compensation range is $5,000 - $9,500 USD per month. This range acknowledges the extensive expertise, leadership capabilities, and significant contributions expected at this level, offering a competitive salary to reflect the value of advanced skills and experience. About the Role: We are seeking a talented and motivated Senior Software Engineer who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. As a Senior Software Engineer with Sezzle , you will work with a highly-motivated team to tackle interesting and challenging problems across multiple areas of the organization. Your experience and guidance will help other members of the team level-up their own skills as well. In this backend focused role, you will work closely with stakeholders from Product, Support and the business. You’ll also partner with other engineering teams to provide high-quality, scalable, and innovative solutions to internal and customer problems. Your day-to-day responsibilities will include designing, developing, and delivering new features, as well as unblocking and mentoring your teammates. This role has both an internal and external focus, your contributions will make a meaningful difference in the day-to-day lives of your peers at Sezzle , enhancing their ability to support our business and customers, and you will have opportunities to take any feedback and iterate. Interview Process We believe transparency is important at Sezzle . Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed. Application submitted (you are here) Wonderlic test (30-40 min) Interview with recruiters (30 min) Coding assessment (~1.5 hours) Interview with engineers (1 hour) Interview with engineering leadership (30-45 min) Offer! What You'll Do: Design software applications and features in Golang and React Help build out a distributed architecture, creating solutions that work within it, maintaining consistency while scaling highly Coordinate with internal company stakeholders to design market winning products Develop and collect metrics to drive continuous improvement of existing products Deliver high quality features which can be tested and adheres to reporting standards As needed, lead small development teams to bring a project to market Mentor other engineering teammates to help elevate their experience and knowledge What We Look For: At least 7 years of full-stack software engineering experience Experience bringing new ideas and building consensus on the path forward Experience with building and serving REST APIs using Go (preferably) and Java Python or a similar language. Experience working in a distributed, cloud-based architecture, with either design patterns like transactional outboxes, or queuing tools like RabbitMQ, SQS, Kafka Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication. Bachelor's degree in Computer Science, Engineering, or a related technical field. Preferred Knowledge and Skills: Experience with SQL based RDMS through an ORM tool Comfortable using observability platforms like Prometheus, or vendor solutions like NewRelic or Datadog to instrument your code for production monitoring an",
+      "posted_at": "2026-12-29T00:57:09+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798505829",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:10.427559+00:00",
+      "first_seen_at": "2026-12-29T01:24:10.427559+00:00",
+      "last_checked_at": "2026-12-29T01:24:26.451312+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "senior",
+      "salary_min": 5000,
+      "salary_max": 9500,
+      "salary_currency": "USD",
+      "match_score": 56,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: react (+12)",
+        "Skill: rest api (+4)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 0.45,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_sezzle_senior-software-engineer-colombia": {
+      "fingerprint": "himalayas::hm_sezzle_senior-software-engineer-colombia",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_sezzle_senior-software-engineer-colombia",
+      "url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-colombia",
+      "source_job_url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-colombia",
+      "apply_url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-colombia",
+      "title": "Senior Software Engineer (Colombia)",
+      "company": "Sezzle",
+      "location": "Colombia",
+      "work_location": "Colombia",
+      "description": "Categories: Developer, Software Engineer, Backend Engineer, Full Stack Developer, API Developer\n\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible.\n\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle : With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experience, the compensation range is $5,000 - $9,500 USD per month. This range acknowledges the extensive expertise, leadership capabilities, and significant contributions expected at this level, offering a competitive salary to reflect the value of advanced skills and experience. About the Role: We are seeking a talented and motivated Senior Software Engineer who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. As a Senior Software Engineer with Sezzle , you will work with a highly-motivated team to tackle interesting and challenging problems across multiple areas of the organization. Your experience and guidance will help other members of the team level-up their own skills as well. In this backend focused role, you will work closely with stakeholders from Product, Support and the business. You’ll also partner with other engineering teams to provide high-quality, scalable, and innovative solutions to internal and customer problems. Your day-to-day responsibilities will include designing, developing, and delivering new features, as well as unblocking and mentoring your teammates. This role has both an internal and external focus, your contributions will make a meaningful difference in the day-to-day lives of your peers at Sezzle , enhancing their ability to support our business and customers, and you will have opportunities to take any feedback and iterate. Interview Process We believe transparency is important at Sezzle . Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed. Application submitted (you are here) Wonderlic test (30-40 min) Interview with recruiters (30 min) Coding assessment (~1.5 hours) Interview with engineers (1 hour) Interview with engineering leadership (30-45 min) Offer! What You'll Do: Design software applications and features in Golang and React Help build out a distributed architecture, creating solutions that work within it, maintaining consistency while scaling highly Coordinate with internal company stakeholders to design market winning products Develop and collect metrics to drive continuous improvement of existing products Deliver high quality features which can be tested and adheres to reporting standards As needed, lead small development teams to bring a project to market Mentor other engineering teammates to help elevate their experience and knowledge What We Look For: At least 7 years of full-stack software engineering experience Experience bringing new ideas and building consensus on the path forward Experience with building and serving REST APIs using Go (preferably) and Java Python or a similar language. Experience working in a distributed, cloud-based architecture, with either design patterns like transactional outboxes, or queuing tools like RabbitMQ, SQS, Kafka Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication. Bachelor's degree in Computer Science, Engineering, or a related technical field. Preferred Knowledge and Skills: Experience with SQL based RDMS through an ORM tool Comfortable using observability platforms like Prometheus, or vendor solutions like NewRelic or Datadog to instrument your code for production monitoring and ale",
+      "posted_at": "2026-12-29T00:57:08+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798505828",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:10.430470+00:00",
+      "first_seen_at": "2026-12-29T01:24:10.430470+00:00",
+      "last_checked_at": "2026-12-29T01:24:26.451312+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "senior",
+      "salary_min": 5000,
+      "salary_max": 9500,
+      "salary_currency": "USD",
+      "match_score": 56,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: react (+12)",
+        "Skill: rest api (+4)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 0.46,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_sezzle_senior-software-engineer-chile": {
+      "fingerprint": "himalayas::hm_sezzle_senior-software-engineer-chile",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_sezzle_senior-software-engineer-chile",
+      "url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-chile",
+      "source_job_url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-chile",
+      "apply_url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-chile",
+      "title": "Senior Software Engineer (Chile)",
+      "company": "Sezzle",
+      "location": "Chile",
+      "work_location": "Chile",
+      "description": "Categories: Developer, Software Engineer, Backend Engineer, Full Stack Developer, Golang Developer\n\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible.\n\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle : With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experience, the compensation range is $5,000 - $9,500 USD per month. This range acknowledges the extensive expertise, leadership capabilities, and significant contributions expected at this level, offering a competitive salary to reflect the value of advanced skills and experience. About the Role: We are seeking a talented and motivated Senior Software Engineer who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. As a Senior Software Engineer with Sezzle , you will work with a highly-motivated team to tackle interesting and challenging problems across multiple areas of the organization. Your experience and guidance will help other members of the team level-up their own skills as well. In this backend focused role, you will work closely with stakeholders from Product, Support and the business. You’ll also partner with other engineering teams to provide high-quality, scalable, and innovative solutions to internal and customer problems. Your day-to-day responsibilities will include designing, developing, and delivering new features, as well as unblocking and mentoring your teammates. This role has both an internal and external focus, your contributions will make a meaningful difference in the day-to-day lives of your peers at Sezzle , enhancing their ability to support our business and customers, and you will have opportunities to take any feedback and iterate. Interview Process We believe transparency is important at Sezzle . Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed. Application submitted (you are here) Wonderlic test (30-40 min) Interview with recruiters (30 min) Coding assessment (~1.5 hours) Interview with engineers (1 hour) Interview with engineering leadership (30-45 min) Offer! What You'll Do: Design software applications and features in Golang and React Help build out a distributed architecture, creating solutions that work within it, maintaining consistency while scaling highly Coordinate with internal company stakeholders to design market winning products Develop and collect metrics to drive continuous improvement of existing products Deliver high quality features which can be tested and adheres to reporting standards As needed, lead small development teams to bring a project to market Mentor other engineering teammates to help elevate their experience and knowledge What We Look For: At least 7 years of full-stack software engineering experience Experience bringing new ideas and building consensus on the path forward Experience with building and serving REST APIs using Go (preferably) and Java Python or a similar language. Experience working in a distributed, cloud-based architecture, with either design patterns like transactional outboxes, or queuing tools like RabbitMQ, SQS, Kafka Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication. Bachelor's degree in Computer Science, Engineering, or a related technical field. Preferred Knowledge and Skills: Experience with SQL based RDMS through an ORM tool Comfortable using observability platforms like Prometheus, or vendor solutions like NewRelic or Datadog to instrument your code for production monitoring and ",
+      "posted_at": "2026-12-29T00:57:08+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798505828",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:10.433459+00:00",
+      "first_seen_at": "2026-12-29T01:24:10.433459+00:00",
+      "last_checked_at": "2026-12-29T01:24:26.451312+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "senior",
+      "salary_min": 5000,
+      "salary_max": 9500,
+      "salary_currency": "USD",
+      "match_score": 56,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: react (+12)",
+        "Skill: rest api (+4)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 0.46,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_sezzle_senior-software-engineer-brazil": {
+      "fingerprint": "himalayas::hm_sezzle_senior-software-engineer-brazil",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_sezzle_senior-software-engineer-brazil",
+      "url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-brazil",
+      "source_job_url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-brazil",
+      "apply_url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-brazil",
+      "title": "Senior Software Engineer (Brazil)",
+      "company": "Sezzle",
+      "location": "Brazil",
+      "work_location": "Brazil",
+      "description": "Categories: Developer, Software Engineer, Backend Engineer, Full Stack Engineer, Golang Developer, Software Architect\n\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible.\n\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle : With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experience, the compensation range is $5,000 - $9,500 USD per month. This range acknowledges the extensive expertise, leadership capabilities, and significant contributions expected at this level, offering a competitive salary to reflect the value of advanced skills and experience. About the Role: We are seeking a talented and motivated Senior Software Engineer who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. As a Senior Software Engineer with Sezzle , you will work with a highly-motivated team to tackle interesting and challenging problems across multiple areas of the organization. Your experience and guidance will help other members of the team level-up their own skills as well. In this backend focused role, you will work closely with stakeholders from Product, Support and the business. You’ll also partner with other engineering teams to provide high-quality, scalable, and innovative solutions to internal and customer problems. Your day-to-day responsibilities will include designing, developing, and delivering new features, as well as unblocking and mentoring your teammates. This role has both an internal and external focus, your contributions will make a meaningful difference in the day-to-day lives of your peers at Sezzle , enhancing their ability to support our business and customers, and you will have opportunities to take any feedback and iterate. Interview Process We believe transparency is important at Sezzle . Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed. Application submitted (you are here) Wonderlic test (30-40 min) Interview with recruiters (30 min) Coding assessment (~1.5 hours) Interview with engineers (1 hour) Interview with engineering leadership (30-45 min) Offer! What You'll Do: Design software applications and features in Golang and React Help build out a distributed architecture, creating solutions that work within it, maintaining consistency while scaling highly Coordinate with internal company stakeholders to design market winning products Develop and collect metrics to drive continuous improvement of existing products Deliver high quality features which can be tested and adheres to reporting standards As needed, lead small development teams to bring a project to market Mentor other engineering teammates to help elevate their experience and knowledge What We Look For: At least 7 years of full-stack software engineering experience Experience bringing new ideas and building consensus on the path forward Experience with building and serving REST APIs using Go (preferably) and Java Python or a similar language. Experience working in a distributed, cloud-based architecture, with either design patterns like transactional outboxes, or queuing tools like RabbitMQ, SQS, Kafka Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication. Bachelor's degree in Computer Science, Engineering, or a related technical field. Preferred Knowledge and Skills: Experience with SQL based RDMS through an ORM tool Comfortable using observability platforms like Prometheus, or vendor solutions like NewRelic or Datadog to instrument your code for product",
+      "posted_at": "2026-12-29T00:57:07+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798505827",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:10.436427+00:00",
+      "first_seen_at": "2026-12-29T01:24:10.436427+00:00",
+      "last_checked_at": "2026-12-29T01:24:26.451312+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "senior",
+      "salary_min": 5000,
+      "salary_max": 9500,
+      "salary_currency": "USD",
+      "match_score": 56,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: react (+12)",
+        "Skill: rest api (+4)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 0.46,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_sezzle_senior-software-engineer-argentina": {
+      "fingerprint": "himalayas::hm_sezzle_senior-software-engineer-argentina",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_sezzle_senior-software-engineer-argentina",
+      "url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-argentina",
+      "source_job_url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-argentina",
+      "apply_url": "https://himalayas.app/companies/sezzle/jobs/senior-software-engineer-argentina",
+      "title": "Senior Software Engineer (Argentina)",
+      "company": "Sezzle",
+      "location": "Argentina",
+      "work_location": "Argentina",
+      "description": "Categories: Developer, Software Engineer, Backend Engineer, Full Stack Engineer, Golang Developer\n\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible.\n\nThe salary range for this role is $5,000 - $9,500 per month (Gross in USD) About Sezzle : With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on merchant sales through increased conversions and higher order values. As we continue to shape the future of fintech and retail, we’re building an innovative, dynamic team passionate about creating more than just a transaction but a truly unique shopping journey. If you’re excited about pushing boundaries in tech and delivering a game-changing experience for consumers and merchants alike, come join us at Sezzle and help create the future of shopping! Compensation : For this senior development role, with 8+ years of experience, the compensation range is $5,000 - $9,500 USD per month. This range acknowledges the extensive expertise, leadership capabilities, and significant contributions expected at this level, offering a competitive salary to reflect the value of advanced skills and experience. About the Role: We are seeking a talented and motivated Senior Software Engineer who is best in class with a high IQ plus a high EQ. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a rapidly growing team, with abundant prospects for career advancement. As a Senior Software Engineer with Sezzle , you will work with a highly-motivated team to tackle interesting and challenging problems across multiple areas of the organization. Your experience and guidance will help other members of the team level-up their own skills as well. In this backend focused role, you will work closely with stakeholders from Product, Support and the business. You’ll also partner with other engineering teams to provide high-quality, scalable, and innovative solutions to internal and customer problems. Your day-to-day responsibilities will include designing, developing, and delivering new features, as well as unblocking and mentoring your teammates. This role has both an internal and external focus, your contributions will make a meaningful difference in the day-to-day lives of your peers at Sezzle , enhancing their ability to support our business and customers, and you will have opportunities to take any feedback and iterate. Interview Process We believe transparency is important at Sezzle . Regularly providing feedback while setting expectations is part of our culture starting with the interview process. Advancement through each step is not guaranteed. Application submitted (you are here) Wonderlic test (30-40 min) Interview with recruiters (30 min) Coding assessment (~1.5 hours) Interview with engineers (1 hour) Interview with engineering leadership (30-45 min) Offer! What You'll Do: Design software applications and features in Golang and React Help build out a distributed architecture, creating solutions that work within it, maintaining consistency while scaling highly Coordinate with internal company stakeholders to design market winning products Develop and collect metrics to drive continuous improvement of existing products Deliver high quality features which can be tested and adheres to reporting standards As needed, lead small development teams to bring a project to market Mentor other engineering teammates to help elevate their experience and knowledge What We Look For: At least 7 years of full-stack software engineering experience Experience bringing new ideas and building consensus on the path forward Experience with building and serving REST APIs using Go (preferably) and Java Python or a similar language. Experience working in a distributed, cloud-based architecture, with either design patterns like transactional outboxes, or queuing tools like RabbitMQ, SQS, Kafka Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication. Bachelor's degree in Computer Science, Engineering, or a related technical field. Preferred Knowledge and Skills: Experience with SQL based RDMS through an ORM tool Comfortable using observability platforms like Prometheus, or vendor solutions like NewRelic or Datadog to instrument your code for production monitoring and a",
+      "posted_at": "2026-12-29T00:57:06+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798505826",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:10.439414+00:00",
+      "first_seen_at": "2026-12-29T01:24:10.439414+00:00",
+      "last_checked_at": "2026-12-29T01:24:26.451312+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "senior",
+      "salary_min": 5000,
+      "salary_max": 9500,
+      "salary_currency": "USD",
+      "match_score": 56,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: react (+12)",
+        "Skill: rest api (+4)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 0.46,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_university-of-mississippi-medica_network-engineer-senior-division-of-informat": {
+      "fingerprint": "himalayas::hm_university-of-mississippi-medica_network-engineer-senior-division-of-informat",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_university-of-mississippi-medica_network-engineer-senior-division-of-informat",
+      "url": "https://himalayas.app/companies/university-of-mississippi-medical-center/jobs/network-engineer-senior-division-of-information-systems",
+      "source_job_url": "https://himalayas.app/companies/university-of-mississippi-medical-center/jobs/network-engineer-senior-division-of-information-systems",
+      "apply_url": "https://himalayas.app/companies/university-of-mississippi-medical-center/jobs/network-engineer-senior-division-of-information-systems",
+      "title": "Network Engineer-Senior | Division of Information Systems",
+      "company": "University of Mississippi Medical Center",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Hardware Engineer, Developer, Network Engineer, Infrastructure Engineer, Network Systems Engineer, Network Security Engineer\n\nHello, Thank you for your interest in career opportunities with the University of Mississippi Medical Center.\n\nHello, Thank you for your interest in career opportunities with the University of Mississippi Medical Center . Please review the following instructions prior to submitting your job application: Provide all of your employment history, education, and licenses/certifications/registrations. You will be unable to modify your application after you have submitted it. You must meet all of the job requirements at the time of submitting the application. You can only apply one time to a job requisition. Once you start the application process you cannot save your work. Please ensure you have all required attachment(s) available to complete your application before you begin the process. Applications must be submitted prior to the close of the recruitment. Once recruitment has closed, applications will no longer be accepted. After you apply, we will review your qualifications and contact you if your application is among the most highly qualified. Due to the large volume of applications, we are unable to individually respond to all applicants. You may check the status of your application via your Candidate Profile. Thank you, Human Resources Important Applications Instructions: Please complete this application in entirety by providing all of your work experience, education and certifications/ license. You will be unable to edit/add/change your application once it is submitted. Job Requisition ID: R00056002 Job Category: Professional and Technical Organization: SER-DIS-Infrastructure-Networks Location/s: Main Campus Jackson, Remote Job Title: Network Engineer-Senior | Division of Information Systems Job Summary: The Senior Network Engineer oversees, designs, administers, and provides advanced planning and technical support for the organization’s enterprise network systems and internet interfaces. This role ensures the reliability, security, and scalability of network infrastructure while supporting organizational objectives. The Senior Network Engineer may supervise assigned staff or provide functional leadership and guidance to subordinate personnel or staff assigned on a temporary or intermittent basis. Education & Experience Education and Experience Required: Degree (Associate's or Bachelor's) and three (3) years of networking engineering experience. Certifications, Licenses or Registration Required: At least one of these certifications from Cisco: Certified Network Professional (CCNP), Certified Security Professional (CCSP), Certified Wireless Security Professional (CWSP), or Certified Wireless Networking Expert (CWNE) Knowledge, Skills & Abilities Knowledge, Skills, and Abilities: Knowledge of network hardware and software. Knowledge of computer/network systems infrastructure requirements and standards. Knowledge of computer security systems, applications, procedures, and techniques. Computer/network systems planning skills. Verbal and written communication skills. Interpersonal skills to interact with clients, vendors, and other team members. Ability to install, configure, and maintain networks, and/or related hardware and software. Ability to identify and resolve network problems. Ability to convey technical information to non-technical personnel. Ability to train, motivate, and supervise employees. Responsibilities: Formulates, develops, and implements integrated network architectures. Determines specific network hardware and software requirements such as platforms, interfaces, security systems, or routine schemas. Designs, implements, maintains, configures, and installs LAN/WAN, VOIP, and wireless system hardware, software, and services. Oversees and monitors network performance and makes modifications to achieve optimum performance. Oversees the development and administration of switches, routers, firewalls, and security systems. Identifies and implements measures to reduce risks and mitigate potential threats. Oversees and performs daily troubleshooting, support, and maintenance of network systems. Identifies root causes of recurring network operating problems and implements solutions or escalates problems to higher level staff as required. Analyzes university needs regarding network equipment, services and vendor offerings. Provides planning leadership and direction for future enhancements for the university-wide computer network. Develops and implements standards for computer and network systems and procedures to track, project, or report network availability, reliability, capacity, or utilization. Provides technical expertise regarding computer and network services for both local and wide area networks and the worldwide internet; serves as a technical expert regarding computer/network systems and associated issues. Serves as a point of contact and liaison with vend",
+      "posted_at": "2026-12-29T00:55:34+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798505734",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:10.442688+00:00",
+      "first_seen_at": "2026-12-29T01:24:10.442688+00:00",
+      "last_checked_at": "2026-12-29T01:24:26.451312+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 40,
+      "match_reasons": [
+        "Title matches WordPress role: 'divi'",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "wordpress",
+      "age_hours": 0.48,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_fs-studio_ux-designer-contract": {
+      "fingerprint": "himalayas::hm_fs-studio_ux-designer-contract",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_fs-studio_ux-designer-contract",
+      "url": "https://himalayas.app/companies/fs-studio/jobs/ux-designer-contract",
+      "source_job_url": "https://himalayas.app/companies/fs-studio/jobs/ux-designer-contract",
+      "apply_url": "https://himalayas.app/companies/fs-studio/jobs/ux-designer-contract",
+      "title": "UX Designer (Contract)",
+      "company": "FS Studio",
+      "location": "Argentina, Brazil, Canada, Colombia, Mexico (+1 more)",
+      "work_location": "Argentina, Brazil, Canada, Colombia, Mexico (+1 more)",
+      "description": "Categories: Design, UX Designer, UI UX Designer, Product Designer\n\nRole Overview We are seeking a seasoned UX Designer (contractor) to work with our remote team at FS Studio, an immersive technology company specializing in XR solutions for enterprise and Industry 4.\n\nRole Overview We are seeking a seasoned UX Designer (contractor) to work with our remote team at FS Studio , an immersive technology company specializing in XR solutions for enterprise and Industry 4.0 applications. In this role, you will craft intuitive and immersive user experiences for XR applications, digital twins, and real-time 3D environments. Your work will directly impact how users interact with complex systems in virtual spaces. Contract hours and duration vary based on project needs. Key Responsibilities Design user-centric interfaces for XR platforms, including AR/VR/WebXR, and 3D simulation environments. Collaborate with cross-functional teams to translate requirements into engaging user experiences. Plan and conduct user research, competitor analysis, and usability testing to inform design decisions. Interpret quantity and qualitative feedback. Conduct usability surveys and testing. Create user stories, personas, flowcharts, and storyboards. Develop wireframes, prototypes, and user flows that enhance usability. Stay updated on the latest UX trends and technologies in immersive environments. Required Qualifications Proven experience in UX design in immersive technologies. Strong portfolio showcasing design projects for XR/AR/VR and 2/3D applications. Proficiency in design tools like Figma. Knowledge of WebXR and responsive design for various devices. Understanding of user-centered design principles and best practices. Excellent communication and collaboration skills. Preferred Qualifications Experience with Unity or Unreal Engine. Familiarity with 3D modeling tools. Originally posted on Himalayas",
+      "posted_at": "2026-12-29T00:38:26+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798504706",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:12.426275+00:00",
+      "first_seen_at": "2026-12-29T01:24:12.426275+00:00",
+      "last_checked_at": "2026-12-29T01:24:26.451312+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 80,
+      "match_reasons": [
+        "Title matches design role: 'ux designer'",
+        "Skill: figma (+15)",
+        "Skill: wireframe (+8)",
+        "Skill: responsive design (+8)",
+        "Skill: user research (+10)",
+        "Skill: usability testing (+10)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "design",
+      "age_hours": 0.77,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_wrs-health_product-designer": {
+      "fingerprint": "himalayas::hm_wrs-health_product-designer",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_wrs-health_product-designer",
+      "url": "https://himalayas.app/companies/wrs-health/jobs/product-designer",
+      "source_job_url": "https://himalayas.app/companies/wrs-health/jobs/product-designer",
+      "apply_url": "https://himalayas.app/companies/wrs-health/jobs/product-designer",
+      "title": "Product Designer",
+      "company": "WRS Health",
+      "location": "Indonesia",
+      "work_location": "Indonesia",
+      "description": "Categories: Product, Design, Data Science, Operations, Product Manager, Product Designer, UX Researcher, Business Analyst\n\nCompany Overview Voted #1 EHR by PC Mag, WRS Health delivers fully integrated cloud-based EMR and practice management solutions to its clients.\n\nCompany Overview Voted #1 EHR by PC Mag, WRS Health delivers fully integrated cloud-based EMR and practice management solutions to its clients. We continuously enhance our products and services, including EHR, practice management, marketing, patient coordination, and billing. Job Overview We are seeking a Product Discovery & Project Manager to lead early-stage product development by identifying client needs, gathering requirements, and translating business challenges into actionable product solutions. You will work closely with clients, stakeholders, and technical teams to define product requirements, coordinate project execution, and ensure successful delivery. This role emphasizes product discovery, design thinking, requirements gathering, and project management, with product design supporting the development of user-centered solutions. Key Responsibilities Product Discovery & Research Lead discovery sessions, client interviews, and user research, applying design thinking methodologies to identify business challenges, understand user needs, and uncover opportunities for product improvement. Conduct market and competitor research, analyze client feedback, and use design thinking principles to explore, evaluate, and validate potential solutions before development. Requirements Gathering & Analysis Gather, analyze, and document client and business requirements, translating them into functional specifications, user stories, acceptance criteria, and workflows. Collaborate with stakeholders and technical teams to clarify requirements, evaluate feasibility, and ensure alignment on project scope and expected outcomes. Project Management & Execution Manage project scope, timelines, milestones, deliverables, and priorities from discovery through implementation. Coordinate cross-functional teams, monitor progress, resolve blockers, and communicate project updates to clients and leadership. Product Strategy & Solution Development Translate research findings and business requirements into product recommendations aligned with user needs and company objectives. Collaborate with product leadership and technical teams to evaluate, prioritize, and plan product improvements. Product Design & Prototyping Apply human-centered design principles to develop practical, intuitive, and user-friendly product solutions. Create or collaborate on wireframes, user flows, and basic prototypes to communicate concepts and validate requirements. Collaboration & Stakeholder Management Serve as a liaison between clients, business stakeholders, and technical teams to maintain clear communication and alignment. Manage stakeholder expectations, address conflicting requirements, and facilitate discussions to support project decisions. Leadership & Process Improvement Establish and improve processes, documentation standards, and best practices for product discovery, requirements gathering, and project management. Promote accountability, collaboration, and continuous improvement across product development A Day in the Life Your day may involve meeting with clients to understand their workflows and gather requirements, applying design thinking techniques to explore potential solutions, and collaborating with developers to clarify technical specifications. You may also conduct product research, create workflow diagrams or basic prototypes , coordinate project priorities and timelines, and provide project updates to leadership. Your primary focus is ensuring that client needs are clearly understood, product opportunities are thoroughly explored, requirements are well-defined, and projects move efficiently from discovery to delivery. Success Metrics Product Discovery & Design Thinking: Effective identification, exploration, and validation of client needs and product opportunities before development. Requirements Quality: Clear, complete documentation that minimizes misunderstandings and development rework. Project Delivery: Timely completion of project milestones and deliverables. Stakeholder Satisfaction: Effective communication and alignment between clients, leadership, and technical teams. Product Improvements: Delivery of solutions that improve client workflows, usability, and business outcomes. Process Efficiency: Continuous improvement in discovery, requirements gathering, and project management processes. Job Details Job Type: Full-time | Independent Contractor Location: Remote Hours: Must be available during standard US business hours (9:00 AM – 5:00 PM EST or 8:30 AM – 4:30 PM EST) Compensation will be based on location, experience, and qualifications. This job description outlines the general responsibilities of the role and is not exhaustive. Additional duties may be assigned as",
+      "posted_at": "2026-12-28T23:47:00+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798501620",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:12.455214+00:00",
+      "first_seen_at": "2026-12-29T01:24:12.455214+00:00",
+      "last_checked_at": "2026-12-29T01:24:26.451312+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 71,
+      "match_reasons": [
+        "Title matches design role: 'product designer'",
+        "Skill: prototyping (+8)",
+        "Skill: wireframe (+8)",
+        "Skill: user research (+10)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "design",
+      "age_hours": 1.62,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_spreetail-inc_senior-product-designer-brand-experience": {
+      "fingerprint": "himalayas::hm_spreetail-inc_senior-product-designer-brand-experience",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_spreetail-inc_senior-product-designer-brand-experience",
+      "url": "https://himalayas.app/companies/spreetail-inc/jobs/senior-product-designer-brand-experience",
+      "source_job_url": "https://himalayas.app/companies/spreetail-inc/jobs/senior-product-designer-brand-experience",
+      "apply_url": "https://himalayas.app/companies/spreetail-inc/jobs/senior-product-designer-brand-experience",
+      "title": "Senior Product Designer- Brand Experience",
+      "company": "Spreetail Inc.",
+      "location": "India",
+      "work_location": "India",
+      "description": "Categories: Design, Product Designer, UX Designer, Brand Experience Designer\n\nAbout the Role We are looking for an AI-native, forward-deployed Product Designer to drive Brand experience and actions across our product suite.\n\nAbout the Role We are looking for an AI-native, forward-deployed Product Designer to drive Brand experience and actions across our product suite. This suite includes multiple business functions, including Payables, Returns, Content, Advertising, and inventory strategies. This role goes beyond traditional UX/UI design. You will operate at the intersection of design, technology, and MOST, independently driving programs from problem discovery to execution and owning measurable business outcomes. You will work directly with different stakeholders, Brands, and engineering teams to uncover opportunities, leverage AI and data to solve complex business problems, and build scalable product solutions. You will also contribute to shared design infrastructure and broader Merch Tech initiatives. What Success Looks Like Attributable increase in usage across the Portfolio of products via design upgrades, pattern matching, and standardization Run end-to-end programs with communications, stakeholder management, and business metric tracking Work with other leaders in the team to identify north star metrics that will be driven for each program. Crack the discovery needed to drive said metric and then align stakeholders. Successful development, adoption, and evolution of common design patterns Enable AI-based design creation by business users to increase speed of development and gain outcomes Independent ownership of business programs from discovery to execution. Faster movement from concept to production through AI-native design practices. Development of reusable design capabilities that benefit multiple teams and platforms. Key Responsibilities Own the end-to-end product experience for BEx with accountability for business outcomes. Conduct user interviews with account managers and brands to uncover pain points, validate hypotheses, and identify product opportunities. Design AI-powered workflows that enable proactive decision-making and corrective action. Support the product lifecycle from customer-led product discovery and successful launches to ongoing product reputation management. Proactively identify opportunities, influence product strategy, shape roadmaps, and define success metrics. Independently manage multiple programs, priorities, and stakeholder relationships. Contribute to horizontal design infrastructure, reusable components, and shared platform capabilities. Establish feedback loops to measure business impact and continuously improve solutions. Experience & Key Skills 5-8 years of product design or UX experience, with strong exposure to product management and business problem-solving. Proven experience owning products or complex initiatives from discovery through execution. Experience designing data-intensive SaaS platforms, enterprise workflows, or intelligent decision-making tools. Demonstrated ability to connect product and design decisions to measurable business outcomes. Experience working in e-commerce, marketplaces, retail technology or post-purchase experiences is highly desirable. Ability to operate independently in fast-paced, ambiguous environments. Product Thinking & Ownership Strong product sense with the ability to identify the right problems rather than simply execute predefined requirements. Understanding product discovery, prioritization, roadmap development, and outcome-based execution. Ability to independently drive programs, manage ambiguity and balance business needs, user expectations and technical feasibility. Proactive, forward-looking mindset with accountability for outcomes beyond design deliverables. AI-Native Design & Execution Hands-on experience leveraging AI for research, design, rapid prototyping and solution development. A well-developed perspective on the future of AI, design, and product development. Ability to move beyond traditional design tools and build functional prototypes using AI-assisted development tools. Understanding AI agents, intelligent automation, and human-in-the-loop workflows. Ability to orchestrate end-to-end design and product workflows using AI. User Research & Data Proficiency Strong ability to conduct unbiased user interviews, ask meaningful questions, and synthesize qualitative insights. Ability to interpret complex business datasets and identify insights relevant to merchants and brands. Strong experimentation mindset with the ability to validate hypotheses and measure product impact. Ability to translate qualitative and quantitative insights into intuitive, actionable product experiences. Design Systems & Execution Strong foundation in design principles, interaction design, and scalable design systems. Proficiency in Figma and AI-powered prototyping and development tools. Ability to build reusable design infrastructure that suppo",
+      "posted_at": "2026-12-28T23:21:00+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798500060",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:14.425886+00:00",
+      "first_seen_at": "2026-12-29T01:24:14.425886+00:00",
+      "last_checked_at": "2026-12-29T01:24:26.451312+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "senior",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 80,
+      "match_reasons": [
+        "Title matches design role: 'product designer'",
+        "Skill: figma (+15)",
+        "Skill: prototyping (+8)",
+        "Skill: design system (+12)",
+        "Skill: user research (+10)",
+        "Skill: interaction design (+10)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "design",
+      "age_hours": 2.06,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_micro1_software-engineer-platform-engineering": {
+      "fingerprint": "himalayas::hm_micro1_software-engineer-platform-engineering",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_micro1_software-engineer-platform-engineering",
+      "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-platform-engineering",
+      "source_job_url": "https://himalayas.app/companies/micro1/jobs/software-engineer-platform-engineering",
+      "apply_url": "https://himalayas.app/companies/micro1/jobs/software-engineer-platform-engineering",
+      "title": "Software Engineer, Platform Engineering",
+      "company": "micro1",
+      "location": "United States",
+      "work_location": "United States",
+      "description": "Categories: Developer, Software Platform Engineer, Platform Engineer, Developer Platform Engineer, Platform Services Engineer, Software Engineer\n\nJob Title: Software Engineer, Platform Engineering Job Type: Full-time Location: Remote The Role We're looking for a Full-Stack Engineer who enjoys building things from scratch, taking ownership, and moving fast.\n\nJob Title: Software Engineer, Platform Engineering Job Type: Full-time Location: Remote The Role We're looking for a Full-Stack Engineer who enjoys building things from scratch, taking ownership, and moving fast. Ideally, you've been part of a small engineering team at a fast-growing startup, helping build and scale products as the company evolved through different stages of growth. You'll work on the internal tools, services, and workflows that power our operations, products, and AI-driven infrastructure. What You'll Own Build and scale full-stack applications using React, Node.js, and TypeScript. Own features and systems end-to-end, from architecture to production. Develop reliable backend services, APIs, and performant frontend interfaces. Design and optimize databases, data models, and queries. Work closely with product, operations, and design to turn ideas into working solutions. Improve platform reliability, performance, and developer experience. Make practical technical decisions while balancing speed, quality, and scalability. Troubleshoot production issues and continuously improve existing systems. What We're Looking For 4+ years of professional software engineering experience. Strong hands-on experience with JavaScript/TypeScript, React, and Node.js across the full stack. Experience as an early member of an engineering team, helping a startup grow and scale over time. A track record of building and scaling products in high-growth startup environments. AI-native mindset: You actively use AI coding tools (like Cursor, Claude Code, or similar) as part of your daily workflow and know how to get the most out of them. Experience taking products from idea to production and adapting systems as the business grows. Solid experience with PostgreSQL or similar relational databases. Experience with REST APIs, cloud platforms (AWS or similar), and modern backend architectures. Comfortable working with ambiguity, making decisions independently, and taking ownership of your work. A hands-on, problem-solving mindset with a bias toward shipping. Nice to Have Experience with NestJS, CI/CD, infrastructure as code, or DevOps. Experience building internal tools, developer platforms, or workflow automation. Exposure to AI-powered or data-heavy products. Experience improving architecture and engineering processes as a startup scales. Familiarity with monitoring, observability, and system reliability. Compensation & Benefits Notice The national pay range for this full-time position is base salary of $120,000 –$160,000 USD. All employees are eligible for equity compensation, and employees may also receive performance-based bonuses, dependent on role and subject to company policies. micro1 provides a comprehensive benefits package, including up to 100% reimbursement for health-insurance premiums, paid time off, a 401(K) plan with a company match, and additional benefits designed to support a high-performing, remote-first workforce. micro1 is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex (including pregnancy, sexual orientation, or gender identity), national origin, age, disability, genetic information, veteran status, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance and/or a reasonable accommodation during the application process, reach out to . Our hiring process utilizes artificial intelligence tools to assist in candidate screening and assessment. Our AI tools are designed to complement, not replace, human decision-making. Originally posted on Himalayas",
+      "posted_at": "2026-12-28T23:20:23+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798500023",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:14.427791+00:00",
+      "first_seen_at": "2026-12-29T01:24:14.427791+00:00",
+      "last_checked_at": "2026-12-29T01:24:26.451312+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "",
+      "salary_min": 200000,
+      "salary_max": 300000,
+      "salary_currency": "USD",
+      "match_score": 74,
+      "match_reasons": [
+        "Title matches frontend role: 'software engineer'",
+        "Skill: react (+12)",
+        "Skill: typescript (+10)",
+        "Skill: javascript (+8)",
+        "Skill: rest api (+4)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 2.07,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_yestonite-ltd_ugc-content-creator": {
+      "fingerprint": "himalayas::hm_yestonite-ltd_ugc-content-creator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_yestonite-ltd_ugc-content-creator",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/ugc-content-creator",
+      "source_job_url": "https://himalayas.app/companies/yestonite-ltd/jobs/ugc-content-creator",
+      "apply_url": "https://himalayas.app/companies/yestonite-ltd/jobs/ugc-content-creator",
+      "title": "UGC Content Creator",
+      "company": "Yestonite LTD",
+      "location": "Remote",
+      "work_location": "Remote",
+      "description": "Categories: Content Creator, UGC Content Creator, UGC Creator, UGC Content Creation, UGC Video Producer, UGC Video Contributor, UGC Producer, Content Creator\n\nYou film short vertical videos on your phone and talk to the camera as you would to a friend.\n\nYou film short vertical videos on your phone and talk to the camera as you would to a friend. We send you ideas and short scripts about dating and going out, and you say them in your own words. About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event. We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and on Android in 44 languages, and has guides to more than 330 cities. Our plan is to grow city by city. First we want a few cities to be busy every weekend, together with bars, event organisers and local communities, because the app is at its best when many people nearby are out. Then we repeat what works in the next cities. An iPhone app is planned too. The company is YESTONITE LTD, registered in London. The team is small: your work goes live quickly and you see what it does. Your part in it: People trust people. Your videos show what a spontaneous evening feels like and bring new members in. What you do Film short vertical videos with your face visible, in good light and with clear sound Turn our script or idea into your own words so that it sounds real Try different openings for the same idea Send the original files on time and film a part again when something is not right What you need You are 18 or older and happy to appear in videos for a dating app A phone with a good camera and a quiet, bright place to film Clear and lively speech in English or in another language you speak well Two or three example videos by link, from any topic Nice to have Your own TikTok, Instagram or YouTube account Experience with paid videos for brands More than one language on camera What is hard about it Sounding natural takes more tries than people expect, and we may ask you to film a video again. The terms Where: Remote, from any country we can work with Contract: Freelance to start, employment possible later Hours: Part-time or full-time, agreed with you Pay: Per project, agreed in writing before you start Paid per set of finished videos. We agree the number of videos, the price and how we may use them before you film. You must be 18 or older. How to apply Send your CV and a short motivation letter to  with \"UGC Content Creator\" in the subject line. Tell us the country you work from and your usual rate. All our open jobs: A few sentences are enough: who you are, which languages you speak on camera and which of your videos you like best. Originally posted on Himalayas",
+      "posted_at": "2026-12-28T22:55:54+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798498554",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:18.428184+00:00",
+      "first_seen_at": "2026-12-29T01:24:18.428184+00:00",
+      "last_checked_at": "2026-12-29T01:24:26.451312+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Contractor",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 48,
+      "match_reasons": [
+        "Title matches digital marketing role: 'content creator'",
+        "Skill: content creation (+8)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "marketing",
+      "age_hours": 2.48,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_yestonite-ltd_social-media-manager": {
+      "fingerprint": "himalayas::hm_yestonite-ltd_social-media-manager",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_yestonite-ltd_social-media-manager",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/social-media-manager",
+      "source_job_url": "https://himalayas.app/companies/yestonite-ltd/jobs/social-media-manager",
+      "apply_url": "https://himalayas.app/companies/yestonite-ltd/jobs/social-media-manager",
+      "title": "Social Media Manager",
+      "company": "Yestonite LTD",
+      "location": "Remote",
+      "work_location": "Remote",
+      "description": "Categories: Marketing, Social Media Manager, Social Media Marketing Manager, Social Media Content Manager, Social Media Account Manager, Social Content Manager, Social Media Community Manager, Social Media Communications Manager\n\nYou run our social channels day by day.  You plan what goes out, write the captions, publish at the right hour and answer the people who write back, so that a video leads to a conversation and a conversation leads to a night out.\n\nYou run our social channels day by day. You plan what goes out, write the captions, publish at the right hour and answer the people who write back, so that a video leads to a conversation and a conversation leads to a night out. About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event. We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and on Android in 44 languages, and has guides to more than 330 cities. Our plan is to grow city by city. First we want a few cities to be busy every weekend, together with bars, event organisers and local communities, because the app is at its best when many people nearby are out. Then we repeat what works in the next cities. An iPhone app is planned too. The company is YESTONITE LTD, registered in London. The team is small: your work goes live quickly and you see what it does. Your part in it: You build the community around the app, so that people in our focus cities know us before they sign up. What you do Plan and publish posts for TikTok, Instagram, YouTube, Facebook, Threads, X and Pinterest Write short captions, hooks and titles in natural English Answer comments and messages in a warm, quick and respectful way Spot trends early and suggest how we can join in while they are fresh Report every week what worked and what we should do more or less of What you need At least two years of running social media for a brand, an app or a creator Two or more accounts you can show us, with your own part in their growth Very good written English Good knowledge of what each platform allows, especially for dating and nightlife topics Nice to have Basic video editing for the phone screen Experience with a dating, events or travel brand A second language What is hard about it Our channels are young and growth is uneven: one post takes off and the next ten stay quiet. You need patience and a steady hand. The terms Where: Remote, from any country we can work with Contract: Freelance to start, employment possible later Hours: Part-time or full-time, agreed with you Pay: Per project, agreed in writing before you start Paid per project, for example one month of agreed channels and posts. You must be 18 or older. How to apply Send your CV and a short motivation letter to  with \"Social Media Manager\" in the subject line. Tell us the country you work from and your usual rate. All our open jobs: Tell us about one account you ran: where it started, what you did and where it ended up. Originally posted on Himalayas",
+      "posted_at": "2026-12-28T22:55:53+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798498553",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:18.429397+00:00",
+      "first_seen_at": "2026-12-29T01:24:18.429397+00:00",
+      "last_checked_at": "2026-12-29T01:24:26.451312+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Contractor",
+      "seniority": "lead",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 48,
+      "match_reasons": [
+        "Title matches digital marketing role: 'social media manager'",
+        "Skill: social media (+8)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "marketing",
+      "age_hours": 2.48,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_yestonite-ltd_frontend-developer": {
+      "fingerprint": "himalayas::hm_yestonite-ltd_frontend-developer",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_yestonite-ltd_frontend-developer",
+      "url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer",
+      "source_job_url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer",
+      "apply_url": "https://himalayas.app/companies/yestonite-ltd/jobs/frontend-developer",
+      "title": "Frontend Developer",
+      "company": "Yestonite LTD",
+      "location": "Remote",
+      "work_location": "Remote",
+      "description": "Categories: Developer, Front End Developer, Frontend React Developer, UI Frontend Developer, React Frontend Developer, Frontend Development, Frontend Engineer, UX UI Front End Developer\n\nYou build what people see and touch on : the web app for members and the public pages that bring new people in.\n\nYou build what people see and touch on : the web app for members and the public pages that bring new people in. It is made with React, Next.js, TypeScript and Tailwind CSS, and it runs in 44 languages. About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe, wait for a match and chat for days. Here there is no matching: you see who is out tonight nearby, write to them straight away and meet in a bar, a café or at an event. We launched in October 2026. YesTonite has more than 4,000 members in over 130 countries, runs on the web and on Android in 44 languages, and has guides to more than 330 cities. Our plan is to grow city by city. First we want a few cities to be busy every weekend, together with bars, event organisers and local communities, because the app is at its best when many people nearby are out. Then we repeat what works in the next cities. An iPhone app is planned too. The company is YESTONITE LTD, registered in London. The team is small: your work goes live quickly and you see what it does. Your part in it: Many new members meet us on the website first. You make that first visit fast and clear, in every language. What you do Build new screens and pages, and improve the ones we have Keep the site fast, easy to use with a screen reader and correct on small phones Make layouts work in every language, including those written from right to left Work with the backend and mobile developers so that web and app match Test on real devices before every release What you need At least three years of professional work with React and TypeScript Experience with Next.js in production A good eye for detail: spacing, type, states and motion Links to live websites or web apps, with your own part in them Nice to have Experience with Tailwind CSS Knowledge of technical SEO and page speed Work on a product in several languages What is hard about it One small change has to look right in 44 languages and on hundreds of pages. You need patience for the last details. The terms Where: Remote, from any country we can work with Contract: Freelance to start, employment possible later Hours: Part-time or full-time, agreed with you Pay: Per project, agreed in writing before you start Paid per project, for example a feature or a set of pages from design to release. You must be 18 or older. How to apply Send your CV and a short motivation letter to  with \"Frontend Developer\" in the subject line. Tell us the country you work from and your usual rate. All our open jobs: Send us one page or app you are proud of and tell us what was difficult about it. Originally posted on Himalayas",
+      "posted_at": "2026-12-28T22:55:53+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798498553",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:18.431917+00:00",
+      "first_seen_at": "2026-12-29T01:24:18.431917+00:00",
+      "last_checked_at": "2026-12-29T01:24:26.451312+00:00",
+      "remote_type": "remote_restricted",
+      "remote_countries": [],
+      "eligibility": "restricted",
+      "ethiopia_eligible": false,
+      "eligibility_reason": "Remote role with restricted geographic scope",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Contractor",
+      "seniority": "",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "match_score": 75,
+      "match_reasons": [
+        "Title matches frontend role: 'frontend'",
+        "Skill: react (+12)",
+        "Skill: typescript (+10)",
+        "Skill: next.js (+10)",
+        "Skill: css (+6)",
+        "Skill: tailwind (+8)",
+        "Ineligible from Ethiopia: Country restricted (-15)"
+      ],
+      "match_category": "frontend",
+      "age_hours": 2.48,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
+    },
+    "himalayas::hm_hardlaunch_content-creator-entry-level-3-000-month-bonuses": {
+      "fingerprint": "himalayas::hm_hardlaunch_content-creator-entry-level-3-000-month-bonuses",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "source_id": "hm_hardlaunch_content-creator-entry-level-3-000-month-bonuses",
+      "url": "https://himalayas.app/companies/hardlaunch/jobs/content-creator-entry-level-3-000-month-bonuses",
+      "source_job_url": "https://himalayas.app/companies/hardlaunch/jobs/content-creator-entry-level-3-000-month-bonuses",
+      "apply_url": "https://himalayas.app/companies/hardlaunch/jobs/content-creator-entry-level-3-000-month-bonuses",
+      "title": "Content Creator (Entry-Level, $3,000/month + Bonuses)",
+      "company": "HardLaunch",
+      "location": "Worldwide",
+      "work_location": "Worldwide",
+      "description": "Categories: Content Creator, Content Creator, Social Media Content Creator, Content Developer\n\nAbout HardLaunch HardLaunch is a fast-growing short-form content agency working with some of the world's leading apps, including Replit and CapCut.\n\nAbout HardLaunch HardLaunch is a fast-growing short-form content agency working with some of the world's leading apps, including Replit and CapCut. We've generated over 2.5 billion views across our campaigns in the past six months. We're now building an in-house team of full-time content creators and are looking for people who are naturally great on camera. The role You'll create short-form videos across a range of our client campaigns. Our team will provide you with content formats, briefs and creative direction. Your primary responsibility will be filming videos at a consistently high standard. This is a high-volume content production role. You'll spend most of your working day filming, often producing multiple variations of the same video. You do not need existing experience or an audience - you juust need to be comfortable in front of the camera Originally posted on Himalayas",
+      "posted_at": "2026-12-28T22:55:51+00:00",
+      "updated_at": null,
+      "source_timestamp_raw": "1798498551",
+      "timestamp_reliable": true,
+      "is_repost": false,
+      "detected_at": "2026-12-29T01:24:18.440957+00:00",
+      "first_seen_at": "2026-12-29T01:24:18.440957+00:00",
+      "last_checked_at": "2026-12-29T01:24:26.451312+00:00",
+      "remote_type": "remote_worldwide",
+      "remote_countries": [],
+      "eligibility": "worldwide",
+      "ethiopia_eligible": true,
+      "eligibility_reason": "Fully remote worldwide — open to applicants from Ethiopia",
+      "sponsorship": "unknown",
+      "relocation_offered": false,
+      "visa_sponsorship": "not_confirmed",
+      "relocation_support": "not_confirmed",
+      "flight_covered": "not_confirmed",
+      "accommodation_covered": "not_confirmed",
+      "employment_type": "Full Time",
+      "seniority": "lead",
+      "salary_min": 36000,
+      "salary_max": 72000,
+      "salary_currency": "USD",
+      "match_score": 79,
+      "match_reasons": [
+        "Title matches digital marketing role: 'content creator'",
+        "Skill: aria (+6)",
+        "Skill: social media (+8)",
+        "Eligible from Ethiopia: Remote worldwide (+10)"
+      ],
+      "match_category": "marketing",
+      "age_hours": 2.48,
+      "age_filter_passed": true,
+      "exclusion_reason": "",
+      "notified": false,
+      "application_status": "new"
     }
   },
   "source_runs": [
+    {
+      "source": "hays_uae",
+      "success": false,
+      "jobs_found": 0,
+      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
+      "checked_at": "2026-12-29T01:26:48.705168+00:00"
+    },
+    {
+      "source": "prism_digital",
+      "success": true,
+      "jobs_found": 12,
+      "error": "",
+      "checked_at": "2026-12-29T01:26:48.616877+00:00"
+    },
+    {
+      "source": "sawatech",
+      "success": true,
+      "jobs_found": 7,
+      "error": "",
+      "checked_at": "2026-12-29T01:26:22.092422+00:00"
+    },
+    {
+      "source": "email_alerts",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-29T01:26:20.801853+00:00"
+    },
+    {
+      "source": "rss_feeds",
+      "success": true,
+      "jobs_found": 64,
+      "error": "",
+      "checked_at": "2026-12-29T01:26:20.764718+00:00"
+    },
+    {
+      "source": "workday",
+      "success": true,
+      "jobs_found": 2,
+      "error": "",
+      "checked_at": "2026-12-29T01:26:19.829704+00:00"
+    },
+    {
+      "source": "personio",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-29T01:26:18.955424+00:00"
+    },
+    {
+      "source": "recruitee",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-29T01:26:18.002935+00:00"
+    },
+    {
+      "source": "ycombinator",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-29T01:26:15.561597+00:00"
+    },
+    {
+      "source": "dynamitejobs",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-29T01:26:15.453113+00:00"
+    },
+    {
+      "source": "wellfound",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-29T01:26:14.976978+00:00"
+    },
+    {
+      "source": "workable",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-29T01:26:14.676844+00:00"
+    },
+    {
+      "source": "smartrecruiters",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-29T01:26:14.625897+00:00"
+    },
+    {
+      "source": "ashby",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-29T01:26:14.555393+00:00"
+    },
+    {
+      "source": "lever",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-29T01:26:14.513578+00:00"
+    },
+    {
+      "source": "greenhouse",
+      "success": true,
+      "jobs_found": 672,
+      "error": "",
+      "checked_at": "2026-12-29T01:25:40.031411+00:00"
+    },
+    {
+      "source": "linkedin",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-29T01:25:05.874865+00:00"
+    },
+    {
+      "source": "jooble",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-29T01:25:05.874733+00:00"
+    },
+    {
+      "source": "mmcy_tech",
+      "success": true,
+      "jobs_found": 19,
+      "error": "",
+      "checked_at": "2026-12-29T01:25:05.874028+00:00"
+    },
+    {
+      "source": "himalayas",
+      "success": true,
+      "jobs_found": 179,
+      "error": "",
+      "checked_at": "2026-12-29T01:24:26.451288+00:00"
+    },
+    {
+      "source": "workingnomads",
+      "success": true,
+      "jobs_found": 1,
+      "error": "",
+      "checked_at": "2026-12-29T01:24:10.040606+00:00"
+    },
+    {
+      "source": "jobicy",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-29T01:24:05.851659+00:00"
+    },
+    {
+      "source": "weworkremotely",
+      "success": true,
+      "jobs_found": 314,
+      "error": "",
+      "checked_at": "2026-12-29T01:24:05.622446+00:00"
+    },
+    {
+      "source": "remotive",
+      "success": true,
+      "jobs_found": 0,
+      "error": "",
+      "checked_at": "2026-12-29T01:24:03.972065+00:00"
+    },
+    {
+      "source": "remoteok",
+      "success": true,
+      "jobs_found": 100,
+      "error": "",
+      "checked_at": "2026-12-29T01:24:03.876156+00:00"
+    },
     {
       "source": "hays_uae",
       "success": false,
@@ -42331,181 +43328,6 @@
       "jobs_found": 99,
       "error": "",
       "checked_at": "2026-12-22T13:16:28.085611+00:00"
-    },
-    {
-      "source": "hays_uae",
-      "success": false,
-      "jobs_found": 0,
-      "error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search",
-      "checked_at": "2026-12-22T05:29:14.596878+00:00"
-    },
-    {
-      "source": "prism_digital",
-      "success": true,
-      "jobs_found": 12,
-      "error": "",
-      "checked_at": "2026-12-22T05:29:14.504802+00:00"
-    },
-    {
-      "source": "sawatech",
-      "success": true,
-      "jobs_found": 7,
-      "error": "",
-      "checked_at": "2026-12-22T05:28:47.934054+00:00"
-    },
-    {
-      "source": "email_alerts",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-22T05:28:46.501712+00:00"
-    },
-    {
-      "source": "rss_feeds",
-      "success": true,
-      "jobs_found": 90,
-      "error": "",
-      "checked_at": "2026-12-22T05:28:46.458027+00:00"
-    },
-    {
-      "source": "workday",
-      "success": true,
-      "jobs_found": 2,
-      "error": "",
-      "checked_at": "2026-12-22T05:28:45.167533+00:00"
-    },
-    {
-      "source": "personio",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-22T05:28:44.281634+00:00"
-    },
-    {
-      "source": "recruitee",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-22T05:28:40.641583+00:00"
-    },
-    {
-      "source": "ycombinator",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-22T05:28:35.789579+00:00"
-    },
-    {
-      "source": "dynamitejobs",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-22T05:28:35.665118+00:00"
-    },
-    {
-      "source": "wellfound",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-22T05:28:35.110564+00:00"
-    },
-    {
-      "source": "workable",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-22T05:28:34.809572+00:00"
-    },
-    {
-      "source": "smartrecruiters",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-22T05:28:34.713987+00:00"
-    },
-    {
-      "source": "ashby",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-22T05:28:34.585675+00:00"
-    },
-    {
-      "source": "lever",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-22T05:28:34.543454+00:00"
-    },
-    {
-      "source": "greenhouse",
-      "success": true,
-      "jobs_found": 645,
-      "error": "",
-      "checked_at": "2026-12-22T05:27:54.920973+00:00"
-    },
-    {
-      "source": "linkedin",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-22T05:27:20.706818+00:00"
-    },
-    {
-      "source": "jooble",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-22T05:27:20.706734+00:00"
-    },
-    {
-      "source": "mmcy_tech",
-      "success": true,
-      "jobs_found": 19,
-      "error": "",
-      "checked_at": "2026-12-22T05:27:20.700734+00:00"
-    },
-    {
-      "source": "himalayas",
-      "success": true,
-      "jobs_found": 180,
-      "error": "",
-      "checked_at": "2026-12-22T05:26:41.373419+00:00"
-    },
-    {
-      "source": "workingnomads",
-      "success": true,
-      "jobs_found": 1,
-      "error": "",
-      "checked_at": "2026-12-22T05:26:25.026397+00:00"
-    },
-    {
-      "source": "jobicy",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-22T05:26:20.187983+00:00"
-    },
-    {
-      "source": "weworkremotely",
-      "success": true,
-      "jobs_found": 418,
-      "error": "",
-      "checked_at": "2026-12-22T05:26:19.953350+00:00"
-    },
-    {
-      "source": "remotive",
-      "success": true,
-      "jobs_found": 0,
-      "error": "",
-      "checked_at": "2026-12-22T05:26:18.408972+00:00"
-    },
-    {
-      "source": "remoteok",
-      "success": true,
-      "jobs_found": 99,
-      "error": "",
-      "checked_at": "2026-12-22T05:26:18.279923+00:00"
     }
   ],
   "recent_exclusions": [
@@ -42516,8 +43338,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T13:33:09.579Z",
       "posted_at": "2025-07-13T13:33:09.579000+00:00",
-      "detected_at": "2026-12-28T15:18:27.963967+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12793.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:48.616721+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12803.9h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -42526,8 +43348,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:24:34.456Z",
       "posted_at": "2025-07-13T14:24:34.456000+00:00",
-      "detected_at": "2026-12-28T15:18:26.001487+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12792.9h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:46.597924+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12803.0h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -42536,8 +43358,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-13T14:28:30.976Z",
       "posted_at": "2025-07-13T14:28:30.976000+00:00",
-      "detected_at": "2026-12-28T15:18:24.121839+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12792.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:44.775815+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12803.0h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -42546,8 +43368,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:43:38.360Z",
       "posted_at": "2025-07-14T12:43:38.360000+00:00",
-      "detected_at": "2026-12-28T15:18:22.254894+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12770.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:42.555221+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12780.7h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -42556,8 +43378,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T12:52:59.737Z",
       "posted_at": "2025-07-14T12:52:59.737000+00:00",
-      "detected_at": "2026-12-28T15:18:19.912171+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12770.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:40.578224+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12780.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -42566,8 +43388,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:16:19.904Z",
       "posted_at": "2025-07-14T13:16:19.904000+00:00",
-      "detected_at": "2026-12-28T15:18:17.962097+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12770.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:38.557861+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12780.2h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -42576,8 +43398,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:19:08.728Z",
       "posted_at": "2025-07-14T13:19:08.728000+00:00",
-      "detected_at": "2026-12-28T15:18:15.892173+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12770.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:36.518037+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12780.1h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -42586,8 +43408,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:38:12.008Z",
       "posted_at": "2025-07-14T13:38:12.008000+00:00",
-      "detected_at": "2026-12-28T15:18:13.922139+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12769.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:34.598367+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12779.8h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -42596,8 +43418,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:46:19.605Z",
       "posted_at": "2025-07-14T13:46:19.605000+00:00",
-      "detected_at": "2026-12-28T15:18:11.935147+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12769.5h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:32.516739+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12779.7h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -42606,8 +43428,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:53:23.456Z",
       "posted_at": "2025-07-14T13:53:23.456000+00:00",
-      "detected_at": "2026-12-28T15:18:09.993385+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12769.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:30.676094+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12779.6h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -42616,8 +43438,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-07-14T13:56:35.352Z",
       "posted_at": "2025-07-14T13:56:35.352000+00:00",
-      "detected_at": "2026-12-28T15:18:08.296185+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 12769.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:28.679587+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 12779.5h ago (exceeds 24h limit)"
     },
     {
       "source": "prism_digital",
@@ -42626,8 +43448,8 @@
       "company": "Prism Digital",
       "source_timestamp_raw": "2025-09-16T05:43:39.124Z",
       "posted_at": "2025-09-16T05:43:39.124000+00:00",
-      "detected_at": "2026-12-28T15:18:06.197413+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 11241.6h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:26.734680+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 11251.7h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -42636,8 +43458,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 07:56:08 +0000",
       "posted_at": "2024-07-18T07:56:08+00:00",
-      "detected_at": "2026-12-28T15:17:53.021739+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21439.4h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:22.092265+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21449.5h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -42646,8 +43468,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:01:01 +0000",
       "posted_at": "2024-07-18T08:01:01+00:00",
-      "detected_at": "2026-12-28T15:17:53.021423+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21439.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:22.091545+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21449.4h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -42656,8 +43478,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:02:25 +0000",
       "posted_at": "2024-07-18T08:02:25+00:00",
-      "detected_at": "2026-12-28T15:17:53.021082+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21439.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:22.091220+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21449.4h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -42666,8 +43488,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:03:54 +0000",
       "posted_at": "2024-07-18T08:03:54+00:00",
-      "detected_at": "2026-12-28T15:17:53.020760+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21439.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:22.090875+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21449.4h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -42676,8 +43498,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:05:16 +0000",
       "posted_at": "2024-07-18T08:05:16+00:00",
-      "detected_at": "2026-12-28T15:17:53.020433+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21439.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:22.090545+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21449.4h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -42686,8 +43508,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Thu, 18 Jul 2024 08:07:16 +0000",
       "posted_at": "2024-07-18T08:07:16+00:00",
-      "detected_at": "2026-12-28T15:17:53.020084+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 21439.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:22.090212+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 21449.3h ago (exceeds 24h limit)"
     },
     {
       "source": "sawatech",
@@ -42696,8 +43518,8 @@
       "company": "SawaTech",
       "source_timestamp_raw": "Sat, 12 Apr 2025 20:10:05 +0000",
       "posted_at": "2025-04-12T20:10:05+00:00",
-      "detected_at": "2026-12-28T15:17:53.019736+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 14995.1h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:22.089823+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 15005.3h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42706,8 +43528,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 06:01:44 +0000",
       "posted_at": "2026-11-29T06:01:44+00:00",
-      "detected_at": "2026-12-28T15:17:51.392198+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 705.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.514564+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 715.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42716,8 +43538,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:31:47 +0000",
       "posted_at": "2026-11-29T18:31:47+00:00",
-      "detected_at": "2026-12-28T15:17:51.391964+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 692.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.514346+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 702.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42726,8 +43548,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 29 Nov 2026 18:31:55 +0000",
       "posted_at": "2026-11-29T18:31:55+00:00",
-      "detected_at": "2026-12-28T15:17:51.391752+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 692.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.514089+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 702.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42736,8 +43558,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 30 Nov 2026 06:02:17 +0000",
       "posted_at": "2026-11-30T06:02:17+00:00",
-      "detected_at": "2026-12-28T15:17:51.391538+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 681.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.513874+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 691.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42746,8 +43568,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 30 Nov 2026 06:02:17 +0000",
       "posted_at": "2026-11-30T06:02:17+00:00",
-      "detected_at": "2026-12-28T15:17:51.391323+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 681.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.513653+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 691.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42756,8 +43578,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:01:15 +0000",
       "posted_at": "2026-12-01T06:01:15+00:00",
-      "detected_at": "2026-12-28T15:17:51.391088+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 657.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.513434+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 667.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42766,8 +43588,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:01:53 +0000",
       "posted_at": "2026-12-01T06:01:53+00:00",
-      "detected_at": "2026-12-28T15:17:51.390872+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 657.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.513211+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 667.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42776,8 +43598,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:03:05 +0000",
       "posted_at": "2026-12-01T06:03:05+00:00",
-      "detected_at": "2026-12-28T15:17:51.390653+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 657.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.512971+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 667.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42786,8 +43608,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 18:32:26 +0000",
       "posted_at": "2026-12-01T18:32:26+00:00",
-      "detected_at": "2026-12-28T15:17:51.390438+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 644.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.512753+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 654.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42796,8 +43618,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 02 Dec 2026 06:02:09 +0000",
       "posted_at": "2026-12-02T06:02:09+00:00",
-      "detected_at": "2026-12-28T15:17:51.390219+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 633.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.512533+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 643.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42806,8 +43628,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 02 Dec 2026 06:02:44 +0000",
       "posted_at": "2026-12-02T06:02:44+00:00",
-      "detected_at": "2026-12-28T15:17:51.389977+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 633.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.512312+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 643.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42816,8 +43638,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 02 Dec 2026 06:03:51 +0000",
       "posted_at": "2026-12-02T06:03:51+00:00",
-      "detected_at": "2026-12-28T15:17:51.389754+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 633.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.512065+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 643.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42826,8 +43648,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 04 Dec 2026 18:31:32 +0000",
       "posted_at": "2026-12-04T18:31:32+00:00",
-      "detected_at": "2026-12-28T15:17:51.389532+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 572.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.511842+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 582.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42836,8 +43658,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 04 Dec 2026 18:31:55 +0000",
       "posted_at": "2026-12-04T18:31:55+00:00",
-      "detected_at": "2026-12-28T15:17:51.389307+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 572.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.511622+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 582.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42846,8 +43668,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 07 Dec 2026 06:03:41 +0000",
       "posted_at": "2026-12-07T06:03:41+00:00",
-      "detected_at": "2026-12-28T15:17:51.389044+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 513.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.511404+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 523.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42856,8 +43678,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 07 Dec 2026 18:34:26 +0000",
       "posted_at": "2026-12-07T18:34:26+00:00",
-      "detected_at": "2026-12-28T15:17:51.388824+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 500.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.511167+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 510.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42866,8 +43688,8 @@
       "company": "",
       "source_timestamp_raw": "Mon, 07 Dec 2026 18:34:31 +0000",
       "posted_at": "2026-12-07T18:34:31+00:00",
-      "detected_at": "2026-12-28T15:17:51.388601+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 500.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.510921+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 510.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42876,8 +43698,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 08 Dec 2026 18:31:28 +0000",
       "posted_at": "2026-12-08T18:31:28+00:00",
-      "detected_at": "2026-12-28T15:17:51.388379+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 476.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.510696+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 486.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42886,8 +43708,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 09 Dec 2026 18:32:18 +0000",
       "posted_at": "2026-12-09T18:32:18+00:00",
-      "detected_at": "2026-12-28T15:17:51.388144+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 452.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.510468+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 462.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42896,8 +43718,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 10 Dec 2026 18:31:24 +0000",
       "posted_at": "2026-12-10T18:31:24+00:00",
-      "detected_at": "2026-12-28T15:17:51.387891+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 428.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.510222+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 438.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42906,8 +43728,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 10 Dec 2026 18:33:42 +0000",
       "posted_at": "2026-12-10T18:33:42+00:00",
-      "detected_at": "2026-12-28T15:17:51.387663+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 428.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.509949+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 438.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42916,8 +43738,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 11 Dec 2026 18:34:12 +0000",
       "posted_at": "2026-12-11T18:34:12+00:00",
-      "detected_at": "2026-12-28T15:17:51.387427+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 404.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.509708+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 414.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_frontend",
@@ -42926,8 +43748,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 12 Dec 2026 18:33:18 +0000",
       "posted_at": "2026-12-12T18:33:18+00:00",
-      "detected_at": "2026-12-28T15:17:51.387142+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 380.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.509437+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 390.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_design",
@@ -42936,8 +43758,8 @@
       "company": "",
       "source_timestamp_raw": "Tue, 01 Dec 2026 06:03:41 +0000",
       "posted_at": "2026-12-01T06:03:41+00:00",
-      "detected_at": "2026-12-28T15:17:51.224188+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 657.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.319360+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 667.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_design",
@@ -42946,8 +43768,8 @@
       "company": "",
       "source_timestamp_raw": "Wed, 02 Dec 2026 18:32:58 +0000",
       "posted_at": "2026-12-02T18:32:58+00:00",
-      "detected_at": "2026-12-28T15:17:51.223951+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 620.7h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.319118+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 630.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_design",
@@ -42956,8 +43778,8 @@
       "company": "",
       "source_timestamp_raw": "Thu, 03 Dec 2026 18:32:18 +0000",
       "posted_at": "2026-12-03T18:32:18+00:00",
-      "detected_at": "2026-12-28T15:17:51.223735+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 596.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.318901+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 606.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_design",
@@ -42966,8 +43788,8 @@
       "company": "",
       "source_timestamp_raw": "Fri, 04 Dec 2026 18:31:55 +0000",
       "posted_at": "2026-12-04T18:31:55+00:00",
-      "detected_at": "2026-12-28T15:17:51.223521+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 572.8h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.318680+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 582.9h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_design",
@@ -42976,8 +43798,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 05 Dec 2026 06:03:56 +0000",
       "posted_at": "2026-12-05T06:03:56+00:00",
-      "detected_at": "2026-12-28T15:17:51.223303+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 561.2h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.318463+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 571.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_design",
@@ -42986,8 +43808,8 @@
       "company": "",
       "source_timestamp_raw": "Sat, 05 Dec 2026 14:20:06 +0000",
       "posted_at": "2026-12-05T14:20:06+00:00",
-      "detected_at": "2026-12-28T15:17:51.223069+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 553.0h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.318234+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 563.1h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_design",
@@ -42996,8 +43818,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 06 Dec 2026 06:01:51 +0000",
       "posted_at": "2026-12-06T06:01:51+00:00",
-      "detected_at": "2026-12-28T15:17:51.222854+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 537.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.317923+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 547.4h ago (exceeds 24h limit)"
     },
     {
       "source": "wwr_design",
@@ -43006,8 +43828,8 @@
       "company": "",
       "source_timestamp_raw": "Sun, 06 Dec 2026 06:02:11 +0000",
       "posted_at": "2026-12-06T06:02:11+00:00",
-      "detected_at": "2026-12-28T15:17:51.222640+00:00",
-      "exclusion_reason": "Excluded by age filter: posted 537.3h ago (exceeds 24h limit)"
+      "detected_at": "2026-12-29T01:26:20.317600+00:00",
+      "exclusion_reason": "Excluded by age filter: posted 547.4h ago (exceeds 24h limit)"
     }
   ],
   "uae_sources": [
@@ -43032,7 +43854,7 @@
       "search_url": "https://ae.indeed.com/jobs?q={query}&l={location}&fromage=1",
       "mode": "email_or_manual",
       "reason": "Cloudflare 403 protection on web search; supported via Gmail Indeed job alert parser or manual search.",
-      "last_checked_at": "2026-12-28T15:17:51.830491+00:00",
+      "last_checked_at": "2026-12-29T01:26:20.801853+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -43084,7 +43906,7 @@
       "search_url": "https://www.linkedin.com/jobs/search/?keywords={query}&location={location}%2C%20United%20Arab%20Emirates&f_TPR=r86400",
       "mode": "email_or_manual",
       "reason": "robots.txt prohibits automated scraping; supported via Gmail LinkedIn alerts or 24h manual search.",
-      "last_checked_at": "2026-12-28T15:17:51.830491+00:00",
+      "last_checked_at": "2026-12-29T01:26:20.801853+00:00",
       "last_success": true,
       "last_jobs_found": 0,
       "last_error": ""
@@ -43214,7 +44036,7 @@
       "search_url": "https://www.hays.ae/job-search?q={query}&location={location}",
       "mode": "automated",
       "reason": "Public job search + JSON-LD parser (strictly excludes date-only listings under 24h rule).",
-      "last_checked_at": "2026-12-28T15:18:28.017974+00:00",
+      "last_checked_at": "2026-12-29T01:26:48.705168+00:00",
       "last_success": false,
       "last_jobs_found": 0,
       "last_error": "Access denied: robots.txt disallows: https://www.hays.ae/job-search"
@@ -43240,7 +44062,7 @@
       "search_url": "https://www.sawatech.com/careers/",
       "mode": "automated",
       "reason": "Permitted public RSS feed (/jobs/feed/) + JSON-LD JobPosting with verified UAE offset timestamp.",
-      "last_checked_at": "2026-12-28T15:17:53.021881+00:00",
+      "last_checked_at": "2026-12-29T01:26:22.092422+00:00",
       "last_success": true,
       "last_jobs_found": 7,
       "last_error": ""
@@ -43253,7 +44075,7 @@
       "search_url": "https://www.prism-me.com/careers",
       "mode": "automated",
       "reason": "Permitted Next.js __NEXT_DATA__ careers feed with verified UTC createdAt timestamps.",
-      "last_checked_at": "2026-12-28T15:18:27.964141+00:00",
+      "last_checked_at": "2026-12-29T01:26:48.616877+00:00",
       "last_success": true,
       "last_jobs_found": 12,
       "last_error": ""
